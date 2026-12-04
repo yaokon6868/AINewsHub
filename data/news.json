@@ -1,6 +1,179 @@
 {
-  "updated_at": "2026-12-04T13:40:05.610081+00:00",
+  "updated_at": "2026-12-04T21:52:22.015576+00:00",
   "items": [
+    {
+      "title": "Gemini 4 Live 与 LingSante Live：两种思维，一个 API - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQkRvQ2RFUkg0ZldGRTFzcThtZGdHNU9WNFQ1Rk0yazdQSWhLeVVzR3l0YURtWXNSOEF5VmdnUXFnLUttMFdQQ3BESVhudVdvTERnaFdBdkE4Nmpxb1ZJcFBPbWNqNWVtbkpRVUFqN2lNdzVIYmxz?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T21:31:34+00:00",
+      "summary": "Gemini 4 Live 与 LingSante Live：两种思维，一个 API  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Claude Mythos 5.2 对比 GPT-6.2 Sol：每项任务成本高达 26 倍 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ranFnc1Yzd0RJOEhOMkRtMXJXMFZGeDJNdUJ2OEhuZS1wLWxZZHZnQ2lwQkJDQVNUc2I5UEVmc21Lelk4LWMtQ1ZUMTVyYkx5dkIxR1BSblloYkdqUWVFWUVvLU90YzZrbHhqNlRXdGlLNHM4TkxPTw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T21:23:45+00:00",
+      "summary": "Claude Mythos 5.2 对比 GPT-6.2 Sol：每项任务成本高达 26 倍  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "AWS GovCloud 中的 Claude Mythos 5.2：谁真正符合资格 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KSFdDdnVLZWNjbVYxVEgzMElNaTNSRHVVdC1OWE1GTm1nS3VlazFBMmhrdXlQVm5kczhqWUVwbndEaU1ScUdha2ljdlJ1VFRMbzhvRE5zWF9mYWduZ2xlZmlYQWJIZHM1V0VGNC1naF9LVVVhZ0tMNDVaZ3B1QQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T21:16:43+00:00",
+      "summary": "AWS GovCloud 中的 Claude Mythos 5.2：谁真正符合资格  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "大模型API平台水有多深？我扒了三天官网才找到真正一手渠道 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HY3lIY3FDcjMyUDl6cHBuWk5iaENZb2pSN2c3UFVnVnFlVlFzdm0yNERaZjlmWlN5Z0NEMERpQWMwcmxLWVcycnRhaUkxVktGVkd3OTlqUEUwbkN0ZEE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T20:33:51+00:00",
+      "summary": "大模型API平台水有多深？我扒了三天官网才找到真正一手渠道  CSDN",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "杨柳：以智能体推动“服务找人” 探索保险与健康管理协同模式 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0TVdaWVhyaGNlZTdxN2UzVHFfRlotNGlrYjM4UE1EWDBLSlpwMEpDSHd2Q1h4S3NvVG1xdlBNTEg3Mm1nU3FuOHpOQW1VQlhUMjNDbzhLYllLWVJJUXBnX2Q1dw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T20:01:41+00:00",
+      "summary": "杨柳：以智能体推动“服务找人” 探索保险与健康管理协同模式  东方财富",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Claude Code换模型供应商这么改，队友直呼内行 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aMXVPUkdwcGU3Qk5xMXFqNjdIRHlWRlU4N0RYa0RjY3MyanJhNm5YVTdXXzFGM2FKVU5OaU1jUE1wdEZFbzBVbE8zVVZmbGxTa2JRU2lYMjQ0bEttZWc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T19:54:13+00:00",
+      "summary": "Claude Code换模型供应商这么改，队友直呼内行  CSDN",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Sico-GUI 与 MolmoWeb-2-27B：手机智能体与网页智能体对比 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KSFpNRzV1Q08wcmZjb3JTN1ZmTzd6X19FY2phRHU5aDNZZGpFU1hhdFh4c1BTbnUwVGZfd2Fubk42b1B6aE5ZcUpFb1haTlUyREM3aGNpWEFfOTJOcXBWdGtEYkdRMTJwSnVWdV9jZEU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T19:07:52+00:00",
+      "summary": "Sico-GUI 与 MolmoWeb-2-27B：手机智能体与网页智能体对比  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Sico-GUI 与 LLaDA-UI：两个 Android 智能体，两把标尺 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QWHFRZ3BES29zUEJkZ0ViSXdXQWxQZEhxRzd0a1VvejBocWpGWnhYalI0b3ZGeHRaSHRPeUxGVktTZnNDOTJCQWhtUEdLSDYwM09ReWdJbFRhYnk0YVhrNkc3ZlZJa1Iw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T18:49:14+00:00",
+      "summary": "Sico-GUI 与 LLaDA-UI：两个 Android 智能体，两把标尺  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic与OpenAI因AI智能体逃逸问题面临欧盟正式调查 - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12T3dJSXlta3I1U1IwbkN0aDhDeG1Td0FhLXVLdV9SMWtxNGZISTRHYlNHc0NjdUtpTWpRQlVlNnF0a25sejhwbm9ScG9MWDAtQjkw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T18:02:56+00:00",
+      "summary": "Anthropic与OpenAI因AI智能体逃逸问题面临欧盟正式调查  大河财立方",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "掀开AWS的引擎盖，智能体“敢用”的底气从哪来 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTZJQjdZT000aGZBSThnTEFUOTFsRll2RWdXYVBqa2xjdURONmZVdnFpaDVVal8tYXozY3YtVzRjalpZRlozQXFadVMxV1VmMkstWDlxTktxeTZLR1JGNVhrbUZHQmpqUU1FUkJqNXlQNUtRTnJqaEl2ektKakdtRWJiWWllQlJF?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T16:41:14+00:00",
+      "summary": "掀开AWS的引擎盖，智能体“敢用”的底气从哪来  Sohu",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "昇腾扛起3T大模型，国产芯上跑出开源「天花板」！MiniMax M4首发实测 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95YzY3R1l6bjM3Zmp0czZPc2FGZDRKczRidUFjcnpWNVlxWmtzdmhBSnl2VFRBNnp1eFJmem80akNiNjFqN2ktTA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T16:41:00+00:00",
+      "summary": "昇腾扛起3T大模型，国产芯上跑出开源「天花板」！MiniMax M4首发实测  智源社区",
+      "categories": [
+        "other_big",
+        "open_source",
+        "chips"
+      ]
+    },
+    {
+      "title": "彩讯股份杨安培：企业级智能体深入业务核心，关键是回归价值驱动 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGVJellqNC1YTDJIck8xNFZpTllXajNESEJMbnNmSjVaTWZtM2dYZl9fWC1pZGlDX2hwX2Y2S0Q4dU1sXzdQZW90NjU1WmdkS0pMcDZUa0NQRzZ0VlZ4bjMxR0lsaDZxTW51eHp1eVM4U2hXVXlDYU55RjgwWjFDTHg0eWVvbWV4VFhZWTh1VQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T15:55:00+00:00",
+      "summary": "彩讯股份杨安培：企业级智能体深入业务核心，关键是回归价值驱动  21财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "英特尔CFO称AI智能体推高CPU需求，2027下半年增长更明显 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HSkRDTnE5ZVIwbmRyelBuaWtubjVzWXBuaVYxdk5FYUJnNnpWVFNPbWp3eFNCNFpBM2lVaVV1bkRGWmkzaVU2R3R4T0o1aThUR21nbXQ2WktvTHNnZlZ4ekJWbGctMGc4Z2tHQ253Tm1aRHYzVkN1SXViU0MxUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T15:15:31+00:00",
+      "summary": "英特尔CFO称AI智能体推高CPU需求，2027下半年增长更明显  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "奇富科技多模态负责人杨叶辉：银行智能体热的是需求，慢的是标准｜2026华夏机构投资者年会 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmhPQWhVSWl5NTgtcUNtSWhDd0pyeFN4NjlGaVFTMndBTV80STZlbGdZYXV5N2tGZUxBWnliMFh3Q3F5WkJMcDRvR1VZRkRXTVM1eUVEZm9Iem5Xc0I2Q1g2ckVNYUU1TmdCZkhlVGxTTVp1UFgwMzdtYlVsc0szUnZ0cWRESFQ0?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T15:09:00+00:00",
+      "summary": "奇富科技多模态负责人杨叶辉：银行智能体热的是需求，慢的是标准｜2026华夏机构投资者年会  Sohu",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "一夜间，中国大模型改写了旧剧本 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV1d3MHBSR3d0X29sdHBVdjh4Q3djRDQ2RmhMY3VaYkMzOTZ1SUt5aVhHcUh5WU9HaGtMZUpIdFY1RkowdVgwLWJUdVRFN0Q1amJWT3hXd01mV0hUa2JLWFFPbGRBb2lUOHkxU204NGZMMUtNS2lZUDZMSHVjRFVuLU1IVmEzeC1t?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T14:43:46+00:00",
+      "summary": "一夜间，中国大模型改写了旧剧本  Sohu",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "谷歌更新Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQbmV1OExaaUdWNVBkb3lmMERqbDhEVGg1dENBb0FYV3NHcDJsYWdYLWVrak9nOEdMWmFvLTZKMmdRYkRrNmV3a3ptRW8?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T14:14:38+00:00",
+      "summary": "谷歌更新Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性  凤凰网科技",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "AI重塑保险服务模式，长城人寿“知客”智能体应势而生 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFRGYzFldWc0b1F1dFdDa2dNbDFBSDY1NE9nZVl6UVBTTjk3MjNqRUJ5MFRfSUhrODRzYzN3LWlSMmhfb0xjNThqOWFFLXM2cEU0QWdHNzZpRUVtSXBrZi1iVWdTZVUweGxHYWF4NlVLQjRETjBrbVhKQkE1bkRsZVB6aw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T13:56:00+00:00",
+      "summary": "AI重塑保险服务模式，长城人寿“知客”智能体应势而生  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
     {
       "title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSC1nNWNaMkd6WFU3ZVB5SnlJWWJUaWJ4WnJTcUdPN0FjYXI3a3pTcF9BeUJMUEQ0RldsWDZQcWphVmd4YkNMd0FDdV9fYUExV0lSRGxuTURmOU5zRUEtVmZxSWtyTHNZVjdzN2NKamREeW1uckl3elA0b1Q5d3E2cGctb0c5TS1hNzVNMQ?oc=5",
@@ -32,6 +205,16 @@
       ]
     },
     {
+      "title": "广东又一批备案大模型企业现场“领证”！从卖货到卖服务，广东垂类大模型解锁AI出海新叙事 - 广州日报新花城",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVI5cjJMU0h0bHZCSTJ1aDQ1cVNtRVFhbHZxN1RHN2Vpd1dOaFFNWElrLS1lTVFFR1dXcHljaEd4WmRRcFBWQ1ktN0xCMDgtaU1SVTdnR2Y2Mm9pNjNWbjZjazZVUEQ1NnlaczV6VXo5U0lSVXZwQ0c2ZXBobTVnaWhaOXFmd05Xc3c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T12:57:24+00:00",
+      "summary": "广东又一批备案大模型企业现场“领证”！从卖货到卖服务，广东垂类大模型解锁AI出海新叙事  广州日报新花城",
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "title": "持证上岗！齐心智磐大模型获颁生成式人工智能服务备案证明 - 同花顺财经",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbmczMXgzNXhBeDhOSGQ2b3RKNTFEMC1Rc29ick5TbDFqa1UzTUNPczRKb2NiTVgzOUJ3OTlDcldkckNpLUZiZmZhSl93U25SazhCRkFnTGJadXZZRzVWam9B?oc=5",
       "source": "Google News - AI(中文)",
@@ -43,7 +226,7 @@
     },
     {
       "title": "垂域大模型看山东丨将电力行业经验“装”进 AI！颐语大模型30秒输出电力故障转供方案-新闻中心 - 东营日报",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QT1ZZVW1FMTczVXQtZkNOSkV3N2ttMmYwYUp5MFhlaW9TVHZ5aWxxOVpWS2ZRQXNCS0lfcWJNOHJJZnJyTlhqWDRFR0VOdjF2cGpoSnR6c0hoUkpfUVQxRnd4SnNmSjlrUVNuazBR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LcExxSHZ4ZnFqcXlHcVYtVS1wcndlUVRDMHlSZ0hBOFV6b1ZURmpweEwzMHZHUzlxXzBoTDJ2bFdyYVdMTDF1ZmNTSGcyV29acmpyMks2S1FROWxZUWVLT1RJVnlRdUw5VjRQVTlqYw?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-04T12:08:00+00:00",
       "summary": "垂域大模型看山东丨将电力行业经验“装”进 AI！颐语大模型30秒输出电力故障转供方案-新闻中心  东营日报",
@@ -52,33 +235,13 @@
       ]
     },
     {
-      "title": "抖音推出官方命令行工具：让AI智能体代发作品、替用户评论 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0loM3Y3VGxIR1lLWTE4Mk8wNWF6aW9HN1lBMXdOaFR0bVh0UWcxbXFtOG04MzVVcU9za3RwMHQwOFdOUjZQQldnYkp4MUpHdmRHcmdNd2pLWWJpVnk2TGJhZWR5MjgzckRZcUVoM1pCblpzclFkNnhocHRWTXNWbkZxNnhIaGV6?oc=5",
+      "title": "DeepSeek发布AI风险管控政策，设定三级标准 - 三易生活",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3UzBEdS1Uemt0N1JVbWVJU3hwaFp1UFNVdHRkcmRTUDlRTzBDQzZ5WGpxRkdVYm9SYzdzbEFDQkdFTGhkMGpiSHhMN25jSUhHVTB2M1hwRTdYbElEelM5eHZ4dnNycDk0?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-04T12:06:19+00:00",
-      "summary": "抖音推出官方命令行工具：让AI智能体代发作品、替用户评论  Sohu",
+      "published": "2026-12-04T11:43:38+00:00",
+      "summary": "DeepSeek发布AI风险管控政策，设定三级标准  三易生活",
       "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "中国移动AI听障智能体落地贵州 助70万听障人士免费“发声” - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOTNmVldkRDdCdU9xMG9LU0FvS2czbm8xbDFETS1VS1VxbU5seEx4cEwxWFNnaEVRUmtCalRUT0VRY19NVHAwbEhhOXR5TVJCbWd3Z09RdGpXTW4tbnV3Sm9ZV1dLQ1FFUU04N0ZQZTdTNTJkRUJ2NDBKckZ2ZkVLaDhUdlV3MlhmTzNFSA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T12:05:01+00:00",
-      "summary": "中国移动AI听障智能体落地贵州 助70万听障人士免费“发声”  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanRBaHJ0S0RHeC1yTmkzZVJMU2I1T3R4RHFmYTdPaHpUbFhRS1FveEw1Sl9YRFR6YU9Idi1STVdJUWx5NGgza1BzU2MweWE1RmJGaExEZERocDl0cklyLWMwSzU4TXN4X3M5N2VhOGgtOTcyMW9wQkt2UGV3R0hnamM2ZERuNVF0?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T11:50:59+00:00",
-      "summary": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用  Sohu",
-      "categories": [
-        "tools_apps"
+        "other_big"
       ]
     },
     {
@@ -97,6 +260,16 @@
       "source": "Google News - AI(中文)",
       "published": "2026-12-04T11:40:00+00:00",
       "summary": "亏贼！Gemini Neon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%  智源社区",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "谷歌搜索引擎接入Gemini 4 Neon，AI Mode可手动切换模型 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UblYzaU5USGpEU0tTb3M5dWdWTndsTVFua3hMSWtTc1dkalFDNGQtMGNab2RabFkwMlB2aUtUVmJDcWVRZ25WSGNkWm4?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-04T11:29:36+00:00",
+      "summary": "谷歌搜索引擎接入Gemini 4 Neon，AI Mode可手动切换模型  凤凰网科技",
       "categories": [
         "google"
       ]
@@ -122,66 +295,6 @@
       ]
     },
     {
-      "title": "广东新增35款备案大模型“领证”，累计达266款 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmY4NnRHSGxxRzBGLWdGQ3hHZnhiVjI1dlNvY21QLUZyckw1S002OHlXMXRTTWFiTVRrQnZ2R0xYdlM3RF9KTS1RTFhlQjhCcEZvQV9lRVJNOW9aTEU1R3I4UHhRSmJzdDBjQmpuZFdqZlZNTUF4cVFHMGFuNWQ5ckREY09FS0Q4TThuZA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T10:59:44+00:00",
-      "summary": "广东新增35款备案大模型“领证”，累计达266款  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Step 5 对比 Claude Fable 5.5：有一方没有费率卡 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jN1htRjBpZE1YbFlTc3Z1N0JjZnJOaVA3YUZaaXlMdjBOZndVR3FKai11YmZwcHlqTkk0ZmVNVDZqeWotbFViTGxMR2pjbGZUd0tRNm5KVzlJekpSeHc3MHZRMl8zNlBBak8wcVVGM0w?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T10:50:56+00:00",
-      "summary": "Step 5 对比 Claude Fable 5.5：有一方没有费率卡  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "从大模型到智能蜂群：通向群体超级智能｜AI时代复杂组织架构读书会第7期 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BSzRnMWJUU0NyeTZRUnFBR1MzVU5oZElCMENZQkJ1VUdadFFGM3FhYl9jd0ttWEl6OWdTcXlNb3JHaVBIbU1EZQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T10:50:00+00:00",
-      "summary": "从大模型到智能蜂群：通向群体超级智能｜AI时代复杂组织架构读书会第7期  智源社区",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "董涛：285B大模型实现完全独立训练 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0dUSml4bXM1LXNhX01DcHNvTDN6RGNkeGQ3WV9FVEVobGpYaXBKTTAwbTRLY01FeHBINzc1bEp6ZzV1Q252RU1MWE4xT0h2T2c1ZHc4RGxGMEgtek1yYkF4ZEhUdkc3OC14XzNOVlV2bmNrX2FiNFc3RDZyS0c4SUhZend6QlNz?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T10:31:00+00:00",
-      "summary": "董涛：285B大模型实现完全独立训练  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "江苏发布制造业垂类大模型案例集，为产业集群提供智造实操样本 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXpCY2VfbHlqVmxUWnFSekNoa0xTRmpHS2ZwNHBZelg5WUdNZTJ0N3dCV2ZvTGhXeTExbGtoZjNncklJaDhleGxqcmZfNzJpZDlzeWFLeW14c214MDlHVFptcmJGbXhoNjJ1Wml4U05qTWFNYXRvWkFXa21ta2dDcnpPRHZZT0Q1?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T10:21:00+00:00",
-      "summary": "江苏发布制造业垂类大模型案例集，为产业集群提供智造实操样本  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFlXZ0xZbll4bkR5MkprYmIwVHRxMUtTWExzcUpucUJweEM2eV9vYUFlVVhWNGRvSXRFdFE4d3NlQnlCV0pmemw1ZmZTQWVxRVBxelZJckJOaGhwSmVMRHB3ek10NElLb2pna1g4RHhSaTdfblVob0sxZWtuanpoSDgwd2tuU29I?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T10:07:24+00:00",
-      "summary": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务  Sohu",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
       "title": "谷歌发布Gemini 4 Live与Gemini 4 Live Translate，速度大幅提升 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2Vvdmp5b2FHQUl0cEk4UXhmVU9oX05DV29DaTg1UVJvMHJaREVyZjRHTnlFa09ZTUF5QTJSZEJ5TjhPeE5odzNrVkJsUGFfMGZKdTRBREt2ME9qY0NabUM2bnlldl92c0NkMlpnN3FjZHNNc2JaTzZzZFhKNlFKSUdzZFQzMXZk?oc=5",
       "source": "Google News - AI(中文)",
@@ -189,26 +302,6 @@
       "summary": "谷歌发布Gemini 4 Live与Gemini 4 Live Translate，速度大幅提升  Sohu",
       "categories": [
         "google"
-      ]
-    },
-    {
-      "title": "AI智能体13分钟攻破ISP服务器 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDVwZlFEc1pvZG50NzQ3QW9oV3VnVVVPXzk0MjBDZC0xMWxrNExBRU5tdnBYdDJUZjRZUnV3M0hmdVpQMmMtOTROSFhoUGY0OVhCMlRsQ1Y3cDZMU3doZ0Z0NnRJQmlnZ0luMDVHNkNsRW4zajRhd3lBUDJ3NzhIbzdvcjl2NXpF?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:39:00+00:00",
-      "summary": "AI智能体13分钟攻破ISP服务器  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划 - 雷峰网",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQnYtVlhpS05lY20xdTQ4ZGZTbXJwT25XSVBra2RPWmlvSDdBQV85SkE3MlZpLXhjajhzcWdHc3I5RUlKTHk1NVNVcF92MVdBQV9TdGhZVTZ2S1Jac1BhbVRzVWRORWhFS3o5d2hQR2lNSmdJTHc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:35:00+00:00",
-      "summary": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划  雷峰网",
-      "categories": [
-        "other"
       ]
     },
     {
@@ -223,93 +316,13 @@
       ]
     },
     {
-      "title": "保险AI智能体探索人机协同服务新模式 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBabndNSmV6WUp1YzZOejFSV3EzdXNEOTJDUWVZWDd3RzdSZk5ObDJnajZ5cDhmOU94ME0xclZ0T2IyTEZEV2VTRXZZNlRjMXZvb1ZCODJUYTNreUkyU0E?oc=5",
+      "title": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用 - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ibTg3S0xoNnBWNVFpQ0ktN0RRSzBsSms0T1Axb2U2eG9aeDVHejB3NnZiMVJYTEZwZUpSOTB0TXZLcGFYeTJYWl9MWGVqMk5YVldtTk0xbU1kS2VkaXc?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:29:43+00:00",
-      "summary": "保险AI智能体探索人机协同服务新模式  京报网",
+      "published": "2026-12-04T08:29:39+00:00",
+      "summary": "星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用  DoNews",
       "categories": [
         "tools_apps"
-      ]
-    },
-    {
-      "title": "AIStation全速上新Jev类决策模型支持，Agent判断选择\"更快更准\"！ - 美通社",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fcGhRTTl6XzFiZlh4bzBSTHVUZGlnNERqRXoxNnhMVTF3LVFJaW5pOUg2TFU4Ny1neGlRZGRfTF9JWGRiWHl6TnM1SFBzWVh0b0k1M2xfdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:29:00+00:00",
-      "summary": "AIStation全速上新Jev类决策模型支持，Agent判断选择\"更快更准\"！  美通社",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "让AI“拜师学艺”：一位青年科学家的育种大模型攻关记 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YTnNVdlFrWWhzb2p2UVdQQWxWRnhRRDc3SlV0ZG84Y3RSR05jMXR2WXNxeTZJMTdJRWxfUmZWY1dyQ2xKeERfTDJwT0VwaUtsQURNbVFtbjMyVkhTbnVrVkhCT1FlRkcwZzJQNFN0VFNYQQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:19:42+00:00",
-      "summary": "让AI“拜师学艺”：一位青年科学家的育种大模型攻关记  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "HPE为Marvis引入智能体框架，推动网络自治 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEtZQkdqUzVlNy11MXpieUhlRkpGRGQ4VG1zWWcydHA3aGNrY2tXNVhzQkRTQ2hsWTJKT0h2MkJYMXNhS09WYlZmeFA4RURZVndPeWs1UjgtM2FnazFrLUV1T29tcDVWU09QY0NuOTZpRWFOYXJrNGs3UDA2cUZTNGZRaXNXLWpV?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:16:00+00:00",
-      "summary": "HPE为Marvis引入智能体框架，推动网络自治  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "2026年浙江银行业“AI 智能体”技能竞赛圆满举办 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3h2V0ZiQ2dnSk1kMEpUOFBaTjRzWmRzMjVob1RuTm43dUYxTFZaY0VlckhJc2t3MUM2Y0xkZVo3aGlRdVlTZkptZ3hleG05aWxiS3dibG9zWnR1TldyazFlWUdiZ3dyY1Y4dC1uX3pWaXZYbnNWek5rRUplSzN4eEh4UVA3RTdPc2xjcw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:09:02+00:00",
-      "summary": "2026年浙江银行业“AI 智能体”技能竞赛圆满举办  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "农业智能体的产业逻辑与长期价值：禾芯动力总裁赵锋谈AI赋能农业的三大逻辑｜2026华夏机构投资者年会 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDJxQWVlaVFOMmg0QTROQ3JUQnNrVkRoNWhsYTVic1o4YVlaN1dJV19Sa0VBMVBCTHB2OGcwbTFZeWRYcUhBSzdUdzhkT29JRHNYOVRHeGtGZ3BxNThhbFNNQVhKYlZQTVk5RzVucHlQc0RkSXlTdjJHdjIyV3VCVDdKM0dEYjkw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:09:00+00:00",
-      "summary": "农业智能体的产业逻辑与长期价值：禾芯动力总裁赵锋谈AI赋能农业的三大逻辑｜2026华夏机构投资者年会  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "ChatGPT四周年：AI时代到来，创意与财富重新分配 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBd3p3M3BNd2NTb3hoSmw5eTNHTEtyNF9mR0hzbWFBM1dxaDhsc1NUY05DZ0RNd2FZYnJvY1NQU041S1hiSmNxZ2dlc2lWQVctMk5xb1ZNR0ZCaGxXWWtjdTA5NDNFMmRDbHZpM3A0TGtOVTdFelh5ZkJxTlJ5Tlk?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T09:03:37+00:00",
-      "summary": "ChatGPT四周年：AI时代到来，创意与财富重新分配  新浪网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "再见 Claude，国模 SOTA 模型来了 - 电子工程专辑EE Times China",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jQVpaMWxIWG10eWd1TFVkQk51aUp3Y25rUEg3MHZTcVk2N21SMGppdC1LLWlSY3BScnROS2tHSmVlVFRzRE9uLXZxWi1ORTBwZHZj?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T08:30:00+00:00",
-      "summary": "再见 Claude，国模 SOTA 模型来了  电子工程专辑EE Times China",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "刘庆峰：用大模型解决行业刚需 - 新浪财经_金融信息服务商",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3YTE5VWprYU03T2ctYUxfMVBYcE9KMmNsOTN1eXdZZldSVlpxX1pZV2UwLUpEZnNpMERXU01sN2Fmc25lRXdXMXZ3dTRDNUw2U3ozTUZtVU5jWEpfd3Q3aGtCUU1QbWl5TDFxbzVfaHh0VVZ5X1dEaWFyQmI?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T08:27:49+00:00",
-      "summary": "刘庆峰：用大模型解决行业刚需  新浪财经_金融信息服务商",
-      "categories": [
-        "other"
       ]
     },
     {
@@ -345,23 +358,14 @@
       ]
     },
     {
-      "title": "Gemini 4 Live：思考层级如何改变语音智能体 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iWXFDenRBVzZmV3MyYm1lNkN4SDd0aWJmeTVLTk9DdFZmeDdFRkhETG5uNUtPU1k1bWpGcXpJLVFweGVOYTRDbUdpNW1yZHZHdTFkRnp3eHZKS1NnOURHaDU2Q0NaM3lSckYzZ3Myb3lNLUhl?oc=5",
+      "title": "ChatGPT付费用户突破1亿 OpenAI新智能体Dots扩大服务范围 - 财联社电报",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ob2V1ckZkN3M3cENUNk5OZzFJanpxV0NrRkw3bnE4OVVGUXNXMEc3S2NiSUd2dzEwVEZ0T1VCQ0t2Tjh4Y3c?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-04T02:53:24+00:00",
-      "summary": "Gemini 4 Live：思考层级如何改变语音智能体  OrcaRouter",
+      "published": "2026-12-02T15:18:00+00:00",
+      "summary": "ChatGPT付费用户突破1亿 OpenAI新智能体Dots扩大服务范围  财联社电报",
       "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "AI重塑保险服务模式，长城人寿发布“知客”智能体 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jSDBEQzh1YjBCOWdja1dESFZLSElGZGgzUzF2eHhMQ3ROM3RQeDJQX1NBUnF4UG9HTGJKRVNyQWJ1NkNkcENSSUFoZmNhRnpQaGNiUWVmWFE0R0JCQzNoMTM3dVB1M1J1cjdhNnRLRUtkdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-03T21:36:50+00:00",
-      "summary": "AI重塑保险服务模式，长城人寿发布“知客”智能体  新浪网",
-      "categories": [
+        "openai",
+        "breakthrough",
         "tools_apps"
       ]
     }
