@@ -1,6 +1,112 @@
 {
-  "updated_at": "2026-12-05T21:10:41.341405+00:00",
+  "updated_at": "2026-12-06T02:35:45.680500+00:00",
   "items": [
+    {
+      "title": "咪咕发布首个国风音乐大模型“咕得” - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uNzU5Y3NSNnpjWTdXWVJmTHNtM042Q3h2cm1rUllHb0JpNnVodXhINGdQYUk3dzFlaUNfX3hvTmJnb2FYXzJlN3ZUcmNpV2JCaWdKQTZBWWhaRHJhM0E?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T02:19:03+00:00",
+      "summary": "咪咕发布首个国风音乐大模型“咕得”  DoNews",
+      "categories": [
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度 - InfoQ.cn",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44dDFmY3lvUHM4Q0J4TEpzT2RVdWVLZEpGLXVyT2FuZXg4bGEyM2JZMHlva2V4Tkk2anphRDFqazdyX01RcDZETkRCeFo4S1o4a1ZBNUY4eUpKR1BMaXc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T02:04:55+00:00",
+      "summary": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度  InfoQ.cn",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3NkRLYTBBM1dsLS1PTk9WbmlJcGhfRE4zSnpiV1U5QnZNZDk1OUstYXBCYnoyVE1HUlVmbF9fY2VtUHhGSko0RA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T01:41:34+00:00",
+      "summary": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题  凤凰网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段 - 潮起网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9abC00eEo5bG82ZDJOTU5iTDZwaXg3YkpWRDNMTndDaERncC1ndlRhSmx3dkloTF9Xcnd0bWx6dDY0cjJVMVp1X3hMdWJhazFoUDVPaHI3Nk44STNVVEV4RXhfaw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T01:30:03+00:00",
+      "summary": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段  潮起网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "特斯拉端到端大模型路口试探路权，与对向车流微秒级博弈 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0F5eWJROU9DQVgyNTVORHliYVViWUNjVkh0MXVDZzVEN3FCYm5jbGlzU29ncVFFWjQ2X1lJbW42T2kyRWE2cXROdnVoR0JqVnhsSFpNbDJFd095U2loRlhrd3M5cTNhMjQwYUotcnlfUDRrV3hZTm9DeUY0TXdrZA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T01:20:57+00:00",
+      "summary": "特斯拉端到端大模型路口试探路权，与对向车流微秒级博弈  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOZFZWVWRoNWxURHNhaDFSb2ZNMUc3by1qUS1iRkpIVGxZQUNvSzhaU2JOOFVPdThTakxWSFJtZ2R6d2ZMRlR2bg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T01:20:18+00:00",
+      "summary": "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售  财联社",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmJ2ZG5BNEpVbW5VV1VQMVRPT0JZQ3cyMWRPaUhpZTVQQzUxYWRRemdkRl9aeGdPUUxxczBYUHdQbWl2VlcwWHlZaVpaM0c0ZS0wSHVKaXNObmloNVlLYkc1b0tjQ3Y2bmhCeTN2OFZ0NlN4UFV1TXhQdVNyVENiSWtQc05FUmdRTDliNA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-06T00:19:41+00:00",
+      "summary": "世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」  Sohu",
+      "categories": [
+        "breakthrough",
+        "tools_apps",
+        "open_source"
+      ]
+    },
+    {
+      "title": "首位破解苹果iPhone的传奇黑客自认编程能力不如AI：190天前还曾断言“智能体不会编程” - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zR2pTTnZJMURVZE8xS1FoSkNIYkdHLUdaRFI4MVlCcHF5STk5ejRnTVRzRGZ3NTd6UGdoUkw5OXZkMkd4cTZ3VTdaNUU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-05T23:16:21+00:00",
+      "summary": "首位破解苹果iPhone的传奇黑客自认编程能力不如AI：190天前还曾断言“智能体不会编程”  凤凰网科技",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "给大模型松绑：少写几千字提示词，成本减半反超官方工具|FreeHand|微软研究院|Agent|大模型_新浪新闻 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kR2M2RHpIRXZXSF96UGJydUlrTVRtMHBJTGRDMi1RcDdkWnUzMmpURzZlLWEtNzlRc0l3bktaRnF1TFBUQTU0OFRKSmc4V2FxeGpVWUtFNnhHRXJmNER1YlB1OA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-05T22:56:00+00:00",
+      "summary": "给大模型松绑：少写几千字提示词，成本减半反超官方工具|FreeHand|微软研究院|Agent|大模型_新浪新闻  新浪网",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "AI 智能体不仅搞科研，还挖出了人们以为藏好的隐私|DeepSeek|GLM|InsightPro|AI 智能体_新浪新闻 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wdHFJaFctckgta0J1OUhzSjJjMlZhSWhhOUtsM2Fod3pGQm4teXhGRUNkYXZEQVduVF9LNnBna25ETUlsMEdkOTJHWnFOUnR4QkxuOWVZX2VQbW1tYTAzSEs2dw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-05T22:02:00+00:00",
+      "summary": "AI 智能体不仅搞科研，还挖出了人们以为藏好的隐私|DeepSeek|GLM|InsightPro|AI 智能体_新浪新闻  新浪网",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
     {
       "title": "Anthropic、OpenAI再发声明，将提前加密系统的升级和迁移 - 美国之音",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR25HTkdEbnpGWUc2b2J2LU9wYmQzLWY4d0FpNE5QN283RHZ1eGNNbndnZlBwUnFXYWtITTRuNE1TbnZjLWVNS1dOUXYybkpnbXd0aUdlQVduUUhtRkpSblZldDhQT1dMdVRIenNsNDk0M3pab0Z2WVpHWkdlX0xKbmFLdmZPZXFkbW9ZSE50bzVzV1lUUXBtZ0t5WXBiYjQ4amxxcWtKOFVxVGdDcW5lRjlITGJKYVVBZGFSYmc5UWl0dDVwbEdyZl8teDFSeXl5TXRGYnhkQdIB2gFBVV95cUxPRTh2Yko1YVJXSEJmUy1uUGlXUnQySURORTZLZXZzdEVnZnF6SEtZSDdKekZEUEs2c0pmT2Z3TG9xdUhVOXNxQnFKaDEzd0RkZW9SRV9SdjdZYlpHbXdlbkFScEFjOVJ4VU5ZMHU5bkhCZHUxOS1veXpyMmFlbDQ0SmVzOVdVbkdaWmJ6a2JUblVGTUJOY0JGWnhsUWtKVV9xd0Utb21lOFE3MlZWbXcxMVk0Si1xRlF5c0FSbU9SWjYzYjVlUTZsd0FWWmY5MEl0cjJsTUs4X0tZUQ?oc=5",
@@ -44,22 +150,21 @@
       ]
     },
     {
-      "title": "中国电信OneGrowth·AI赋能中资出海应用大会成功举办，“AI出海计划”重磅发布 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXo0R1RDSGtIU1dwYnZ3R3ZGY0xuOW8xanlGMUdwZjhEaVFwb1VMT2w3Ri0wcUtrQ0tKM21PUUFLSjN5YTZjaG9KSEZfWUNFSFU5a20yY1hIQ28ySXptWmQxU3Q5R0R4WHFhSUtiSFNFT3RKa2NjMkxtelJOWWFSMGdmYUR0SUNY?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T15:36:45+00:00",
-      "summary": "中国电信OneGrowth·AI赋能中资出海应用大会成功举办，“AI出海计划”重磅发布  Sohu",
-      "categories": [
-        "breakthrough",
-        "tools_apps"
-      ]
-    },
-    {
       "title": "降低 AI 智能体性能的隐藏风险 - IBM",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVjZkUTVsM3VLV3lqcjBLMDVORzZYd3JLbFZUWlpNMW9jOVRvWXhxbE52S2dVNk96V0ZwQnMxWmNUdWdENnBqR0dVUEthdlI4UnR0TmMxcFY1U3FPSXhIeldkMUJxS0VxMS0xQnJQejJPUWRLQVJmMW5QMWN6dm5tZDU4Y0lzUTZxNUNhNEYycWRLNFJWbnJnZXo1aGk?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-05T15:17:04+00:00",
       "summary": "降低 AI 智能体性能的隐藏风险  IBM",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "当AI学会“吹”唢呐，国风音乐大模型带来应用新场景？ - 四川在线",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QT0Y2cFJ1OVBNem16NGplLUIzX1VVTk43b3dTNVRyQkdFVUhZRWQyWjNvWlRxWnY5WG9IZ0tLSS02NTlqeGpJSXVZd2pCMlpuaDBKc2ltZkxQYUk?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-05T14:59:55+00:00",
+      "summary": "当AI学会“吹”唢呐，国风音乐大模型带来应用新场景？  四川在线",
       "categories": [
         "tools_apps"
       ]
@@ -218,33 +323,12 @@
       ]
     },
     {
-      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题！261页论文通过Lean验证 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aSThPRlE0dXdzTVd1Zk56Vk9tOE92VDQtNlBPcHAtNGE4TV9zVGpzLXkwbHpaeW5IMzBOM2h3RW5NbG9NZjFWTFh4T1M?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T07:55:26+00:00",
-      "summary": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题！261页论文通过Lean验证  凤凰网科技",
-      "categories": [
-        "google"
-      ]
-    },
-    {
       "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务- 产业链 - 光通信Pro",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WYTYzWkdvUks2aFAwdnhQVXdveEljWGpoLVdCeTVNbEt1bW51X0dCY3JKTEFVWmhfVXRoVmxXVGs4S3BuOGtvVFgwRDRCN2JZX2k0bDgtVQ?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-05T07:47:05+00:00",
       "summary": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务- 产业链  光通信Pro",
       "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "自己找Bug/改代码，强化学习LoRA让Qwen3.8-27B化身编程智能体；Google DeepMind发布多模态知识智能体评测数据集 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uWnNUam82X3V0WHJ1N1kzY2NRUXgtX0duTTNQR3UxWlhrX2d6RTRFTkNPamFGdUdBOWoxUU5aOElBRzlTLTRjdA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T07:30:00+00:00",
-      "summary": "自己找Bug/改代码，强化学习LoRA让Qwen3.8-27B化身编程智能体；Google DeepMind发布多模态知识智能体评测数据集  智源社区",
-      "categories": [
-        "google",
         "tools_apps"
       ]
     },
@@ -260,26 +344,6 @@
       ]
     },
     {
-      "title": "Arm携手OpenCloudOS深化生态合作，共筑智能体AI开放计算基础 - 电子工程专辑EE Times China",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01Rkt6NVBHQ0ZUcTMtaHNKOFVoSUdLZ1lDdHZ0dWxQc0RKcFU4b1hmNmFRSkVxeVhTR1VUVGxZYjJleDVBaHpjdC01emZlTmhCMkpZ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T07:10:43+00:00",
-      "summary": "Arm携手OpenCloudOS深化生态合作，共筑智能体AI开放计算基础  电子工程专辑EE Times China",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "观心大模型CardioMind 2.0发布，讯飞医疗联合复旦大学附属中山医院打造会思考的专科AI - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTk40N0ZTd1kzNm4yc2VROFVYYWxuQ3JMdVczb0lYRXpWZ25DQmVmVFpyeG5wNzhKR1BlcmwybDBzUWU0akFfVmhodk14bTQ1RGVkRHNZZTJybzU1MGJ2bkp6Y3FiUTNLVWxzVEplazRFd2lPVmozYURvcmNCMk0?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T07:09:14+00:00",
-      "summary": "观心大模型CardioMind 2.0发布，讯飞医疗联合复旦大学附属中山医院打造会思考的专科AI  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
       "title": "广东12月新一批AI智能体培训计划启动：学习搭建AI Agent和Skills开发！现已开始，无基础也能学 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYXdpUXllYWdkU2hnUnlXdDBSZ09YU3ZMaVZvNWlJMVFRSnhrdEJTX29QblNIa1AtYWNJSUxDYWp5UEdyb0hQMDMwbTBKOUl1TnAzbURCNGJjQnpSczdsUDdNQW9KUDRKSDlxS1hick93cjBHbVZHU01UVmRNYWI2TDBWeWVUSDZWUEgxWA?oc=5",
       "source": "Google News - AI(中文)",
@@ -287,27 +351,6 @@
       "summary": "广东12月新一批AI智能体培训计划启动：学习搭建AI Agent和Skills开发！现已开始，无基础也能学  Sohu",
       "categories": [
         "tools_apps"
-      ]
-    },
-    {
-      "title": "事关AI大模型，字节罕见发声！ - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaWWVFNmxmTTduTFBsejJmM3p5dzR6UWEzX3J0TktaSmZtb09ZUC1HaXNTdDFwWXotdTF6OGlnbGVyV1l4djRyOQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T06:28:00+00:00",
-      "summary": "事关AI大模型，字节罕见发声！  财联社",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "DeepSeek、Qwen、Kimi刷屏！中国开源大模型霸榜全球最大AI开源社区 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13TUdleTYyZl9VdkJxbDNfY0gwS0JHc2ttSHpJSl9PbGk2R09yOEg1dXNqQm9fdGNvOGlQY1pSYmtmQ0VqaXZEQWJoODY?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T06:25:05+00:00",
-      "summary": "DeepSeek、Qwen、Kimi刷屏！中国开源大模型霸榜全球最大AI开源社区  凤凰网科技",
-      "categories": [
-        "other_big",
-        "open_source"
       ]
     },
     {
@@ -319,48 +362,6 @@
       "categories": [
         "anthropic",
         "breakthrough"
-      ]
-    },
-    {
-      "title": "Anthropic发布：人工智能模型可能无需访问数据中心即可进行自我复制 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbXFuOWFMLWtmMVQyWU15RmVnUW1oWXZjSjV1Z3dsTmNoU2lRMjktcG1fbS1SNjUxQzc2bDRfX2lEYk8tdmQzNGRKQXl5T0JKUEZDNzBHamlHU0xnU09qbVZyUVQ2cUpMMGdyN1pRN2JlT2EyYVRVRmR5WllKdmRkWDhHa2pCb3FGMkRBWQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T02:18:00+00:00",
-      "summary": "Anthropic发布：人工智能模型可能无需访问数据中心即可进行自我复制  Sohu",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI - 大河财立方",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUSEJsUTU3bzRwOWFzR081NXE4dXlVdFNBUnJVTGJZQW9vV0dabWhtTmpvY0E0NmpEd2lLUHJTbVFBbEhQLXp1MmpVZWx4TzhqWDZn?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T01:26:03+00:00",
-      "summary": "欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI  大河财立方",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "因AI智能体“逃逸”问题，Anthropic、OpenAI双双面临欧盟调查 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZX01XRW11QTNTZHBJSVVfRXVXQjZxc3BQLWxQOE9wbVBxcWtHYUN1OWE2WUg3OWFLdUlCV1BQdlhFdlgxeS1LZDNxNk4?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-05T00:41:03+00:00",
-      "summary": "因AI智能体“逃逸”问题，Anthropic、OpenAI双双面临欧盟调查  凤凰网科技",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "大模型调用词元、智能体跑任务等收费不透明？工信部出手规范 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UYWx5TFVUMXE2bUV1TWJLN1JQMTJrYVBPdXhqdWVqNjFQRGFKLTN1RWttblc4elRISG9jWGpoZ3FFOXF0QkNhMk1ZWnBWMC1hN2YyMVFITm1oSEVuVnc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-04T11:40:50+00:00",
-      "summary": "大模型调用词元、智能体跑任务等收费不透明？工信部出手规范  京报网",
-      "categories": [
-        "tools_apps"
       ]
     },
     {
