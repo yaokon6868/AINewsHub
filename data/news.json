@@ -1,35 +1,315 @@
 {
-  "updated_at": "2026-12-07T11:20:24.586403+00:00",
+  "updated_at": "2026-12-08T00:41:08.416300+00:00",
   "items": [
     {
-      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证 - InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mQWdycDU5YmIydTkxUzFxR0s2ZS1aZlVpeXNDZE1ianFFTTh0QlRncmlkZzFXNGMtYmtZZS1QV2ZrdlJMUVRLaFllcDNJaWRGa0R6ekRWN1BDbjh1aWc?oc=5",
+      "title": "英伟达、微软与OpenAI携手，打通AI智能体互联 - 人工智能",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUkwOGpfbENPU3M3ZU5LVThSVml5cVhoemFwZXNTWTFlQXVWZTJxYWhvR2MzeUpqYUNUVjNTYW1SQzNfbU95cE1pdzFRUVRYY1E?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-07T11:03:23+00:00",
-      "summary": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证  InfoQ.cn",
+      "published": "2026-12-07T23:54:00+00:00",
+      "summary": "英伟达、微软与OpenAI携手，打通AI智能体互联  人工智能",
       "categories": [
-        "tools_apps",
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "美国国安局考虑限制AI辅助密码技术研究 - 中国青年网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rNlRXckg2N1VtbjJzcVZ1blNlenczN1ZKcUxFZzdiSW16RExVdlNXZW5ueUY3MTI3Q2w0M3p1emVOd3NIM3lySGJFX0MtdDl0UTJPLXQwWVNOYk9kbjlxYVo0ZUpiQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:52:00+00:00",
+      "summary": "美国国安局考虑限制AI辅助密码技术研究  中国青年网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "美中安全议题蔓延，人工智能引发密码体系冲击| 东亚日报 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PWHZnVmp2aU1xR1k1YXF3UkNYWlNiS0g5MHM4MzFYUExWQ1JzVUczQWQzMUxsWEJISVZ5ZHBwUTNPRWlkazNpaWNfTkFrSWUweC1FZjNVdml5VGRkc0xMclc1Qzc4UQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:37:00+00:00",
+      "summary": "美中安全议题蔓延，人工智能引发密码体系冲击| 东亚日报  동아일보",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "美股异动丨Anthropic盘前跌超3% 美国国家安全局要求暂停AI密码学研究 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1ZjamYybVBDQVhtb1Uyb0tFQ1N1Skx5eTRmYkdwUnhOdHJxSEwxV0hjRmRQSk1LOHZJN0dQMjFpazJRS0JxQ2QyQnRnUjlrS01fczVvRjZzZmJpMUZsSDFpczkyOHYzeUszdjZWenpRcGVRMUxXdEkyUWp0TFYtemlmWQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:36:42+00:00",
+      "summary": "美股异动丨Anthropic盘前跌超3% 美国国家安全局要求暂停AI密码学研究  新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "当商科教育站到变革关口，上财商学院以“数智新商科”探索破题 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01OGw1VGZhMDJtVW1UNndkTWdMNDVLd0Yxd21UWnNVa1NHalp1TkZ2YjV2cGQzX29EVy1kSHRlNXc1Yi0xamJ3akI4QXVpaDE5aG9LTFhNREp0Q3RrR3FkdVZsWmVWb3cwaTkyczN2enVFUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:34:43+00:00",
+      "summary": "当商科教育站到变革关口，上财商学院以“数智新商科”探索破题  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "戴琼海：人工智能竞争需要夯实基础研究与人才队伍 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2RzRDRSNC1qU2k5TnZLRll5YnZOWlBqblMycm81bGVLZTBWZVZBOV9zQmlvd2ZISTM2R18zbEQ4YWNrOFRQSVRhWmptQ2VHcGVrS1p4cnRaWVI3LWNIZ3pYbHZFZGFzN05ZMHh1Ui15WjFHMEhhMXpyejJ0bWp6ZzZmRnhKLU85?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:33:11+00:00",
+      "summary": "戴琼海：人工智能竞争需要夯实基础研究与人才队伍  Sohu",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "究竟｜AI攻破密码学是“狼来了”吗，安全风险有多大？如何防范？ - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XZ3Z2LU9XMklWSzRDelZFaE45Nk1ORl9jdHNPRzFyc0NLelRZTkZpNzRxSXYxeDlTcEg2MGtkcGxhLXJ1V0xRMTBrV29TMUl6SnZNZzd4OFZsNU9uNTRfWA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:18:00+00:00",
+      "summary": "究竟｜AI攻破密码学是“狼来了”吗，安全风险有多大？如何防范？  ThePaper.cn",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "智云城市构建普惠AI服务全新范式（附图片） - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2RfVWNlaDJfNW9Xc1RLNVMxdTk2ZkRhVnh6Yk1TVm1zUC1uVFpNS1hZREdhQkktQUdyWElKUzJlM0ZwVVRQZ1BYNjdCUzlsWlJoRHZKOTBNWXlzcmxWbjRPdTBPbUlWemlDLWFxSmExWmhsMUg2MVJYUUZ0ZlRqandhU0pDR0RvQXIxOA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:07:05+00:00",
+      "summary": "智云城市构建普惠AI服务全新范式（附图片）  Sohu",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "我省构建智慧农业新格局 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xbGdaUW9PV3dreVJoWUVFeVpYSWQ2MkhYbjVRQjN0UjRZWGJWemRJR21neDdKYlJOQmFGdmx1NDNPM3A3OXhhVXpYZk9mZVlDSDFXMFdWVXVmMEZVR1E5VVdMVHA2YjgtVmNJSmcwR3hHUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T23:06:38+00:00",
+      "summary": "我省构建智慧农业新格局  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "法国公布首批人工智能风险评估 寻求在全球安全讨论中发挥更大作用 - RFI",
+      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQTXBLMUs0ejVyclFkVHJPRXp2TVJwcm1qdElleUJQXzU2bW1ORFpFMm9ET1V4X2RlTzZUTU1VTS1rcDdUTmR2emIzeGExU2pyeTczNlEwTVJTUXJxcWREZElhamF0VHVHbEpyWmIzNkVzOW1YYzlfMUtSTVU0b3JITjRDZlhSYkFPeGRaa282Zmp0cWIwUjNLanpBX0xjSUxNUUZkTnlQc3BJSkFCUkVDdzZQZzN2c293ckhpS3dwc2JDVXhDSjA2YU5paEp6SWRzVU1qNER0bEYxYlZpVDNnS1o1YjFqSy0yaUVfZU05bXFxeXlPdHZHQmw1eWhRdE9jZ0JnWU9QakVmZG94dTcxYktHbHdWRjE1aS12NlNiRjVsUVlNMGlIZ3F5djNZY2JNTXJRLS1iXzgtUmVDMmI2ZG94OXFoY05yT0VCXzlSUzVTNkEzM2dldHJ6TTZ4dDZ3em54MTlXYlZBNXpvdEE2c0tNLVh0dEJCc1ltNlpJeVlCZURQTXl0eWJ5TFg2c05PVEw3X0FCUnY5T3Z4dGhEY1lWYkE3VjlGSHJ3QV9HNzdLcEtQWW5IeklOb2l1NUxEcEViN0pzbjA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T21:23:07+00:00",
+      "summary": "法国公布首批人工智能风险评估 寻求在全球安全讨论中发挥更大作用  RFI",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Anthropic首席执行官：美国不能单方面暂停AI开发，除非中国参与其中 - 美国之音",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRTRHbnZCRWI0Zm8tRTlBaWlWakdQVl9IdGRldjhsbW1MZ1hKWUNkMTI4amFZMWVxa2NlMTNuZ0gzdHk0WkxWSWwwd0Y2c2M3ZkxuRzByS2FCYlN5NDc5OG9hMHBDQnN6dXRhdUJQWXBUN0loZy1XeDhteGRCNi1pUFEzaHZ4YlFDWXJoWTJZOXB5YXhKa1ZIUTNyeGozLWlvV1pNTUZibnRqbS1xRzQ2RUZOV2QtRlYwdFB0NjB5RkHSAcMBQVVfeXFMT21xRlQ5VVNrYmwzSzV5Q3piU25YU05YRlhtYXQ0U0tqa3FsSGhyYUF2TU9wemdRbWZYTWNwckVkSi1Bb2VibEo4Z1BfSVBMbWVXLUUtYnllcXB5aFJLbEZ3ejRrSHlveGZIVzJPeFpjY21LLVQyTUl3NGNfVUJmTDhONndvOEJ4UUFscXE2a1RPOW8zQlh0TzlVY0RwbDNPSG0yXzVDcGlaSTVqMzNDazA1QVdHdC1vTGpyWjNWdlhydmNz?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T21:20:08+00:00",
+      "summary": "Anthropic首席执行官：美国不能单方面暂停AI开发，除非中国参与其中  美国之音",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "成都东软学院校长勉励学子把握人工智能时代机遇，勇担科技强国使命 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZlZmQVFENzZJaVJwd1JGOXkwdk9oNTJWSEFCVHZncVNjXzJNY0JoRW85SFN4eHFQWFl1d0t4WXFoR2lvbmh3d0xNR3BFTUhGZU9nV1RZNjM4Rlg5Q1ZWOGpQZi1FT3BjSXVwMl94em81ZTJZcVpzdV9BS2ZVaVE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T21:17:56+00:00",
+      "summary": "成都东软学院校长勉励学子把握人工智能时代机遇，勇担科技强国使命  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "香港再添AI智算中心打造算力与海缆新枢纽 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00dVVBZnpOQzNERDRJRThnMDNNaWFtUTl1TG9WM0tVR2g2d3FfOGVJTmZUUkxBRnRYeG53c2V1OXlzRFNDN1lWOFJXdGlKU2pPZkN0TTFuWFNmcHoxdmd6MnE4VS1EeWg2T29ycVptMm0xU1RheTRmRzFBVm1xeWs?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T20:56:00+00:00",
+      "summary": "香港再添AI智算中心打造算力与海缆新枢纽  新浪网",
+      "categories": [
         "chips"
       ]
     },
     {
-      "title": "AI也能当审计员，这款智能体让医院管理“更聪明” - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanpaSERjdzljVTlGbVVsT0pNRElSa2o2am9qX3ZUZUprTzdHQml4MDRoT25paWRsVjQ4NHUzb3VMSW9SX0NVQmFtRUtYblpRM2ZtbnF3b0c0eDBGdVg0aktDSThsOHJMTmVMMWRPb2J4WGhWcGR6SE1WMHNQZWRaYWEwNG1NOThl?oc=5",
+      "title": "台湾经济部：正与美国合作调查超级智能服务器转运中国一事 - 美国之音",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1lSQVptbHBIbUlMRDRRNUh4bl9ld3RXVWJhZ1Rfc0JrczdIYS1DaWtaS2hmUVRpVkdrd2NrTHVqSzF0UHE0Q1J0RFhqZ2tlUFY5ZlJjT2ZaUjhBTllxLVlpdE52dXpGVExFNlNYWWN1Q1pPQlNOemxiRHpNQnRPNzhOUlRJd1NDeDBPd1ZKTW56RE1uU09NMnF5SVVtZnRHa1lqRVFqVkJwZk1WdXBaai12Y3JIRzdBQl9PMnVjdHI3TWJiWGfSAcgBQVVfeXFMTjYtYzlObVZ0X210RW13ejZkX252bEcwQlZFd19vRTdYZzMzaEhpNDNVbThLYUxyaDdCSHlsMl9JZl9PWWFsSk9wRVY1OHo0OGVVNTRSd0lUUFkyVVVFeUkwRnNUNjVQaG1XOUo1SVhKOW1kb2Jzd1U0LXZ5MDE5WFg2MU1nYTJZMTRndHg3eWVzSDJuNHN5SVRCZGVvTFZHaDcwR1haY3dIZkk0NzlfWEZWZU1TNjFLTWdnZzNzemd5NnBCMF8yRkY?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-07T10:58:43+00:00",
-      "summary": "AI也能当审计员，这款智能体让医院管理“更聪明”  Sohu",
+      "published": "2026-12-07T20:52:20+00:00",
+      "summary": "台湾经济部：正与美国合作调查超级智能服务器转运中国一事  美国之音",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "以融资结构之“优” 促人工智能之“进” - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMC1YTkZ1aWFENWEwa04xSG1TSjgyZTVXZzFTM2hYVzFmUVZXc1BOMkMxQllMbEVkQnU5YUhtWnpfV0hoY1I2WExUSFlMVUpXWm1RV3pEQkxkajJUTnBiMms1dzFzMnN0Sk9lRmJSQjRsQkE4U256c2w3V2FqUTk1RGVB?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T17:44:23+00:00",
+      "summary": "以融资结构之“优” 促人工智能之“进”  新浪网",
+      "categories": [
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "我国系统布局“AI+自然资源”创新应用 到2030年，AI深度融入行业全链条 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HMUJfUTJUVGZPVVR0TjhEdlpCQUF5RUMzYUNHYllBdVR1V1VmYy1fYzAtRTNyVVhpQXpYYnBkem5aZ0otVHhmdmluX190TGJPZURsVnlyYWF3ajFCaWJ3WHEwaTBTV1A2d2x5OVltNjAwUFVMTHdjM0ZuSGtOUnM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T16:50:07+00:00",
+      "summary": "我国系统布局“AI+自然资源”创新应用 到2030年，AI深度融入行业全链条  新浪网",
       "categories": [
         "tools_apps"
       ]
     },
     {
-      "title": "国产大模型的天花板，不该由英伟达决定 - 爱范儿",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52WkFDOVNUcE0tZTU3Sm9HVmc1dFQzWHNxTzFob25GbjhRVnRVWEFpSTMwdUZ0dDh2RmFLRG5PSkJKdVU?oc=5",
+      "title": "聚焦人工智能赋能高质量发展，第三届“京沪论坛”在中国人民大学举办 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzQ2VSMWI2ZTE2dWJKamREbjdJNHFwbG96WkxLUG0zdk9yVkh4MjJhcFk0cEh4Tjl4cXNoRWlNTUpuUldtcmNhMFVMYnRuZTBVNEE?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-07T10:47:24+00:00",
-      "summary": "国产大模型的天花板，不该由英伟达决定  爱范儿",
+      "published": "2026-12-07T15:37:00+00:00",
+      "summary": "聚焦人工智能赋能高质量发展，第三届“京沪论坛”在中国人民大学举办  Sohu",
       "categories": [
-        "other_big"
+        "other"
+      ]
+    },
+    {
+      "title": "中科院提出20个人工智能基础科学问题 瞄准通用AI底层理论 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13cHBTZWhwZTl1TlpQMnQzLWw4WXF1N0xZUnZoY2pybjcyR2N0aWFpdFFJSEdHeU9idWVqQ05Pd2Z6S0pkZVlCNTZoU19CemVZbkZOWlA5a01PQzJWN0JDTzVOeXZrX0Yybi1fSkpVMGNSdw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T14:57:50+00:00",
+      "summary": "中科院提出20个人工智能基础科学问题 瞄准通用AI底层理论  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "张一甲：AI第二序章——2026年人工智能产业趋势判断 - 智慧城市行业分析",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHlZbDV6ckFMZUM5UFItMGxHcWtQdE5BT04tWFhzNVFoU25Nb2ctVVBJbDZMS09LTTFyVWR1U2JJU2dMLXVpSVJWVnhJdGRBWXNBalJsYXNVMmxoU21VOHl5elFjeWw4Q3QtZS1qVmo4TGtocm41M2ZmN0RUTzVUWV83WGdOWTNrWWU0c0R0dmYtRGEzSmk2N2JWYkdaX0pHUzFOZDIyblJmWFRGamY2RzlhUGxxeUU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T14:49:00+00:00",
+      "summary": "张一甲：AI第二序章——2026年人工智能产业趋势判断  智慧城市行业分析",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "AI发展，怎样提高群众就业获得感 - 红星新闻",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rTVdyZllLUGtFRHBJNzYtY0MxTFBZSENPMC0xQVk3cUpKaUlzNVJiaVl0Zm9wN0tIZFE0MDIzbXdOSk5zOTBDRHhnOUswVjQtU2xyaGllaUVlQ0ozNDVnRUtSV3poYU9aTzJrcnVQTk9yQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T14:33:15+00:00",
+      "summary": "AI发展，怎样提高群众就业获得感  红星新闻",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "四家株企获省级人工智能终端产品认定 - 湖南省人民政府",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2VqYzNoUnBuNkpoS01EZmFpOHZnRlVWYjV2VmZaVXdVLW1jYkRUZTg1ZUZuN1hpNDdCSGRhdlljeUpJYkhMVlFFNTlPYk5iVU41c1l1aEFLWS1YQmVfWC1XckU1TzVCS2JuZHozX00zdFo5Uy1nMmpqdkotRHZQZXFVOU96MWxw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T14:28:56+00:00",
+      "summary": "四家株企获省级人工智能终端产品认定  湖南省人民政府",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "“数智”联中亚 南京高标准链接“世界新窗口” - 紫牛新闻",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zTmU1NmgySEJFOWtwcVFIekNaUHpkTjNPcFc3OVp1SndSdHBTMWtEY3d3THpEUWZuYjBTbW95cTlERzJ1dW9mTnE2VjhRTlVTckFFSkFuczFCLXFwRFRyaXJPRUZfckdW?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T14:23:00+00:00",
+      "summary": "“数智”联中亚 南京高标准链接“世界新窗口”  紫牛新闻",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "首都互联网协会发布《人工智能服务提供者未成年人保护工作指引》 - 新京报",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBESENCUU8xblRZQ1A2aUkwb01IM2s4a1VWTmpFMG85R3U2dl96NmVKcUZTVkRNR2dQZVNLeEF6UlJqbEN6LUxxM0U3Q2VrYWYzcGxnUWhFaVI4QUczdWJZaE9XZFQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T13:33:00+00:00",
+      "summary": "首都互联网协会发布《人工智能服务提供者未成年人保护工作指引》  新京报",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "吉林加快推动人工智能规模化商业化应用 - http://www.jingjiribao.cn/",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JMzFPNnpyTkYtUEgzZmRDR2c4cVowbmFtYTVfXzBLNmFuZUkwWGQ1WUhFOVJnWUd0SV93bHh0TldSVExta0MtT0w2ZExFUnNsd2x5bVpsYVdVZWczODBnakNTYw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T12:20:28+00:00",
+      "summary": "吉林加快推动人工智能规模化商业化应用  http://www.jingjiribao.cn/",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "人工智能打开新空间 山东推动人力资源服务迭代升级 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGxKbmZCSUJDWVFtTnVsMFhzVTkyeDN6VU1jLWZjdTlodXZpVE5GZExybDV5aVd4WjZMQ210bE5ZX1ZWcVl0dXJYZklHNXZTQkhINXNwbVRDeFBFUngxTFoxZXZpellFQXlKMDZPeVlQT0tudWZ1WExIZ0xSekFYNW1VNlFHdG1O?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T12:07:49+00:00",
+      "summary": "人工智能打开新空间 山东推动人力资源服务迭代升级  Sohu",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Anthropic掌门人：除非中国也参与，否则美国不应暂停AI发展 - RFI",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZ0VWdGZnNGJNSkFFOVVlOGhaY1hCZElSd2RrelVvZ0VBWUZkdGxyMzcwcUd1QVdWTWJTR081UWVBa19aMkxFTWJwRHctbTlnZHV0SFNrR2pqRU9qTVFZamdvNzNCV3NCZXVSUDBubWJLcXQ4YVc3RHNxcFJsZFAtbmo4RkRPZjc4YTUyY2VUZkRDOUxiLVBHZGs0Zkl5d2RJOE94QXJEeEpFLTZydHJDZ09HQS1LMGZvQ096SmxjTTJSaGN1QUdWYktfeWRpNklRTmdIM0p3RmpnOC1kclg3QkdNdG1vaGM0NDBrUExOdWJmOXBPaFZIUXYtOHNyeXgyTzBYMUJEYUxpWkpvX1Q4VDJCaFFnV0s1QzhkZVVTVHU0NFU2b3ZFNV8yWnpCbEU3aUN1TWxINEpCdFFQelhYa1dtejZlQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T11:53:18+00:00",
+      "summary": "Anthropic掌门人：除非中国也参与，否则美国不应暂停AI发展  RFI",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "70%检验项目可AI解读，广东医企要建100个县域医共体标杆 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0JtalZvbm8ybnpKT0ZiUEZUc0c1QXVDbi1vSTkzRXByeWpHeHphVjFIM2QwbjZvM3ZTM1pQYnJhcVE5ZWxqWWxzY2pzanhCV0ZaQmZIOE5RZkdpLXhOc3l5VzhXekdsNmNtRjZLSU5JNE5aYkFZMWIyeE8zVEw5Rm5xWmZxTHl1VWswMGRiTQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T11:40:00+00:00",
+      "summary": "70%检验项目可AI解读，广东医企要建100个县域医共体标杆  21财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "人工智能如何守护粤东海域？汕头航保多项数智化成果投用 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTJla0duSXJUOVlSSVpjY2dFVjNtT2R5NGxQcnoyTzk3Rk9LZnM0LWUxVHV4bGZIYXYtcjd5UVpzazhaMERpLUVQMEMtZmEtOVJsN1B6SFVTVGthQjFxdXE5VXBOc2ZOaGNGS2xINHc0YUVvYTRGcEZGSHo3UXhBN3BJNFF2RklhaTBxeg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T11:27:10+00:00",
+      "summary": "人工智能如何守护粤东海域？汕头航保多项数智化成果投用  Sohu",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "人工智能赋能高质量发展论坛在京举行 梨花文化分享“AI+文化享老”实践 - 央广财经",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xRElNQlBUYjZPUWZCX2ZMRG9BMjFIWWhUN19TUXJXa0ZWNWdNcGlJMlA4NzZqYlo1RlJXOEtaRVdoVDAyN1VCeC05LW5LVFJ2RHVqZUdiVnA3R2RzOWRWZm10ZFNEM3lMbmg3aUZyMA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T11:25:25+00:00",
+      "summary": "人工智能赋能高质量发展论坛在京举行 梨花文化分享“AI+文化享老”实践  央广财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "《中小企业人工智能应用参考读本（2026年版）》印发 - 安全内参",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XYjhrOWdEclRlcGU3RG1VRlJTYjV1MDVjTzdENWRwblF0WHBCQmo1Tm1YOE44dDVueUlwLVJjekRKZHRQU0xfVDcyeEUxZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T11:05:35+00:00",
+      "summary": "《中小企业人工智能应用参考读本（2026年版）》印发  安全内参",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "2026粤港澳大湾区人工智能与机器人产业大会即将启幕 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2VsX0E1YmU1QkpJbXpxck9XZmVQRF90bVJXVkR4bnczQTB6NjJCMElQbFJCd0FFTUZtWlVqeFl1Nm5DN092TzZmaHU0eW5zZDNFd1hlSV9lWFNvX3ZfVW9vSWhRaGlLek15Z2J4WThFMWRvRFRRYWxDeDdLT0U2NjcwZVk5a3cyTzlKTTBDOA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-07T10:58:00+00:00",
+      "summary": "2026粤港澳大湾区人工智能与机器人产业大会即将启幕  21财经",
+      "categories": [
+        "other"
       ]
     },
     {
@@ -43,102 +323,11 @@
       ]
     },
     {
-      "title": "鹰瞳科技发布无创光学脑机接口PBM大模型 倾力打造第二增长曲线 - 证券日报",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tRDFOb3VqRGlhWUh6WmFFZmY1ZmUzRU5teXliNnhuNWhvejZycDF2b3c3aWFUX1N0WmR0VGEyU0g4VV9JUlRDTEV6d3NTVWNTWFRXbEVTTlB5bWpUWGJxcmdvUGJta256SUQ4c2tMNA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T10:03:00+00:00",
-      "summary": "鹰瞳科技发布无创光学脑机接口PBM大模型 倾力打造第二增长曲线  证券日报",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "助力产业协同与内容创作，WPS携两大AI办公智能体亮相珠海航展 - 广州日报新花城",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTBlZ29NWVdCc0dKb2JpZTNBdWVqN0QyYnh3bUlpZl9VakxJUlZLb1M1QjJxU3JYZE5pTWJ3UTBqT3p1MHM2MU9NMHNPTFMzclprT2VWRXRvYmZrc2NLeDg4RnJleDc1cHNCcEJHYlJtTXoxYWdCdTNOdUw3RVFCYXNNRHkteGFZd0E?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:58:17+00:00",
-      "summary": "助力产业协同与内容创作，WPS携两大AI办公智能体亮相珠海航展  广州日报新花城",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "安擎为清华脑启发大模型项目提供EG8621A4服务器 - 观点网",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NeHJoclFTYzUzNWhHNHFZMVR1Z1IyakFreDhTTDVTNnFwUjZ4UzNOVmlrY3U1dkZKSUdOeERkS0VrLWNhVllscEVGNi1PbDk3Z1pHb0JTSXNkNTdDY09UV1pR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:55:13+00:00",
-      "summary": "安擎为清华脑启发大模型项目提供EG8621A4服务器  观点网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "智谱、阶跃星辰、MiniMax接连上新，大模型厂商盯上了专业软件的生意 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2lRWDNCM1dkY29uOW1mVlFsbzRvQU9DelpJa3ppZE9sZkU1Ulg3YmRydDF5WWJKVUZpdGs0V3dPSk40TmJhbTV5dkpjUzk0TWZzZ1NsTmlBc1NIZXJPbXFibENSd1QzTTBWV0V1d25yY1AzS1c4UlRxMkF1enBNMzVHLUUzYm5s?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:48:05+00:00",
-      "summary": "智谱、阶跃星辰、MiniMax接连上新，大模型厂商盯上了专业软件的生意  Sohu",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "12345热线智能体2.0成果发布 累计受理企业群众各类诉求311万件 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYU40R3BHbmFia1YxTVlkd1lZWDVfS2NfSWlWSGZIRzYwMTVDOTV2R3VQSDFNUFhJYmZiaG95eUQzbHZFNFVNX1VxTFgwcGJQbVBWNWdCYW50NzBIU3F1d0lKaTNDa3Z2V0NKLXVzQnVZRkpmMXpGOV9jQkZNMko0V0RJQjEtX1Ni?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:23:59+00:00",
-      "summary": "12345热线智能体2.0成果发布 累计受理企业群众各类诉求311万件  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "日照市第二批“人工智能+”创新应用场景供需清单发布 - 鲁网",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdDlvd1c3bkFoVjFRQkdPbWF3eGk5alIyYTNUVFg1clZjTlpIb09iYjFpanp4WlFIWk9CWEk4QnZia2VrdnR4YXQyNEtrclpmR2ZLMnRhaVpOLVMyejRWTV9pWko1dDRTcXRoTnpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qTVJ6Vk1BeFdMc3JBTncxSC1VSHFEU1JjX2FRbGRoNWlDVkZyQXNkR2VTSHFBR3ZnWHhBSlV3bGU4cUhyVDIyazdWSG9pT1BzLUMxT0ZhT2NUclota085T2F2U3ZZbmwwNjdsOWFB?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:14:15+00:00",
+      "published": "2026-12-07T09:13:23+00:00",
       "summary": "日照市第二批“人工智能+”创新应用场景供需清单发布  鲁网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "中国大模型调用量连续32周霸榜，DeepSeek拿下两项第一 - www.jingjiribao.cn",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wOVRTa2FZblZXbEVOWjEwLXBQT3IyWXhBd19LNTB5VmZUSGJMclJxcnFhangyRUhxVURsdFVpc2c5b1BsUmxwMFZqcEZEYThKalNfaXBzcXJFVDk2Z2VMcWJFOA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:12:50+00:00",
-      "summary": "中国大模型调用量连续32周霸榜，DeepSeek拿下两项第一  www.jingjiribao.cn",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "让 AI 芯片直接跟SSD 对话，把 CPU 从数据搬运里踢出去|MiniMax|MFlashKV|大模型_新浪新闻 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fNW52OHE0bW5ISEVMSFhJbDl2b3ltYm4yUGVQdEhkbWRCNzNsZzNWaU9kZ2VTaGFKTUVNNmhmX21TTm56Q3prRE5rQWVYdmtuYnBBNGc2SEw3UFVhaGdZYTJFMA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:12:00+00:00",
-      "summary": "让 AI 芯片直接跟SSD 对话，把 CPU 从数据搬运里踢出去|MiniMax|MFlashKV|大模型_新浪新闻  新浪网",
-      "categories": [
-        "other_big",
-        "chips"
-      ]
-    },
-    {
-      "title": "2026“天骄湾”杯——智创赋能创新创业大赛携手具身智能与智能体技术大会圆满收官 - 同济大学新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nbkpVS3Y4SHVSZzR3czF2V3NON2ZrTTBCamR5LVJxbS1odUpQdU5iY3I2bXR0NU91VVc4QTFxMXpHSzB2ZWVURG56WFcwVEZHNGgyTUpKcnFMdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T09:07:18+00:00",
-      "summary": "2026“天骄湾”杯——智创赋能创新创业大赛携手具身智能与智能体技术大会圆满收官  同济大学新闻网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon 北京 - InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbFh3MXl2NVhEaXVRQ2g1MVpHN1V6WFZFR1RHUDNHZjNEWGNtU1F0UlNEeWxNbmhfLURVMnZ5WWlDMlJ0aF9TeVBsUzdGR2s2UHVHaU9iSlR2ankxamc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:42:27+00:00",
-      "summary": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon 北京  InfoQ.cn",
       "categories": [
         "tools_apps"
       ]
@@ -165,150 +354,6 @@
       ]
     },
     {
-      "title": "2026金砖国家技能大赛DeepSeek大模型赛项国内决赛在江西落幕 - 中国网海丝频道",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBdE83UjR0YWdhOVA1V3k1LWQ4bEQxTFFxeGw5c2luNzNKYXlhN3VtQ0V6T0pqZjJ4N3pjVGlKNEJRVnA2bkJnbTBqZzI4dEdPSVlOTHhIQTg1eUF5Mk82a3VhaVdPQQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:32:00+00:00",
-      "summary": "2026金砖国家技能大赛DeepSeek大模型赛项国内决赛在江西落幕  中国网海丝频道",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "无问芯穹亮相2026腾冲科学家论坛：推动AI基础设施迈向“自进化智能体时代” - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yUHZOeEpjek8wYWFVejRGcVRNMjlVcnR1RFpmSEsyejVUWGtSV0hCd1JqRllYT0p5T2l2SjVXclM5aFlhVVU1WWdFcjRMVVZmaVhIV3RhMEhuSWFVeXc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:31:35+00:00",
-      "summary": "无问芯穹亮相2026腾冲科学家论坛：推动AI基础设施迈向“自进化智能体时代”  CSDN",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践 - InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFWGxHQzdkbHRobVByMWtQV1pEOEVoMEp2TnZreXd1c0pKVk1mREs0NlJZamhHNUVya3dqb1p3WHVZS0kzakNqdEJPcHFlbC1oZnNtU2hyV3paQ2JtWVE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:27:24+00:00",
-      "summary": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践  InfoQ.cn",
-      "categories": [
-        "tools_apps",
-        "open_source"
-      ]
-    },
-    {
-      "title": "AI智能体兴起下，消息称苹果高管克雷格反对重构iOS - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Uc21xdFhEOUozLVZ0bm9HamJYb2xjTVRBLV9pU2NWZENCbXpiT0dXZEtBRmF1c3dVYWNscmc0elR3d0x3bUlVLUpROTU?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:21:11+00:00",
-      "summary": "AI智能体兴起下，消息称苹果高管克雷格反对重构iOS  凤凰网科技",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "苹果暂不重构iOS，Siri将强化智能体功能 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xMlBYNVRNTFE0R0dIeWg1RXZ0U1V6czZHeS05b0JnN2ZZSllfT3VRaWhsa3U4WnhlclRTUFZTLTdnZ1h5UVM2RnFjeC1lOXJOZXJBLWV6VDExUkxkcGc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:19:03+00:00",
-      "summary": "苹果暂不重构iOS，Siri将强化智能体功能  DoNews",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "天融信：构筑智能体可信行动边界，助力提升新一代通信网安全韧性水平 - 同花顺",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SNl9XVERuWXhaWXJTN2ZhS3U3dXV6eXB6TmVxak9Ndng3NDhDcWc3MkowSkhmU05pMUZjVG1mb0pIYnRidTFUQVJUeWdBZlVxcEhKSkhFcVBuS2RjYVczeE5R?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T08:07:00+00:00",
-      "summary": "天融信：构筑智能体可信行动边界，助力提升新一代通信网安全韧性水平  同花顺",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "大模型融合智驾应对复杂路况 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wZm4yZ3VSX0s5UElYWEgzWVRDQmE0R2tKZkxhR0g2ZWRQcmJlYVRSNkJ6N2xvX3BSWURfSkNnbmdJVm9CRFFCWUNUNDctVTdhM2xfLS1Db1JFalZJZ3AzN3ZLZEpSRm5ZYzNWMEtpZFQ0cFE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T07:58:40+00:00",
-      "summary": "大模型融合智驾应对复杂路况  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "望岳谈丨不追“高大全”，山东如何“跑通”垂域大模型？_山东新闻 - 大众网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UZk80UzFhUnN4WkhfaHZBdnlTcWotQ19IOHNhd2NxUlpwX0hRM2IzMFVrUVNIUXJrS1QwUElJbXk1a0hZZ2V4MXBtdU4xejZlUGpNN1dRTFphRmJDMFZNWVRXdzNMQkNt?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T07:42:00+00:00",
-      "summary": "望岳谈丨不追“高大全”，山东如何“跑通”垂域大模型？_山东新闻  大众网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "大模型重估开始了，流量与估值谁能赢？ - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRkJpYnZOQklRZms3UVNVSXB3NDN5WWkyOWMwUS04a1I2Ui1mUnNtNXRJQVE1RVpjb1ZlckQ5Zmd0RGlLeUZ1MlkyNXhXYlU5dl9FS2FTRXlXYWxIMUFoOXktZUtCZXZPdFZaMFVXUVZaZmptQmhKODI1cm4zT0U1X3dRUndxSlZjUmF1TkZhcw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T07:02:00+00:00",
-      "summary": "大模型重估开始了，流量与估值谁能赢？  21财经",
-      "categories": [
-        "breakthrough"
-      ]
-    },
-    {
-      "title": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线 - InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFQUlaLU1Iejc2b0tUYXpiNThkcWdpVUFieF9wSldyUlRYdzlZNVFHdW5SNFpUMFpldVNnZ3BlZ0d3NWVlQU1nWmJ5MHFLemlxRmVhdVlsVmlOcFVBWmc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T07:01:50+00:00",
-      "summary": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线  InfoQ.cn",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U-Bench - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVdUai1na216dXdjZVljM0drWmJma19CcWtjV0RlWFl6bHJ1TzRDNUZCdHd6d0ozTXhvMFpuSUp6bVlxbVRhVE1uWUFWdk5OaWZtQTQwVko2cHlGeTFpQzBQLWpVOFpSU1F1VFNsSXVRS1ZHRGNKUl9zVDlRakoyZTVQUkpoMDI2?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T07:01:02+00:00",
-      "summary": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U-Bench  Sohu",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "硅基生命？研究显示大模型能自发形成“情绪地图” - 国际科技创新中心",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xcmZYRkNtLW13amlnaWo0cE9iUWJPeDJUZ3Z5SFJFWUd4dEdiXzRsRktndkFGSzNyeWdDbHJUU0pBWFU3Si1DdVNJZGJhRFZnOWh1OVRlQnZybElLLUdrTjI1Qk5TTGVtOTRkQ1RNaE0?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T06:53:26+00:00",
-      "summary": "硅基生命？研究显示大模型能自发形成“情绪地图”  国际科技创新中心",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "MopMonk AI 发布网安大模型，MopMonk-DS-1.0-Preview - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTVFvQjViRXBQUFFFT1VBNEZTRUFqN0paNGNRNFc3RXAzd3prd1BwUnBvSWxCT2IzalphQkFibzBBYTJ1SUlKZXE3dnNyS19Hbi1VUmZGWkd2ZWR2X0ZnX2RsTld5TWhaemt1QWV2ZnpIN0NTZ0xHRUVRNXk4amtiTUNrdnBXaTVC?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T05:38:10+00:00",
-      "summary": "MopMonk AI 发布网安大模型，MopMonk-DS-1.0-Preview  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Anthropic与OpenAI封堵蒸馏 开发者转向谷歌Gemini 4 - 亿邦动力",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nT0s2X0t2aHVhTlBDdHpxanFMQXhFT2QxZkVIT0R1WXFlQng5bjBWRDhFNGhMNXZyaW9KZE1PeWFKQjdHbEhKbEctQ19lX1BhOUdzT1h3?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T05:12:25+00:00",
-      "summary": "Anthropic与OpenAI封堵蒸馏 开发者转向谷歌Gemini 4  亿邦动力",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "从“会问答”到“会干活” 华农智能体2.0发布 - 国际科技创新中心",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03SG5UWGlHcVR3UFk0Y3FVRFdSYWFualVoWFJ0aGp3cHhLZk9GQWxGdE1FTUpQSnM1R1piaGp1WUdoc1d2QVdjQUsyR2Ezdk5aTjJQTndxRFpjTzB1Ykw5OGd0TTk5QjNtUXBLQXV1NzE0b1RIaUtfYUhoQXkwQQ?oc=5",
       "source": "Google News - AI(中文)",
@@ -316,59 +361,6 @@
       "summary": "从“会问答”到“会干活” 华农智能体2.0发布  国际科技创新中心",
       "categories": [
         "tools_apps"
-      ]
-    },
-    {
-      "title": "星辰大模型Xing4.1-Preview正式发布以技术创新推动国产AI普惠应用- OSCHINA - 开源 × AI · 开发者生态社区 - OSCHINA",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aYVhpR211NnAyQ3QxMmM4QU4wSnV6ckROeFB2RlFudVhvbHVLd01aRElxMmVuSDlBTldfME1rSWxxTG9qdjBWYXROdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T03:30:46+00:00",
-      "summary": "星辰大模型Xing4.1-Preview正式发布以技术创新推动国产AI普惠应用- OSCHINA - 开源 × AI · 开发者生态社区  OSCHINA",
-      "categories": [
-        "tools_apps",
-        "open_source"
-      ]
-    },
-    {
-      "title": "OpenAI：ChatGPT对话功能错误率上升 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3ByQUZqRlZyWV9wTjJfUXVtVGp5VmJCYTVWbDNwQzR4NkxIRFMtQVRzbGRDSEhKLVVRZnBGYlZZd3BxbVF5X1lyeVBNeDFlSzAxejhzY3ZvaFkzcWpLZXA4Vkc1REdYdVJsYzNYTFVTdllRMG9Vbk9CaWRmRzFGaEpnUFF0eEF1Z1NYRQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T03:19:29+00:00",
-      "summary": "OpenAI：ChatGPT对话功能错误率上升  Sohu",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "从大模型到智能体，中国电信让AI走进万家灯火 - 通信世界网",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hQk9sTlNhVmlLZDZDWVhNVURjRGJtdTE4cVA5TDdZVlBhbk90NnB3aWNJS1dOQnI0MFVzZjdPQXNPM0FYZkJrOEVzUElyU0lvVWc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T02:04:00+00:00",
-      "summary": "从大模型到智能体，中国电信让AI走进万家灯火  通信世界网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "SubQ Savant 对比 Claude Fable 5.5：尚无已发布模型 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02eVRPSk1TVWxyYTVzNlBIdzRrY2VTY0szLUc1aTkyTE9xMkNmVVRKb1ZZTHFYc1J1VGJjY3hRSWlfRGxrV3dHTnJfMmV1V2plY2NsZjZoSG1MM1dKQVl1NlZVRDI4QVBEZ3otYmFLYnlKMlZPWXA4?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T00:48:03+00:00",
-      "summary": "SubQ Savant 对比 Claude Fable 5.5：尚无已发布模型  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "国内首个开源智能体操作系统在北京发布 - 北京市人民政府门户网站",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MjkxQTczUVRqczB1S3h5VmdtcDBHd1cxd2l0YXpWRjduU204b2F1TDdIQzhDSW9iVzN3Qmo5ODk2SkxfeHhGWVJfS1EtZE9ZNXhyblFkTGtGeUtRRFJLZVA5dmM1azJkUHZLVS1SZ0hPSVdyRTh4SHR6bw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-07T00:42:00+00:00",
-      "summary": "国内首个开源智能体操作系统在北京发布  北京市人民政府门户网站",
-      "categories": [
-        "breakthrough",
-        "tools_apps",
-        "open_source"
       ]
     }
   ]
