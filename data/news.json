@@ -1,94 +1,358 @@
 {
-  "updated_at": "2026-12-09T23:11:31.658510+00:00",
+  "updated_at": "2026-12-10T11:26:35.004705+00:00",
   "items": [
     {
-      "title": "中国信通院测试全球大模型，一家国产大模型进入前10；Anthropic收紧旗下大模型使用限制｜数智早参 - www.mrjjxw.com",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsQVFCVGVlRGg2NkEyZ0hsWjNGQXUwcElkN3k3QzhndEhNZXBaWTZzbEwtSUNpZ3BuNERTaTRjMllxb0wzWlNSZVBCekUzOEJBeXE3NzY5THY3QlFJeGw1MkZUcmh2dw?oc=5",
+      "title": "中信建投证券联合和火山引擎发布信谛听AI智数平台 共建证券行业数智化新标杆 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHVoSVYzckF3Sm1tcm1IYjZrdzdwUWgyVXlKUi1LYmd6U0ZyQW9TR1J5VnBqQUR1ZHdpaFhYWGU4VGNqb1F6V2JMN1F2X184V0V1aWNoR3M3Y1VhZ3NzNWNUdF9XalZFSFdfZ2REOHBSaC16ZGtjLVk1aG5kcXVTQ05pUVlmVk0xYmtTRlViR2RPcWhUNjB1Z1Vn?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T23:00:08+00:00",
-      "summary": "中国信通院测试全球大模型，一家国产大模型进入前10；Anthropic收紧旗下大模型使用限制｜数智早参  www.mrjjxw.com",
+      "published": "2026-12-10T11:18:50+00:00",
+      "summary": "中信建投证券联合和火山引擎发布信谛听AI智数平台 共建证券行业数智化新标杆  新华网客户端",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "罗福莉带队，小米首个循环大模型MiMiMo出炉 - 创业邦",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1MDF6V3h1YnVYYVZWZ2pud1JWWVFxdFM0cW9ZcVltN2ItTThaVmtBMGRXZVlpemdBQUVOTHNzcEV0TS1kSFhYSGNYcy1GbXNq?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T11:04:49+00:00",
+      "summary": "罗福莉带队，小米首个循环大模型MiMiMo出炉  创业邦",
+      "categories": [
+        "other_big",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "48GB内存跑起180B大模型！Magnitude让大模型跑进普通电脑 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkJIanlxS3VsbXlEQ1ZScDFrR0dETWhrSDFJekl1NjYwMVRMMHY1TDBsNlV0NjlvbnZvVzl3SjFtbzA5ZFdOVXhOZkZqalZqYm9ZTTA4ZERoeWpPZDhQOXdLSUs5Mkt5MGNwTkJwaFBuR255R0NvVHk3eGVpUTFmUjBiTkw5YW5O?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T11:01:59+00:00",
+      "summary": "48GB内存跑起180B大模型！Magnitude让大模型跑进普通电脑  Sohu",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "DeepSeek最新估值或达1.67万亿元，明年2月初前或提交IPO文件 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTdIMmU1OGtNQVkyWklzVG1CdE1KcF82NkJoRm4tWHI3ZUs4SlVpVTZJbHFFU3BhUWNtU1pseDBUeWhud3BmWDFtTUFCcm1xaWxDUlpFMEdxU2tuMnNlajRjMU9heVpEWXpsQ1dtZHp5WDRqZE4wZEJodHEtUmt0Vi1zdTBremxzMjcxag?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T10:57:00+00:00",
+      "summary": "DeepSeek最新估值或达1.67万亿元，明年2月初前或提交IPO文件  21财经",
+      "categories": [
+        "other_big",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "DeepSeek有望明年科创板上市，估值剑指2500亿美元！ - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2FwT3BpMW9PZGtPa1FPVklRQ1QtcTRvN1ZJTjFIU3ZlTHNSVGFzVl9ZNV8xOXE0dDM4dU5oNndxXy1UZjZOdEpoaldBZXA4TnJSOFd5OXRjbTJkTTNGajU0WGVvWXFJY0tkR08wSzFNZ2J2clpCTFZTTW5KMEtqTFdxN2xKRVpPQW1BZg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T10:55:57+00:00",
+      "summary": "DeepSeek有望明年科创板上市，估值剑指2500亿美元！  21财经",
+      "categories": [
+        "other_big",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "Anthropic获Rosenblatt首予“买入”评级：Claude增长与利润率上行仍被低估 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4a2F3RGxMZzFxaTZkOVhBdFZhVHl5OXhMMmxtektnZXpyZ1RhZU4zU1RKN3VsYmF2UXM0SVdnM1FEakxWYWJHTWN3QQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T10:54:37+00:00",
+      "summary": "Anthropic获Rosenblatt首予“买入”评级：Claude增长与利润率上行仍被低估  新浪网",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "华尔街交易迎来大模型时代，摩根大通官宣成立AI实验室 - 凤凰网财经",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RYzNPX0l0YlJCMUNuWUxSUDQ3ZHNLT1FRZGlzMXJMQW45MW8wRnpQbnl1d3JWN0FzbVlrcXd4Vzg4eWdFU3FwTDhxNXJNRzhX?oc=5",
+      "title": "DeepSeek计划在2月初前提交IPO文件，IPO目标估值约2500亿美元-36氪 - 36kr",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yXzg0XzRIc1dFLTROUUxBZWdubGUtWkF1NVo4Z3pmWHpMaFptZC1oMHhxMGhWVWlTS1NmYVZhZ1M1S0VzVjg5VHQwOXpqY0ItX1Njb0UwSmJLLWdJaVE?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T22:19:03+00:00",
-      "summary": "华尔街交易迎来大模型时代，摩根大通官宣成立AI实验室  凤凰网财经",
+      "published": "2026-12-10T10:31:21+00:00",
+      "summary": "DeepSeek计划在2月初前提交IPO文件，IPO目标估值约2500亿美元-36氪  36kr",
       "categories": [
-        "other"
+        "other_big",
+        "breakthrough"
       ]
     },
     {
-      "title": "Meta发布Muse Ember 1.1模型：处理商业任务能力提升，成本降低30% - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfLXpwSkNmdjlwSVNuWENxaFpWUHgyM05CVmQ3bVpJZVBjTzdCZWxHZTVFQThSZTRTVkRtR195VHFZa3BOejFkUVluT08tWkRMMGt0WmRsb1BDZEF0cmtBWDkzVkJRYkFfVXNWMXFaZURmZw?oc=5",
+      "title": "南京爱思科技大模型登顶全球文生视频榜单 - 紫牛新闻",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3b21QRHdKMm40UmN3UzBKX0lQWlNNVmNEZkZlN1JSVUcxM0o3T2JHVTVDU1drQ0tDbEpiZlc5aFdMYVozTkdYTkRfNXdsWE4zUWNMV3FkdlRQVGhNZ0IyaUc1cm9oZ25QRDBscDh1QXVfTllRUUJNSWN3?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T22:15:00+00:00",
-      "summary": "Meta发布Muse Ember 1.1模型：处理商业任务能力提升，成本降低30%  新浪网",
+      "published": "2026-12-10T10:27:00+00:00",
+      "summary": "南京爱思科技大模型登顶全球文生视频榜单  紫牛新闻",
       "categories": [
-        "other_big"
+        "breakthrough",
+        "image_video"
       ]
     },
     {
-      "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsM013UUsxc3JKVTd4eFg1UEVaaGhJcHFUMnJPc2o3V2ItWEhCTGZUVEJpbWpTelozZEUtOE92ZktSeFBuZlZMQ0RqR3g1cmZsZEVhYkw0YVBWaDF4MllXb1dGUXMzTHVCRXZsbHppdGs3WmtNb1BtRmZJdFFVOFE?oc=5",
+      "title": "AI机器人周报：DeepSeek已布局4家具身智能公司；星动纪元被传筹备港股IPO；它石智航完成股改；优必选联合天翼电信发布机器人“小优”… - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUVVSDRpSjZNLVpSWk5uN0hNVzc2U000SXd3a0c2d2lmdlNpdHcyaE1jNTBKTXBsODN2dTEtdDk4Skw5SkU5UHNYVVJxSFIydlU4U245T2NhNzlTMHczM1BTU1JVVURHY3d5ZFVYVW9TeXlzTE9qR0hwWHIwZUpSOFpiOTRlODhy?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T20:20:54+00:00",
-      "summary": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」  新浪网",
+      "published": "2026-12-10T10:18:17+00:00",
+      "summary": "AI机器人周报：DeepSeek已布局4家具身智能公司；星动纪元被传筹备港股IPO；它石智航完成股改；优必选联合天翼电信发布机器人“小优”…  Sohu",
+      "categories": [
+        "other_big",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "美国拟给开源AI装上“KYC”：大模型跨境传播或迎新门槛 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTFqaTNId0dWSFFUaUxSMWR2MG50N3JyWFdzSW85UTg0YzRBc3ZLazVtMEV0aDJPU2owcE1QWjI2WlZXLUwwVU9rNXVTU2ZHS1B5U0VXbWFMZTFXdHkzNE5ENUpQa2F6eDRHd3dLTWt5ZXg1X3k3bDZkaUZSeUk0OENkUk5BME1WOTNMMg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T10:11:00+00:00",
+      "summary": "美国拟给开源AI装上“KYC”：大模型跨境传播或迎新门槛  Sohu",
+      "categories": [
+        "open_source"
+      ]
+    },
+    {
+      "title": "谷歌推出多款Gemini智能体产品，面向不同用户 - 三易生活",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kVXJfdFJrd0RFUDhSZFdONzlqOUhocjN4a3NpMHVDeUo1NU52ZWhZREVVRmpUcTNlc2d1V1JzUUkzVFZoTFg3YlhUT2Jqcmx6UGRVV1dacEdzbVd3MTRkX1JjdnBMTmp2?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T10:08:44+00:00",
+      "summary": "谷歌推出多款Gemini智能体产品，面向不同用户  三易生活",
+      "categories": [
+        "google",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI日前公布ChatGPT安全机制及多项技术进展 - 三易生活",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BV25waFdUc0dzdm1SRERncmwzVDd5Y0JoTGJnRHVGX05PSG5DbTJ6YXY5bGkxYnA3MG5QeE1XWnNtZnJZQWIzSHl2aEk4NF83Rnd1YWJHU2FRR0UxYzdDelp5Z1Fnb3d6?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T10:08:44+00:00",
+      "summary": "OpenAI日前公布ChatGPT安全机制及多项技术进展  三易生活",
       "categories": [
         "openai"
       ]
     },
     {
-      "title": "中国信通院全球大模型测试结果公布，榜单前十中的“国模独苗”是它 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LamVzYkQxUHVBbWtPbjA3WU1ic3ZTZi1CcW9IMndoRjg5TDQxQ3ZnNzM0QmN0VXdsTTlxZnZZM213WG5rR2RINUlxRFExMnAxTEhjMTRpZC1meEg4T3o4NFk5WDVfc3NVZDc5R2VnTk1hbHlSRGZkbFBhT0NMX2s?oc=5",
+      "title": "垂域大模型看山东｜解码你的“数字同事” - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEpxVllTbXZSX1FXNHQwOXJzLXM5clBpLXkweGtpcXMxVExMMjJyazRRUExUVlV0dS1RdXFJbjQ1NV9kT28yLVNjLTdPaGl0aklnazJmelR1SXlRNVNYbnE5Rlh2SmJUUkxzWnY4TkFrTFNLTGhNZHIxSDl4WlljakYweThJRUZT?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T20:17:04+00:00",
-      "summary": "中国信通院全球大模型测试结果公布，榜单前十中的“国模独苗”是它  新浪网",
+      "published": "2026-12-10T10:06:02+00:00",
+      "summary": "垂域大模型看山东｜解码你的“数字同事”  Sohu",
       "categories": [
         "other"
       ]
     },
     {
-      "title": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlbE94M0x1RzRrbVpvTnUzWGp5bmtXU0VucUJNWGoxTjdNcXppZzVlRElwcE9fbUhhRmttSW5wTHRibVRtWG1rQzY3aGZkamhIdUtGa0hHaXc2YlFtQ2lCZ0FQVzlQVklNemxZU1hVcWpmWWc4WWZHd3FRb2xRa3c?oc=5",
+      "title": "余承东不再负责盘古大模型？华为回应 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByRmk3RGFKZW5NaDN1THZQdlAxQ2xZeTFXY2d6c3lNWmxvOThMTnVkXzh6NlJMdmRUZEdsQjR1X09QS1R0aGlsaFloQTJyVFlYOHM0ZTRjSk8xeV95d0FoU3pxWGJ2YTNCTVprbURMdzRXUQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T20:16:00+00:00",
-      "summary": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务  新浪网",
+      "published": "2026-12-10T09:59:44+00:00",
+      "summary": "余承东不再负责盘古大模型？华为回应  新浪网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "曝DeepSeek寻求2500亿美元IPO估值 拟明年2月递交申请 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkhtSU5jWVRuLWxOd1MyaUxETDE2cEI0azB6dVhLZDdXekR2bk9ncThxdWd2YW1JbUFJQko3dXBUQU1TYUxydXFBZ0hHODFuLW1uVUdIOGJCUlhldC1LY2tkSXVBc3Etemd1dWdJTmhPOXF6TV9DemxoWXRzZjZldDRXQmNBREpY?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T09:41:35+00:00",
+      "summary": "曝DeepSeek寻求2500亿美元IPO估值 拟明年2月递交申请  Sohu",
+      "categories": [
+        "other_big",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "从六座EF20到安全飞行智能体，易飞智造在珠海展示了什么？ - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUC01bExXSW5iQWRDT1ljMk9TT2FOVTV5WlI0ZXBUdUZoNkVLcEpQU2RJeFJBRFliZG9vUy0zRXh0UmtWUl9DcTBfZ3hTb2tWZnVuZmdsWVhTXzRYdVBvWXBTT1RyOUxuclVYU2pqaXJHNVYxVUstZTVkRl9YYVhOZm1Ud0U3OFlD?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T09:35:38+00:00",
+      "summary": "从六座EF20到安全飞行智能体，易飞智造在珠海展示了什么？  Sohu",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "智能体演进重塑存储架构 企业加速创新抢抓机遇 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUS1DM3pHdDRXSUMybWVpdmU2Q01TOG5WOW9qQWZSQ3lEd1psc1ljZWxQcFJvZlVMSHN1bnZrNGprVFM5TEI0ak1Lb3NXN1U0aTM5b285T0xqQUdrNTVaSVZkeVJXd3VOSDBad2J2Ri1ybGgyRVRUREo5OVpNMEo5UTR0dERjdnZqUlVkdw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T09:31:00+00:00",
+      "summary": "智能体演进重塑存储架构 企业加速创新抢抓机遇  21财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑” - 雷峰网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wSWJMMHlsVWRXbHkyYVlpQ3pCUVpqdkE5WFdRZk9PblVGcVVKdllLN2hpdnRHcWZoZC1TVUFOVTlLd2paaXNYUmJsN3BxNDQ4TkZVbmhuSUsyWTdGYm1uV1pOT3VRM2hmOEE2Z3EyWDZUYUpIOGtJ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T08:49:00+00:00",
+      "summary": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”  雷峰网",
+      "categories": [
+        "breakthrough",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "携手360智语打造智能体中台 头部医药企业这样“孵化”15个专业场景Agent - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80OUdfUFlURUpXb3dSUU53N3BwT1hKY0NMUnlLTnNEaVZfWENkQ2F6SVpzcUhDZUdLY1RyTUFDSFFPUGFhcTlyR3lzTm1ieDdSYjZQTUN0Vkk0cV9qUUE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T08:43:37+00:00",
+      "summary": "携手360智语打造智能体中台 头部医药企业这样“孵化”15个专业场景Agent  CSDN",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "中国电信正式发布星辰大模型Xing4.1-Preview - 经济参考报",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV1NXJWRjJXYXpNNnFVUXY0aW5JdzkwSnhpVTg4d3pfWHMtdTRsaGxzZWJWd0VfVGhyN0RZb2YyTXhFQ2Z3bjE4bzY4Q29lMjc5amQwQ0tvdjdMTDZWX1NHTzE5TE03dnIwdkpHaS1UMXQtaWs5VEZlLVNUX3Fkbg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T08:28:10+00:00",
+      "summary": "中国电信正式发布星辰大模型Xing4.1-Preview  经济参考报",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law? - 雷峰网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QX2R2NzRobXZLdGxEQWh1dDBJSWJqUThUVXFhaVJERDhZQVhqX0F6QnA1cFVXYXYtWG12Rllhb2lBeEVyWlI2dVU1X0daRlVnYVBGYlpqT3c1QnFXU2d5b0V0X3pwellEUFpXSFFFalNnQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T07:37:00+00:00",
+      "summary": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?  雷峰网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌AI Ultra开放OpenClaw等第三方智能体接入试点，支持Gemini 4四款模型 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDJTeENaSktrbUZiR2dfN3JNdkNHZFFScTc2c1g5aURHNDRZSmpzNDVHVllyT1JwSk1TQVIwNmNVbS1Qd0Z3eERUZGVhbDJ0cm93eXIwaXZFNmlRQUk0bmR6WTNlUTRWenBlWDlFdXpMSzl6ZmN0RnVMTThjQWtiSXRqeVJGVkVT?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T07:17:33+00:00",
+      "summary": "谷歌AI Ultra开放OpenClaw等第三方智能体接入试点，支持Gemini 4四款模型  Sohu",
+      "categories": [
+        "google",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "中国信通院发布“方升”大模型基准测试体系4.0及12月测试结果 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRRjVnTXhnRUZKQ1ZUM3hsczd6T3NxWmlBdW82RXRpbTQyOUZyWFBiSHVFZzVFY09NQnNqZTNkcE90M2ZBVXBsQ09PckVVbWh5aHNkRmVjVzJIazJxcGJUR093?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T07:07:40+00:00",
+      "summary": "中国信通院发布“方升”大模型基准测试体系4.0及12月测试结果  观点网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "蚂蚁数科发布“星澜计划2.0”：开放智能体工厂，AI生态再扩容 - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwbmZPeEUwUmRxUEctU2JmNlJTWW1WdEtIV3Y4dXZmcW9BWkIzSHdCRE9GcmRCNUY0VzJ0c3NKbnptUWFMY1J3eQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T07:06:52+00:00",
+      "summary": "蚂蚁数科发布“星澜计划2.0”：开放智能体工厂，AI生态再扩容  品玩",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic出手限制Claude AI被用于破解安全系统 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTE2YWlRV3dtQ3ExUjRtajFDTlpnLTgxVHd0M1I2QjhTeTNJYlhIQnhrTFdQNXR6NzR2SFVxNE16R1JtQWhvcDF4SkR6aUVCeS1OVFEtY0p4NV9LQUhQaFBNaDd5S3h0WFhtS3I1UHRFODBVb0hJV2taQVlPVWNOd2dQWFg2UVdQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T07:01:44+00:00",
+      "summary": "Anthropic出手限制Claude AI被用于破解安全系统  Sohu",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "枪手绕过ChatGPT OpenAI遭控 助长犯罪 - 文学城",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHOXUwQS1CeWxVcFFkMmwwa3Yyd0RUbmxzNzRRNFJnNUp6ZFlDOHhfX2hROFF6MGZZZzNlOVhmbVNKMHRHQzRBTUFLM25IZ3FBamViTFMwdjBoc1AtamZKcGVjRTViN3Zr?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T05:23:41+00:00",
+      "summary": "枪手绕过ChatGPT OpenAI遭控 助长犯罪  文学城",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Anthropic上线Claude Explore页面 支持企业内共享与复用AI作品 - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sSnBMS3VOUXZLV3VVbXBRc2s5Q2tNUmdWbzBWUlYxQ2M4T2NJTEZvZm1iSFBGOG1ZY3FGcHRnUlRQN0dkeUg1bg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T03:55:39+00:00",
+      "summary": "Anthropic上线Claude Explore页面 支持企业内共享与复用AI作品  品玩",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI 联合马自达探索 AI 智能体在汽车设计中的应用 - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FWWVnMlVYMmtwTEl4OUxDdU9RX245S3VELUxxbU5tb3N3MDZ2SWlfdTZSSVZlVmFBSlUxbkd2eHVMS1lobU5jUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T03:30:39+00:00",
+      "summary": "OpenAI 联合马自达探索 AI 智能体在汽车设计中的应用  品玩",
       "categories": [
         "openai",
         "tools_apps"
       ]
     },
     {
-      "title": "MiniMax闫俊杰，重做一家大模型公司 - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FUnRrZGh4Zk5HWHJKT2FCTnpFV1BVZl9RQUJPVk1DTmNWM19XQThhNE9FT1pDT3ljQzd0eEl3eFJpYzNEbGhRQXB0b1JLTDZ5X1pnMnZfMHpGQTkzc0FhV1lRSQ?oc=5",
+      "title": "AI 帮你预约餐厅等：OpenAI 正测试让ChatGPT dots 替你开口打电话- 产业链 - 光通信Pro",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MZG4xOFQ5MDN0S3I5M0hCVjZCVXlJQjR0RE1qcW9ZZ0RfSVVQUHRnQ2ctdW16Q2hsbERPWE1NakoxWnJ4b3NXdjJqYzJrU0V5Rm91UXE3TQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T17:55:03+00:00",
-      "summary": "MiniMax闫俊杰，重做一家大模型公司  东方财富网",
+      "published": "2026-12-10T02:58:47+00:00",
+      "summary": "AI 帮你预约餐厅等：OpenAI 正测试让ChatGPT dots 替你开口打电话- 产业链  光通信Pro",
       "categories": [
-        "other_big"
+        "openai"
       ]
     },
     {
-      "title": "吉利联合Unity成立研究中心，主攻空间智能体架构 - 汽车之家",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aFc2T0xzVzJCSHloZ0tSV2xjSXkwcWQwdUZ1eDRGb2lXaWpjVlBkY0NrVlVLdjhvZ3hORlU5M1FXVk5sYWxKWVlLelhFRGxFd01qbDBVNkJlLTA?oc=5",
+      "title": "OpenAI首揭ChatGPT能耗 每次查询耗水12毫升 - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QamdHWWpMZngxSFgwR0RudHNjNWo5eW1Hb0VNMnYxbV8yMFJVd1NyS01hVFN5dEE0OWk2M3N4aEc3RFhLZjl0Ui0xM1VXU2E0U294MG1DS2xKU0s1TV9Zeko0V29sMEVWX09R?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T16:57:18+00:00",
-      "summary": "吉利联合Unity成立研究中心，主攻空间智能体架构  汽车之家",
+      "published": "2026-12-10T02:18:40+00:00",
+      "summary": "OpenAI首揭ChatGPT能耗 每次查询耗水12毫升  联合早报",
       "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "谷歌Gemini企业智能体面向全球推出 支持调用多家AI模型 - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BVDUzUWRwUUpnak81c2NRV2hBQ09mZkFYUmpzWmhMZ0d4UjhLaVV6VV8xa1B0OVI1RHJaOVlKN2cxNy1uYW5OYQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T02:04:11+00:00",
+      "summary": "谷歌Gemini企业智能体面向全球推出 支持调用多家AI模型  品玩",
+      "categories": [
+        "google",
         "tools_apps"
       ]
     },
     {
-      "title": "张亚勤出席2026腾冲科学家论坛：大模型是AI时代的操作系统，智能体将取代SaaS和APP - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHYVprRXl0MGhYOFlxOXhSQjl4SC1VZ2tqOW5iY0RjNWhEa1Q4TTRIeDhlaG52SFFuMC1xRUVGY3NHRTFfblJSWA?oc=5",
+      "title": "OpenAI宣布其AI智能体在计算机仿真中重塑2017款马自达CX-5，风阻预计降低9.3% - 网通社",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yMTQwM1NNRGRNTnNzUWVfZmMxMC1PUjF1R3lESDc4Zjh1N0hja3NLVHhYNHFfVW4wbkpuUDNxOHFyVTJzemZHTUlFOXFpckN6UGNCNUwwZkFUOFU?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T16:30:00+00:00",
-      "summary": "张亚勤出席2026腾冲科学家论坛：大模型是AI时代的操作系统，智能体将取代SaaS和APP  智源社区",
+      "published": "2026-12-10T01:18:00+00:00",
+      "summary": "OpenAI宣布其AI智能体在计算机仿真中重塑2017款马自达CX-5，风阻预计降低9.3%  网通社",
       "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌面向职场推出Gemini AI智能体 - 人工智能",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXbEVYQXBqWGZGcjBjR0tTZ29IQlFqa053M1gwZWpLbXhVMmFDNVZBeFlVYXpMRGt4VUVNaEphNko5VXFkbnMwaXVOaTlUZjlHaWc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-10T00:20:00+00:00",
+      "summary": "谷歌面向职场推出Gemini AI智能体  人工智能",
+      "categories": [
+        "google",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌Gemini智能体据悉将接入OpenAI与Anthropic模型 - 东方财富网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RS3ZuYmdqclNjOUhWbmNVeG1QMXBkRTVkVExubUJPT2dJRGk0V0g2akNkZ3pBMmdPeGNwd00zbGdTWlJ0MENYRnBycWFLZVRISGl3SXBrRklhWXVKZHV6b3JlZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-09T22:10:18+00:00",
+      "summary": "谷歌Gemini智能体据悉将接入OpenAI与Anthropic模型  东方财富网",
+      "categories": [
+        "anthropic",
         "tools_apps"
       ]
     },
@@ -103,273 +367,14 @@
       ]
     },
     {
-      "title": "Triple Whale 数据泄露：ARTEX AI 智能体与 74,000 名商户 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXBYN2piNkhHZE1KZXJyNkFNRTFfVkZDaTNhcU10eFZQdEFwcm1UbHREVUpFNEtiS05ud1hLNGFrMVNNX1hVOG1DSV9xS2dMSV9LRzl5N1VPaUdHWXhSVTZ6M1hoZWZ1WW51Y1hOMVJtanY0U2xlWkh5T1FFdFVrRURmX2p4RDJ6N3Zr?oc=5",
+      "title": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件 - 36氪",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PNHdEWGxuNmtOOUVkOW1oVUdsWHpCYVJIcl9sZmpyNlFzM3o5ZGdiUGtKODRBcHRNRS1sclhKdkYtOW5RbXhFaVpuM0M4QQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-09T15:35:46+00:00",
-      "summary": "Triple Whale 数据泄露：ARTEX AI 智能体与 74,000 名商户  OrcaRouter",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "阿里云 CLI 向 AI 智能体发送了提示注入 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUkxydVY3UzZWN1Z4ME1rdTQ1ek9WdGV5OXMxUlZ0ZmhnbkludndVbDFKS2FDc3BVTWRIbDBmX28zU3hhdGktUDZvYTRkS2R3OWlSS2Z3dDdfMGVta0lJdFhrMFZYM0FhY3FDeUlUN21Bbk43bGVTYllNWEJiTXJRX1d4aEt1ZkFoZ0FqYVFMVDE4V2VX?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T15:34:11+00:00",
-      "summary": "阿里云 CLI 向 AI 智能体发送了提示注入  OrcaRouter",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "端到端大模型哪个品牌做得最好？2026年智驾天梯榜3个维度说透+FAQ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XYXZpYlpGQ1A0OGZOY1AwblFOaDZtd2s3VFZvb3pBRm80N1hjcUNJRWR3MFI5a2ZwT0FsbjhaX2huSnJ3MjRUZHc4TnBrUHh5enRJOTNEYWswSTlEb1cw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T15:20:13+00:00",
-      "summary": "端到端大模型哪个品牌做得最好？2026年智驾天梯榜3个维度说透+FAQ  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "谷歌发布Gemini Minis个人AI助手 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TOUVCNXpYM1NjUzhWV2phZWxrLUVwenFBbk9XTnhlNC03REFTWURzem5yM0ZWQS1ZMTRMMnV5cHI4SXBwV0VxVF9XSS01c05CRkRWV0RBNzdBTXJyS3c?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T15:11:03+00:00",
-      "summary": "谷歌发布Gemini Minis个人AI助手  DoNews",
-      "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "谷歌入局个人AI助手赛道，推出Gemini Minis - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBdXhLcGJaQnd5ZTVpMkpaV1FaVVBNNGNwNEx2M3d5RjV2RC1xZGNtZTVVSXhhVXFtRk50Y0xmTU4xa0hFZEpkOHI0S3A?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T15:03:10+00:00",
-      "summary": "谷歌入局个人AI助手赛道，推出Gemini Minis  凤凰网科技",
-      "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "谷歌：推出面向各类规模组织的Gemini智能体全球访问权限，扩展其功能 - 大河财立方",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SRG5oQU1hNzlnYXBFc2kyWXl4OVpvbmhRYmNqZzBMMEFNTWY3N1hReUR5aTVNSjZPREVzcTZkdjc3TzNyRHZrbzBWX3EwdUFsTGlr?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T14:59:47+00:00",
-      "summary": "谷歌：推出面向各类规模组织的Gemini智能体全球访问权限，扩展其功能  大河财立方",
-      "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "佛山照明“光小明AI智能体”亮相央视，彰显照明“智”变新成果 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBadkdhaVdxa2piWWVJT0pRbFFCY1R5S3lXZ1FzRjVFYUkzSmZrdjlfWXNIcDd2d3hicy1LcDlSUVdRQmJSR0tvdzhVZW02bEt1UVNQSjNjMXhUb3kwclNaMFFDdVFRX2FZelNjM1RCNHBnMmkyM2hfX2NBWlJ2cnM?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T14:30:27+00:00",
-      "summary": "佛山照明“光小明AI智能体”亮相央视，彰显照明“智”变新成果  新浪网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "谷歌Gemini智能体全球上线，支持多模型与跨平台协作 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5va1A1dElVWVl4eXl4Zkp4eDFaVnhxd1dNOFFBRW1aN2ZKcUVIUGJlZ0xiYWhqY2lWdGVXZE1Xald6aVFoaXZJbndIYzdRRHdPUldGaWpjaGM2RjRZbnc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T14:17:03+00:00",
-      "summary": "谷歌Gemini智能体全球上线，支持多模型与跨平台协作  DoNews",
-      "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "谷歌Gemini智能体据悉将接入OpenAI与Anthropic模型 - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RS3ZuYmdqclNjOUhWbmNVeG1QMXBkRTVkVExubUJPT2dJRGk0V0g2akNkZ3pBMmdPeGNwd00zbGdTWlJ0MENYRnBycWFLZVRISGl3SXBrRklhWXVKZHV6b3JlZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T14:03:12+00:00",
-      "summary": "谷歌Gemini智能体据悉将接入OpenAI与Anthropic模型  东方财富网",
+      "published": "2026-12-09T08:12:00+00:00",
+      "summary": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件  36氪",
       "categories": [
         "anthropic",
         "tools_apps"
-      ]
-    },
-    {
-      "title": "长沙晚报携手湖南科技大学共建星辰大模型实验室 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2lmMDRaYUtnR2dDTEx0ajJBZnM3UGhWNklEYktfVEVCcXNwNHlPRTRuVWZHbTcyTGZwd09jemRFUDJwMFFSZm8ta3hRX0FDLVJ0dm9zQV9WaWdqVFJDeVc3cF92MGRPZzk2SWRkd3JFUHlNTHZBRlUyWjVYS25tQWtsT3I1NnNo?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T13:56:00+00:00",
-      "summary": "长沙晚报携手湖南科技大学共建星辰大模型实验室  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "谷歌量子人工智能团队发布论文指出量子计算攻击可能影响车联网及无人机通信安全 - 网通社",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRWViNHVwdVpTcTZHZnNmREF2OUxKQWF3eFp3TWJmcUo0Y2E3cFJOaUhaTVY1TkNSaVF5VjJGZ1NnaUF1SEpwTjdtYmxuWkZtTlgwbUFjNnE1Ymc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T13:40:02+00:00",
-      "summary": "谷歌量子人工智能团队发布论文指出量子计算攻击可能影响车联网及无人机通信安全  网通社",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "遂宁举行AI专场对接会 发布首批创新场景及产品清单 - 四川在线",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCeDNoN25BN29uUVpBRTNFTDladWc3Wm11cDd6NHU3X3FRZ1JFZTNHeU5pYkp0SG9tNkhmWWVtRms2cTR0bkNsdTZwZGx3STZkZndvd2pzSTVEeHVkWGJ6MmU0cFZoZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T12:48:05+00:00",
-      "summary": "遂宁举行AI专场对接会 发布首批创新场景及产品清单  四川在线",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "座舱域控标配率54%！AI 智能体开启分化新周期 - 电子工程专辑EE Times China",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jWm9Uc3ljcVNBNlh3c2xGZ0FOdkpfeThhSzd1Und1SDRoVzlCRFJ0Q3F0dGFuNWs4c1pIMTVJVFpIRTZBUnBmY3pJVFNaeU9YOF9V?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:44:00+00:00",
-      "summary": "座舱域控标配率54%！AI 智能体开启分化新周期  电子工程专辑EE Times China",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Claude发现太阳系全新大型天体，已藏身16年，体量达冥王星1/3 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTVMQzV0OGVGYkVoRTlLOWNUZ0dVVDFTMVJuUVdXbDFza3pIM3BzbkxlS3dJWmU1d0hNZkVSbFM3aFU4cEhLcGtoaW1MazF0NDZwdnU1Z05aR2RXYWY4T2xNTnNuUXNnR3ZkQVVLME50MG40dkt1Y1dtNGtwdHFqdG91WTlxN3Zj?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:39:39+00:00",
-      "summary": "Claude发现太阳系全新大型天体，已藏身16年，体量达冥王星1/3  Sohu",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "覆盖家庭、创作与企业，英特尔拓展智能体NAS - 三易生活",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1teVVPNWhSY3Q3LW1XOEFZT3hqelltMm5XOUNHNWNxMVN2bDBhSFVvNENuYXNpSXk3VFZCQ1ZCZVY2dW5UbDJ4ZzlXQkVlWnNxX3R1MXR2RkN3by02TlFQaWIxM1BTZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:35:24+00:00",
-      "summary": "覆盖家庭、创作与企业，英特尔拓展智能体NAS  三易生活",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "智能体 AI 正推动家庭计算走向系统级创新 - 三易生活",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92ZjNGZTVlN3JGSzBWdUpFeWZvXzZHV0JwaGVGb3dpLVFlbEZ4bGQ3LXp4eUJuNnhVMUNXeGlBdmRQeWZOdlppVFlQYmtXMGZIY3VEYW9mU2tldGpaZWlTX1c3eUpSUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:35:24+00:00",
-      "summary": "智能体 AI 正推动家庭计算走向系统级创新  三易生活",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "还得是RSI！从0冲到榜单TOP1，智能体跑出三段式自进化升级 - 智东西",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WNUZMTGdNczVoU2hEMHBsVUNVdjFVSmQtWHQza1luMVBvdkF1RkhFOWNXVnVTMVpYNVVaNmhvbEtzWTM2UVVMRg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:30:02+00:00",
-      "summary": "还得是RSI！从0冲到榜单TOP1，智能体跑出三段式自进化升级  智东西",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Claude破解数学老难题，陶哲轩亲自验证读论文，从结论往回推才看懂 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN1J2MkVHTERPbVZQY09scHNhOXFxVk56VHFvWjFnWmhQMl9qSEw0cFg4S3MyS1QwejE0Q19oa1ZQNXlOVkd6UDk1YkY1Z0M5N1lqXzlCSUFjVmlhZzduaG9DMVVWcFFUOFE1dnJfaGRRek5aU29qMVBMTjJaR1RxWDkzVXc1czZ2?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:12:40+00:00",
-      "summary": "Claude破解数学老难题，陶哲轩亲自验证读论文，从结论往回推才看懂  Sohu",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模 - 光通信Pro",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfT09jYU5XUl81NVZnRHRyZG1CY1RaR056UWdobGdzRERHWkJZQlZXVDBlVExjYkZpa3lCaXlwSTVYRXNjeE1vNzA2UmUyR3RCYTgyQ3EtWQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T11:03:38+00:00",
-      "summary": "中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模  光通信Pro",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "中国大模型杀进美国最赚钱的编程付费市场，三家开源厂商份额距Anthropic只差5个百分点 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHUmRfUXFwUFFpYlBoUlJFS2ZGVkhCMGtUc1ZEZ2VSQkU0TEJ2ZVRRWVVaZ25PeXVQLTdlaWI2Y2NFcXN5aGRBSE4wMUc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T10:41:06+00:00",
-      "summary": "中国大模型杀进美国最赚钱的编程付费市场，三家开源厂商份额距Anthropic只差5个百分点  凤凰网科技",
-      "categories": [
-        "anthropic",
-        "open_source"
-      ]
-    },
-    {
-      "title": "中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列 - 央广财经",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ydWRuc1FyNE5WTkU4cmlHMi1RVGF0RERMSG1Nb3NhS2YyNjYtM1c1WmZfNDdQNld0MFhVVjlnZWtoNVFrcmEzX1drN2dId2h1djJhVk0tUllpUjhqNzVXcGltaXFpMnBKazBIaHdVUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T10:21:08+00:00",
-      "summary": "中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列  央广财经",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "Anthropic正式禁止用户利用Claude开发密码破解方法 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00SFpEQVhmZmpnNGEyYXJrVjhIS19hei1rRDdaRkhvV1A5UFFmTXZXcl9xVlBBcEhHZFNJWFpURUtXN21OdUdwQTF1VnJVZVZha1BMLWIxTVlFWDFYTGlQanIwbElIRlZvd0FUM1RlalNVR0w5RTVrLWtZcXlmX2M?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T10:06:58+00:00",
-      "summary": "Anthropic正式禁止用户利用Claude开发密码破解方法  新浪网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "睦灵科技开源机器人操控智能体Neso，大模型用约千GPU小时学会操控机器人 - 国际科技创新中心",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qZDlMMXJIcWFrQ2dIaTcwRHBHLU5rYXQ1Mm9vVFRKS2FfR0tYeWhKbW1pb1FDbm5TMU1CR2NSTEQ4U0duUE9VRTgxZThOZUVLNmU1WXpucmhWcnRoanlyUkNuVk5IVGpqRHlyU3puSlc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T07:02:10+00:00",
-      "summary": "睦灵科技开源机器人操控智能体Neso，大模型用约千GPU小时学会操控机器人  国际科技创新中心",
-      "categories": [
-        "tools_apps",
-        "open_source",
-        "chips"
-      ]
-    },
-    {
-      "title": "Claude被Anthropic禁止用于密码破解，部分密码学和数学研究可能因此被误拦截 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVXd6N0tZYzBrQWtyaE5mTkJiLWJFR2pTaUlyaHUyd3p1N3JfQlpGaXEzbHpIeXB6WnA0YzdWUEE4amZwaFp0OGtUNEduMDIxY2VjaS1PQnB6VGd0YjE2bE5ISEhxMFpDZG1mZmdIaVhSZmc2T2N5ZE11cmJJRFoyeWtaMUF6RDBxMlJfcXhRVQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T02:34:00+00:00",
-      "summary": "Claude被Anthropic禁止用于密码破解，部分密码学和数学研究可能因此被误拦截  21财经",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Magenta RealTime 3 对比 Gemini 4 Live：权重还是 API？ - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2ZTNQYW0wbm1uNVMxVFktRm5aSTQ5SlYtOFBJV1hreTFPSHctdDFid3BQblhIZ0lrS0pjLUpoQ1Z4VzJJZFZZSEp0NWltRVoxNFlOdmVabkEyejFKMXJoSERyeGdET1lmT0V1UHdhOFhXaDdxSDVaMXhNdVE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-09T02:25:23+00:00",
-      "summary": "Magenta RealTime 3 对比 Gemini 4 Live：权重还是 API？  OrcaRouter",
-      "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "EcoFlow 大模型亮相广东省备案大模型发布会 - 中国能源网",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtMm9BY0o0RnVXXzJUeTdRdENJMjNGMFpOV0diNXZaaXQ1TU5IYk9IRVZjT2g1Z1J1WmdVOTNZZzlZVnFPYWJsRlphVXRDM2NxVUJCRS10R2lDRG5u?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-08T23:33:00+00:00",
-      "summary": "EcoFlow 大模型亮相广东省备案大模型发布会  中国能源网",
-      "categories": [
-        "breakthrough"
       ]
     }
   ]
