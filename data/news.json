@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-17T15:58:04.275308+00:00",
+  "updated_at": "2026-12-17T20:27:45.285325+00:00",
   "items": [
+    {
+      "title": "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1ZUVJVG96a29yOFQ2Vi1fMDJCTEN5cnMyRXVYUkxsbFNIamIyNE5QY2JnZV9fVThBRnVHMXdmYzQyLVo3Y2lwSENqb1lfYld6N3c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T20:14:14+00:00",
+      "summary": "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言  Sohu",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Mistral 5.0 Flash vs Claude Opus 5.5：价格 vs 实力 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IcnNpc2N6Z0plUDBQSmV1SlhoMUp2aFNQY2kwWFdwV2lSWHRMMVlNMVRjeDVwdEZHUS1KQWNvUmhfbzJZVWR4cFpXVXVCaGZtTzBKVml2eGFBTmtLMk1zUUY2R0ZMNmxNanFDeWJvRFM5aFpvZ1hnUTlfb2lQdw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T17:25:54+00:00",
+      "summary": "Mistral 5.0 Flash vs Claude Opus 5.5：价格 vs 实力  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "NemoChonk 对比 Gemini 4 Carbon：开放权重 vs 领先 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyY2drVW1iektyQ3FJWGF2YzhJTl9LVGtiRF90MFVDMzUzNU5aT0o2SjNQNExLNlhYcUhEWTVPcUZyY0N6VTFzYWdYMWdMYTVGWU9zSUtvMzJhWlNJMTBqN0dBR0lxaDdnblRYSjFIQktBcG8?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T17:17:37+00:00",
+      "summary": "NemoChonk 对比 Gemini 4 Carbon：开放权重 vs 领先  OrcaRouter",
+      "categories": [
+        "google",
+        "open_source"
+      ]
+    },
     {
       "title": "以智创之钥,开启学子创新之门|济南信息工程学校|山东省|济南市|Agent|学校 - 新浪财经_金融信息服务商",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBud3VQU2lpMXpnVkJNUWtKbGg3c1ZoQ0t6VFR5UVNhaGxlQnBraWpOZFpGRGVQRzZTMXZpemNYcENwdlVGUHQxa1dUQ3RsRkVYMkdUN1Z1NzlzeG9wWDVqNGltbVMwQnhPMVRDQ3pabkdnbE56VFJYQQ?oc=5",
@@ -27,6 +59,16 @@
       "source": "Google News - AI(中文)",
       "published": "2026-12-17T13:44:44+00:00",
       "summary": "Voyage AI发布ilogs无损压缩模型提速26倍  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "成都市卫健委发布108项供需清单，3个“人工智能+卫生健康”项目现场签约 - 红星新闻",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FaXJqMjEzVUw1aTJBeloxRzgyWHozdHdWNWV6Q2UtNU5UYWhJdXJLekpiTjROSHdGb2xWYW43eHBCRFhLdFFRZmYzeDlnMEQ2U0ZLNlVGLTNVTHRqVE1ONmxNQVd1T3FjdWNiOERLOFROdw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T13:40:04+00:00",
+      "summary": "成都市卫健委发布108项供需清单，3个“人工智能+卫生健康”项目现场签约  红星新闻",
       "categories": [
         "other"
       ]
@@ -113,6 +155,17 @@
       ]
     },
     {
+      "title": "OpenAI首款AI芯片实测：比英伟达旗舰还快 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yZjRHZ3o2TUczOWxVTjNSTmZ2QTJOVHFQQW5kMmY5TzdPV3dYNFRUV25aSkJvN2NOTTFpS1Y1dUllYWN4dHJSZ2NGczk?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T12:25:32+00:00",
+      "summary": "OpenAI首款AI芯片实测：比英伟达旗舰还快  凤凰网科技",
+      "categories": [
+        "openai",
+        "chips"
+      ]
+    },
+    {
       "title": "AI“鬼故事”：大多收入来自循环融资，芯片、大模型和云厂商无一例外！ - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JFSkFTdzN5bjFwZjNBSjZaR1BXc3JFam4zbHN0eHF1V0Vqc2xPVHlKQ3pubDRocWtkS3pxN0hNcERYMUxXb1EzYlBHbEs1VjBFR2FaU2FhMldvejJITUJOSGE5MDUzSkVYN0N4ZVRjX1pfOWlBb3Z2YlBSRkFtTHVR?oc=5",
       "source": "Google News - AI(中文)",
@@ -121,6 +174,26 @@
       "categories": [
         "breakthrough",
         "chips"
+      ]
+    },
+    {
+      "title": "利好来了，上海重要发布 - 凤凰网财经",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13dG1IaVhPTm5xd3N6dmptVEtLMEdIcHVLOGt6WGtaa3FQa1hlb0FhaC1jN2hjNTBaTFlQVGNHdGFKWnE2LWExY21weklNaVZM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T11:09:50+00:00",
+      "summary": "利好来了，上海重要发布  凤凰网财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "垂域大模型看山东丨沃达智链：为校直机安装“智慧双眼”-新闻中心 - 东营日报",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CMjgxRTBGSHFIS2pkcDdnTmF4UnBRZzBsRmlUeVpqOXc3ek9CZTRra2tNMjRtM29qdzhQN1ZSWUZtSDAzajZSZUFINER1cER6aU4yZnplUlc5dENnR19kTXZnUkRBSlRTN3Y1NnFRVQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T11:09:00+00:00",
+      "summary": "垂域大模型看山东丨沃达智链：为校直机安装“智慧双眼”-新闻中心  东营日报",
+      "categories": [
+        "other"
       ]
     },
     {
@@ -134,14 +207,13 @@
       ]
     },
     {
-      "title": "谷歌将强制要求第三方智能体使用其MCP服务器访问Gmail、云端硬盘 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWLVduZFZNZ3ZqYm50YVUzYkc5bE1PSDQycldEenBUZzNxVTE4MW5qMUk3N0Fsb2tTVkZZZWJrem5NenRkOGhURmhzZnp0Vlh3QmN6MWZwZzE2b0d5cWRjX3lpY0xlcW9XakJsYWkwelEwaUxYLTBkTVk4SFZpLTg?oc=5",
+      "title": "字节大模型ARR超500亿元，企业AI开始核算组织收益 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW9ycDk5ZnpvQTE3UnVjZU9CcjljQWtTWHpIRkQ5MnR6MUkxUzhjeUk3X1dWYTJvOC1XakNsT0UzNGM2MWhpcmc0elJtU2J0ZHZDelpwbHBQV293RFF2VEhkRjhjYlVtQUxUMVRNNGczQlYzalZGNU9DTVlWNUo3VFB5RkNRMEpTWnBlXw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-17T10:45:38+00:00",
-      "summary": "谷歌将强制要求第三方智能体使用其MCP服务器访问Gmail、云端硬盘  新浪网",
+      "published": "2026-12-17T10:59:00+00:00",
+      "summary": "字节大模型ARR超500亿元，企业AI开始核算组织收益  21财经",
       "categories": [
-        "google",
-        "tools_apps"
+        "other_big"
       ]
     },
     {
@@ -158,30 +230,10 @@
       "title": "全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞 - 安全内参",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14X0NsWmYwcThNZnhLSEpvV21RNjRUZ1QxdU5jYnVCaXJlUU9vWUtsVTlVX28tY0xaZVVESWszQ0JIdzdLNGp0R1BOQjR5UQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-17T10:22:33+00:00",
+      "published": "2026-12-17T10:23:19+00:00",
       "summary": "全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞  安全内参",
       "categories": [
         "google"
-      ]
-    },
-    {
-      "title": "成都市卫健委发布108项人工智能供需清单 3家企业现场签约 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWl1amFUeXo1Z2JIN0piNWR1WDl4OERmR3hSNkk1UnVaaDFObGVkc1VMOEdvMXp0N3ZmS0htdDIzc0NQS0tUTkRDYjU4WDBNUW5OU1gwVUlzUjdHaTM1WUlUSmJaV0N6aC15OXBnMVZvblVGLWpidGV3Q3VCVGt5UVA5cFhoTFhh?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T10:18:40+00:00",
-      "summary": "成都市卫健委发布108项人工智能供需清单 3家企业现场签约  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "AI“鬼故事”：大多收入来自循环融资 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWE1T3BJdmJjRnJUanpLUlltUzM1SkZNZno1YVBVR213b3FTdTFuTGQyRmU1dUxtRzdnZmlWelAwT3oxM0NLbDJrOXVRZXRQZFBCMW1XUjh2cFRNNDBTVFpBcDNFVDk4dWQyeV9jOGM1TVRzVlhDZUZrQnlXQ3Vkc2g2TXJxR0ZzSkJqeA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T09:55:05+00:00",
-      "summary": "AI“鬼故事”：大多收入来自循环融资  21财经",
-      "categories": [
-        "breakthrough"
       ]
     },
     {
@@ -192,16 +244,6 @@
       "summary": "中国服装业首个AI产业应用标准在杭州发布  江南大学新闻网",
       "categories": [
         "breakthrough",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "万家诉求，城市何以智答？联通元景秘书智能体向政务高价值Token迈进 - 人工智能",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfSko0ME0xZHRDUDQ3bmE3ZWJDcWF3VVoxWWQ1MFFHaS1yUXdnVzd3UDlMUHI0VzVWTzFRZzJXUlVDN2IyNVEzSklrLVNUTVhXalE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T08:59:00+00:00",
-      "summary": "万家诉求，城市何以智答？联通元景秘书智能体向政务高价值Token迈进  人工智能",
-      "categories": [
         "tools_apps"
       ]
     },
@@ -256,53 +298,23 @@
       ]
     },
     {
-      "title": "AI 蓝队：防御者如何让 AI 智能体投入实战 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBRk0xVnN3MEJCMTVEdklqTlpWSi1sVWQ3dTQ1Z0xORzVIYXk0VkVIZXdtcFdsYklDVk9qWDh6LUJrZ0NxQ1VlQWZCbEJyZkVLblozRERRNUpiMEZqTkhzRWl3?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T08:09:57+00:00",
-      "summary": "AI 蓝队：防御者如何让 AI 智能体投入实战  OrcaRouter",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "大模型预测蛋白质折叠，谷歌拍了静态照片，中国拍出“动态电影”登上《自然》 - 上观新闻",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45UXRzbFpwOF9RaWM2Vk1yd01PMDlVcWhCQjJRY0x2dVJFbEZDQXl3RnpwNXNOZGNtVG03RVpHMXBxYXZmSXpxX2JUWUJ5aHBDNUJhUUYzN3h3UjJjeVE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T08:02:00+00:00",
-      "summary": "大模型预测蛋白质折叠，谷歌拍了静态照片，中国拍出“动态电影”登上《自然》  上观新闻",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "豆包座舱双擎版实现车端大模型落地：车载AI竞速，多家车企押注AI原生座舱 - https://www.mrjjxw.com/",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fRms3LVRLX3BSWGphT2NKZDZaMFJIT01GZ04yUjJXQWIyUjlWTElCZmI0WHVoM2NvTFVWSmlERExKMzRQNWhRRWN5c1lZTFdnbEYzZ2otMGI0TXFMWnhXNGtLOEcyUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T07:44:24+00:00",
-      "summary": "豆包座舱双擎版实现车端大模型落地：车载AI竞速，多家车企押注AI原生座舱  https://www.mrjjxw.com/",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "OpenAI高管定调2027：AI智能体进入“精简之年” - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPa2hjUGhfWVlGZGJEOVRkOEVzSW5kd2w1cTFOeUxaaTVueDdpR0lyRU55SmVlLTVLRGVYeVVWU1BMbHltVThJN0pmVE8?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T07:15:47+00:00",
-      "summary": "OpenAI高管定调2027：AI智能体进入“精简之年”  凤凰网科技",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
       "title": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用 - 财联社",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xZm1Tc2NITGlpaGxEUHgzN2FKWi1kMGRhOVF0VHotVmxnbWdIdF95cE1ZendiMWlRTllkRXhlRXRsNzlKdXdRMQ?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-17T06:05:00+00:00",
       "summary": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用  财联社",
       "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "【中国社会科学社】东南大学发布全国首个建筑学学科大模型“筑芯” 首批推出三大特色智能体，赋能建筑教育 - 东大新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tVjhTYmdUc3c0Y2VjNGpzSGR4a0h0V3lONVZlRk9XUURpc2RrNExsN3l3cEJFRFJKNDZUaTlLSTNsLU1VNXlKRmpSMDYxWkdsSDJZZG9vVGtJYlVQaUtXTk1wMk9fQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T04:00:18+00:00",
+      "summary": "【中国社会科学社】东南大学发布全国首个建筑学学科大模型“筑芯” 首批推出三大特色智能体，赋能建筑教育  东大新闻网",
+      "categories": [
+        "breakthrough",
         "tools_apps"
       ]
     },
@@ -328,16 +340,6 @@
       ]
     },
     {
-      "title": "Gemini Titanium 与 Claude Opus 5 安全性对比：两道关卡 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3VESkhla1hHaU1DUTcxOXdJaTYtdVNaRHNKUy12SEpIcm9EdndVNm15YXBOYllZakMwMUhGbzBnb0JfVU56bXFKcXMySHdmN1FNSXhRemRnRy1JSkhXVjVrLVdoZ1U1MlMwc3BHY0MzemdvZi1pdjMwZFFqa01GcndhMlY?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T21:19:12+00:00",
-      "summary": "Gemini Titanium 与 Claude Opus 5 安全性对比：两道关卡  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半 - 财联社电报",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rd0drYmVLb2M2VW1UR0tCU0FfNHNUN25NNEJRcEpGamJ4VGhSNEtaVGtRd0gtek5hcWF4S2hPcGdocDYtNEE?oc=5",
       "source": "Google News - AI(中文)",
@@ -360,11 +362,11 @@
       ]
     },
     {
-      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36氪",
+      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36Kr",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUjM5Y0hMQnUwNDZuVzBfdGZ3YmJZVFRjZXRZSUt5cVc3aFNwN1FUbGZNWWJsREplc3pJSngwZE45OUY2RllCeDM1VTI0QQ?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-14T08:03:00+00:00",
-      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线  36氪",
+      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线  36Kr",
       "categories": [
         "openai",
         "tools_apps"
