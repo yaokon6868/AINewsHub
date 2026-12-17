@@ -1,14 +1,260 @@
 {
-  "updated_at": "2026-12-16T22:16:22.070403+00:00",
+  "updated_at": "2026-12-17T02:41:32.952336+00:00",
   "items": [
     {
-      "title": "G20峰会发布宣言，巴西拒绝签署，卢拉为何要和特朗普对着干？ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wX0FNY05mNlZ2Z2pVaXA2ZUVBTU1DTExHVHNMa00yQ1pJWVFsUTU1VlNsaVgtM1lfb2ZWYUhmb2F6OWRVYndfNHcxWWRJZ3AwdGNwLUtxbkp2YVExUWxQZXZKZkFhcTlFRHAtRDBJYU1GUQ?oc=5",
+      "title": "Anthropic联合Arm开发模型硬件标准，让AI智能体操控物理设备 - 飞象网",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BOFRkMlZKa2dpX0VydW1vZTRnWlJfS1c1ZERnOS1DLWxxNTV4TVFkYVZfM2dJU3BQQ1AwWllZaDFPOENyd0NHeXJmQ0pKVnNseUs3UUtpRzJmOVdXbXVV?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-16T21:48:11+00:00",
-      "summary": "G20峰会发布宣言，巴西拒绝签署，卢拉为何要和特朗普对着干？  新浪网",
+      "published": "2026-12-17T02:12:49+00:00",
+      "summary": "Anthropic联合Arm开发模型硬件标准，让AI智能体操控物理设备  飞象网",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "大厂智能体集体退潮 AI智能体为何纷纷关停？ - 潮新闻客户端",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZ1pvYU10WUJ4TFlBcjBFNEdRNjd5b01xVFRPbG85b0RtcXhmUzFxd0ZYZ1ZXWk9Gb3BBMDg4ZHg0QllDd2lzQnN2Vk9CU1psRnh5b3Foa0NfMHItSkxnNldPRHkxQkRQWW5FUzlQRkZFR0E?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T02:07:10+00:00",
+      "summary": "大厂智能体集体退潮 AI智能体为何纷纷关停？  潮新闻客户端",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌发布受限网络安全模型 Gemini Titanium - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iVERZY1JUYm93Q09pRHl6a0RaaTR5Q0dhY2JBb1pfMDNpQllYNzdCZFpJeTdZVm9sZWdrTDRjUTRBSzM1ZFFBQg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:53:57+00:00",
+      "summary": "谷歌发布受限网络安全模型 Gemini Titanium  品玩",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "64GB内存跑通515GB大模型！DeepSeek 1bit版 保91%精度 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXN4VExuS013bmRWQXRVbU5rUlJXS0h4NURyNmdlYnBNOTE2WjljWjg4TjIwR1Y1alc2WDhrWFo1al9pT05iVjUxUWc1Wm5tOVA4QzlsY1lXdnJONG1rOGNxZjBna3RpU2NIYWkwTU9kSGVQR1BBa0RaOU9NeGpoX1BUb1gwS0NG?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:52:12+00:00",
+      "summary": "64GB内存跑通515GB大模型！DeepSeek 1bit版 保91%精度  Sohu",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "Gemini Decision 2 对比 Karpo Decision 31B：API 还是权重 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb2s4OEFGQzJvSlVLb2lWc2t2aG9nYURiQmpNXzNfRmJDZFhxdjE1VkxKRk5YMW1FNURpOTZoTWFlc2pVbnNLUEc2NGZNanFaVWxkT2dFbDZ6VVZ1S2xmZnVQT2RmTWtJSlBrVVdtUE9abGxMdlMtU09mOVptNW15OTVR?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:43:13+00:00",
+      "summary": "Gemini Decision 2 对比 Karpo Decision 31B：API 还是权重  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Gemini 决策 2：不写一个 Token 也能抵达前沿 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oRFNUbXp4RmZoYUppQ3JjYXVLTGEtdWRaaWFYTTM4V080cHpVMERwelJIVkNxRVlybTVSUE1XbXVvdUx5SW1JWTZPZVBBUHVKODN4VzNTOW1HNlBJY0UxcVdkM1o1UERELUp5NnRPaWdESFg0Wkc2a3A0b0RxQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:42:13+00:00",
+      "summary": "Gemini 决策 2：不写一个 Token 也能抵达前沿  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "NV-ReaSyn-142M-v3 对比 MiniCPM5-2B：GPU 工具与手机智能体 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EYmtnVzBFTklfdFpvRy1WVDA3Yzg0QUZzYUJPVXBRZUZtS3JXcFlzY2QxYS1KRUkzZzh4ektTSnRfbTJLMlQxNTRfQ3g2R3VXZTUxTGR0eFhHWnoyUk5OOFVEdFEzM2QyZ3NidjdTX2ZPUXREZXQ2VQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:39:24+00:00",
+      "summary": "NV-ReaSyn-142M-v3 对比 MiniCPM5-2B：GPU 工具与手机智能体  OrcaRouter",
+      "categories": [
+        "tools_apps",
+        "chips"
+      ]
+    },
+    {
+      "title": "Gemini Live 1 对比 Gemini 3.8 Live：价格 4 倍，指数差距 14 分 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuWWVZUzhwOEc2M0lMVkoxX1FZMWRQVkdTNC0yVVg1Snh5WXZkeG9zN0RVWmxQUVFkYVN1TUpjOTE0ajV2dWxSQTltXzNWTkdCeUV1VnN0S18yNkJMNm1xcHdibVRmMnFqMW5mMlV5bkl6V1V4SEVXMg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:06:34+00:00",
+      "summary": "Gemini Live 1 对比 Gemini 3.8 Live：价格 4 倍，指数差距 14 分  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Gemini Live 1 对比 Sesame Preview：两个免费语音，一个 API - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FeURXVHlSMjNHRTZkQnhNS01YUmdsQnFscUtITkJmRGRRakxRMmVXb2wxX1lTTmR0Zml5SVdmbjVhOFQwNzNSR0ZXM2dJeldRTjFqWEQ3WGgySEhTbGRjQ2drcndQblRENXRNZUNIcUdKcURpcmtF?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T01:05:45+00:00",
+      "summary": "Gemini Live 1 对比 Sesame Preview：两个免费语音，一个 API  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "谷歌推出两款实时语音模型Gemini Live 1和Gemini Live Duplex 1-36氪 - 36kr.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxbnUzczlBazRTcHF1OTVfUXVOQ3dWbkYyaHZaTnpob1BYQzlpQ3NaS1FhajhzbWlvczgzSEMyLXpzWlNxUTYxdnc1Y09IelpUbnd1OFBYNVdGUmdRUk9aSg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T00:59:54+00:00",
+      "summary": "谷歌推出两款实时语音模型Gemini Live 1和Gemini Live Duplex 1-36氪  36kr.com",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "芯原股份推出AI智能体ZSPAgent 加速DSP软件开发 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXSjNLWFl1Zk1STFpOamVGYjhYX3dGT1BlWkEzbU1rRTFWWXdlSUZzRTd0ZDh3SjhGY2RQQmRxQWVzMHNKZ25mNUdVaDgwMnBDX3M0bldmSVhXY05qaHA3eWhn?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T00:52:34+00:00",
+      "summary": "芯原股份推出AI智能体ZSPAgent 加速DSP软件开发  观点网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI主张AI智能体需简化，计划2027年扩大应用范围 - 人工智能",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54OHl6R0dqc1Q2cmhRblVyZG5TQW00dlZ3ZjNwX2NHcWNxa3I4a0VBb1dSN1pZMkUzUzE5WGVLNk1Zdm82SU8xNGJzLWJaOWJXT0E?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T00:32:00+00:00",
+      "summary": "OpenAI主张AI智能体需简化，计划2027年扩大应用范围  人工智能",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "书饕节里话AI：一场从图灵到大模型的“思考”之约_快讯 - 中国出版传媒商报",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00ODdoTTBjdS1JTVFVQUd4Wk5ZSVNQa29WZmNLZlk3NHJpRzlNU2RJSURLQnBVNlF4VXBVcDc5cU90SC03U3B2NWxyQkU0VkV1dWhSZVhrQWxwLUxq?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T00:22:40+00:00",
+      "summary": "书饕节里话AI：一场从图灵到大模型的“思考”之约_快讯  中国出版传媒商报",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "title": "OpenAI：更多网站放行ChatGPT智能体，头部站点屏蔽率降幅超一半 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56UTROUVE2WWFRUlhpMWhmbHdIczZkZUFDYUJMT0FjOUlJcGRBM09DR0tSZVBwWFRLejQ0T012YUxKbi1fUlpiTk5kbkw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T00:22:24+00:00",
+      "summary": "OpenAI：更多网站放行ChatGPT智能体，头部站点屏蔽率降幅超一半  凤凰网科技",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OAuth 对 AI 智能体的威胁：Unit 42 的范围警告 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIQk8tZGRQSDFCVFhQZjdxNDNXSmhXYUhNTGMxcm1VdlYyODFBMGdmNFpBbHlBRGgtQlQtUTZQeW8zTFVyN0llQzVxNk42MVZ6NGdUaHNhMFVjRmo4RExWaWF5MVNCYmdKWFB3Z1ZrcjBxUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-17T00:11:09+00:00",
+      "summary": "OAuth 对 AI 智能体的威胁：Unit 42 的范围警告  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic联手Arm推进物理AI标准，英飞凌、亚马逊等巨头纷纷入局 - 凤凰网财经",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82cmxJT3hCMlE0OU1Id2JRNDdCU3lpeG5tQ0xQb0lsM1RhZFlxbVI4T2xuLThUbmVoaDU4eVF2V2JaRGVDbk9DZzhYZ19aTTR2?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T23:47:00+00:00",
+      "summary": "Anthropic联手Arm推进物理AI标准，英飞凌、亚马逊等巨头纷纷入局  凤凰网财经",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "谷歌发布Gemini Decision 2前沿决策模型：时延更低，定价不变 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kRGV4bmZ6ZnBCbjI4VXFsT2xzUXhacnF4WnNFYXdTNWpGYmdXcXd1bDB6U2txbEFYT0hERTRFa3VaUElUaWVZT3VWZ3ZyRjF3Rjh4TFVEY3N6RHJ6N3NQOG1RUzA1NV9aVEU1T0pBQlRTTG5FQmZFaUFlUDZOd1E?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T23:38:48+00:00",
+      "summary": "谷歌发布Gemini Decision 2前沿决策模型：时延更低，定价不变  新浪网",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Soniox Omnio 对比 Cohere Transcribe 2.0：智能体 vs ASR - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DX3BuVVZmOWVFeVprN042YVp3bHdDWExqY3VEZWZMZ1JuM3ltbEhaS25yY0ctbEgzdjh6WFMxX0FzeWM2cXRWOG54NUdoQVVOWk01cEk0VzJzQUwtVExaQmNCcFljX3dHZ2NHMkthOUlRc25pdUdnNGtSc1Z3dlk?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T23:35:39+00:00",
+      "summary": "Soniox Omnio 对比 Cohere Transcribe 2.0：智能体 vs ASR  OrcaRouter",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌推出Gemini Titanium网络安全模型 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93eWxOTkROelJxZFZKcUQ5dlA2ZUE3R1J6UHdZZm55RzhFMERfb1pxdmNUVEFXLXRJa09DUEFxVGRlcFNyTk5tUE8tMzd0N0x3UUViZWVhR0JZT1FwT05mTXN3?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T23:31:01+00:00",
+      "summary": "谷歌推出Gemini Titanium网络安全模型  观点网",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "对标谷歌苹果账号登录，Anthropic上线“使用Claude登录”并首批支持22款插件 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxVkdmbVNiRzdWX2pxLVBuTHFlRG9HaEVHMGI2blEzVzhDWmtpWHVCcHB5VDliLUxhTEVPR1Z1Wnp1ZTZOY1lOejVmcGo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T23:29:24+00:00",
+      "summary": "对标谷歌苹果账号登录，Anthropic上线“使用Claude登录”并首批支持22款插件  凤凰网科技",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "产业智能体系列| 从“代工保姆”退守“AI撮合”，硬件供应链智能体Bloom的轻资产实验- B2B - 亿邦动力网",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSNFlkTGVDNllMUkZwb24xbFhZam1wNTRiZ2p0Vzluc0NWSWc3VENCQ3hpa3h2MUhFdDV6N0pqNFBnbU93djA2NUZ4aFdCQ1RTV3VRdGpB?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T23:08:09+00:00",
+      "summary": "产业智能体系列| 从“代工保姆”退守“AI撮合”，硬件供应链智能体Bloom的轻资产实验- B2B  亿邦动力网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌发布Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FNW5ycDZpbW94by1RbnRXbHVoamItM01FclhvbkhVTXRocUVZbGs5UFdOYnF3OXFSSUh4aV9lZmkxeUlneTVHSEM0ZVE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T22:58:31+00:00",
+      "summary": "谷歌发布Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型  凤凰网科技",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "刚刚，Gemini 又发新模型，但这次不敢给你用 - 爱范儿",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE95cGVDNDBtVkpCQS1ZWjNpcmNJbzFTcHlaXy1QbVJGYjZsaHJ2X3lPVnFBTElHcUdNSTNYUmdScDdndkU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T22:55:08+00:00",
+      "summary": "刚刚，Gemini 又发新模型，但这次不敢给你用  爱范儿",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "AI社保经办智能体提升群众办事体验 - 杭州网",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM1lldEQ5dXE5aEN6Q3FIOXpkYmpoWnJjUmdGckp0N1BIeldQckxvZU9FaUpRbXpCN3RheGNRRWNUYk0wVGg3a1FtWDdIb2hKUTl0dHh5eWVxSm1OZUxNOTNiVlgyVnQwYjVuZjJmRWg1RkREMi01eUpKNUIxQWtOSGdlMS0?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T22:48:32+00:00",
+      "summary": "AI社保经办智能体提升群众办事体验  杭州网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌发布网络安全AI模型Gemini Titanium，48小时发现超100个零日漏洞，暂不向公众开放 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12cHBVdmtKbHBOMXlvSjBTdmNuQ2VzbmVmdmRPZVBHZHdWQXIybWdjN1lTS285YlNwdi1fUjVzcjBETE9fdmtUY2dkMjE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T22:28:16+00:00",
+      "summary": "谷歌发布网络安全AI模型Gemini Titanium，48小时发现超100个零日漏洞，暂不向公众开放  凤凰网科技",
+      "categories": [
+        "google"
       ]
     },
     {
@@ -42,138 +288,6 @@
       ]
     },
     {
-      "title": "Gemini Live Duplex 1 对比 Sesame Preview：API 与 App - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRmRIcElLWEU4NEs0akJwMG82Z0ZzaXdKNXNMWFBrTF8tT1gwNC1JWXdVb1pYOHNXd0ZkN01VS0dXeGZZZ2M1ZndHdDVJcm9rcUxXZjRYZk9HaWpmeGNxa2RRNDc2cHg4ODlmQnJNRnhYRGxTbGlyQ3ZoWkxCTmZaTg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T21:08:44+00:00",
-      "summary": "Gemini Live Duplex 1 对比 Sesame Preview：API 与 App  OrcaRouter",
-      "categories": [
-        "google",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Gemini Live Duplex 1 与 Gemini 4 Live：该选哪个 Gemini 语音？ - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xd0llS3lxYlczN2FyQVBUNEROaDZNa2dnV2MxS1U1aGNzYUF0SWlzUWNWV3Ryeks0dDVRNmhPdmsyN3FjenNNVDNiUTR6Ylh0dFVMNTAtUEQzM2Z4VUx2b3hkbjVNd2ZfcnVydi1wLW14TWFrM3RzNkxacWo2UVE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T21:01:25+00:00",
-      "summary": "Gemini Live Duplex 1 与 Gemini 4 Live：该选哪个 Gemini 语音？  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "Gemini Live 1 对比 Qwen Audio 3.1 Live：两种 Live 形态 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iUy1wdTZsckJ1VXQ3VUdsbjVSc19hT2NJcUdsb2piR1dzTGdPc29ENXBvYjBtRmpkV0o2RktRNG5JdVhTNTdMckM0UkFVaGVJLU95WjBRanRrYmdWZW1HWXZrTVVFUlF4SndNa280MGF5OEhZeTF2YkFnakhtUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T20:45:14+00:00",
-      "summary": "Gemini Live 1 对比 Qwen Audio 3.1 Live：两种 Live 形态  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "Gemini Live 1 与 Grok Voice 3.0：排行榜结果不一致 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSX0UweXIzNEJRMDBwdEEyWm11X0RRc0dKNnBWZ3gxZTVJQkFSaW9sdDB6WHJEeXdlaG5SajVWT1JnT2Zaekk5VTNkRk56S2NQd2ZnOUNGOV8zY01Zc19IeWlpQVl0eVFrMVl5X3IydW0yeE9HcFNB?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T20:44:17+00:00",
-      "summary": "Gemini Live 1 与 Grok Voice 3.0：排行榜结果不一致  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "人工智能驱动的多组学与多模态融合：胆管癌精准诊疗的新范式 - 生物通",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zVnQwX0FHNzN2ZXdOMTBua25JbnVNZ3JTNWdJa2NMdnZPUnNVQUZyclVDSzdRM1JLNmRrY0J5aW1ja1piSFdqS1VoYmdFc3E5QXRKU0hEdXY1eDA2U2lNeXVzT0lwS0oyaE12QkZmMA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T19:04:31+00:00",
-      "summary": "人工智能驱动的多组学与多模态融合：胆管癌精准诊疗的新范式  生物通",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "豆包工作日活破1200万，大模型ARR超500亿！从这场“原动力”大会看AI产业走向 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmlpOFNHYzdfMURvRThLVEhCQUhaNnQ4b0hrU0RWd1BVSzV2RzRBbklOM05wdE16d3YyLU1qSXpNelRBWWdmbjkzMDBXSHlzdEh4bDZXd1pXYm1nQnFCQnBaWTlfYWprRG9nRWxYNWdGaVhrR19XalU3dl95ZWRlamJjUmI0Mjl0ODhZcnJn?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T18:53:37+00:00",
-      "summary": "豆包工作日活破1200万，大模型ARR超500亿！从这场“原动力”大会看AI产业走向  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Nemotron 3.5 Decision 对比 Gemini Decision 2：13 个要点 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGxtUEFaVERGRjFzNWJFOFU4cHNJWjYtMFFCQmdjREFUWC1JYmZuR1VsY0ozYXpfM25heWRqc2I1UmxmQTdDbWxzbFNRRzN5azY5V0VKaVMyYlZ5cjBNWGVON3RQbG9mUGlDcDZJYk40blhKTmpVTjlRM3ROa2M4b0RCYWlLUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T18:39:13+00:00",
-      "summary": "Nemotron 3.5 Decision 对比 Gemini Decision 2：13 个要点  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "AI大模型座舱哪个品牌做得最好？2026实测榜单+3个维度说清+FAQ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tdmlYQThVU1hEQjJEbFBuQmZvSmFWdGhnbF95ek9WLV9tTDR1Q0VIQjB2Smh3MmtveTFNaGlMR25PRUhqb2V0LXFxWlFNRTV5cm5aNHlnOGV0YnFSV2x3NVNzQTNWV01PN3RzcEw0ZkpDQQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T18:03:22+00:00",
-      "summary": "AI大模型座舱哪个品牌做得最好？2026实测榜单+3个维度说清+FAQ  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Claude Fable Next：关于路由泄露，我们目前所知 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YdVN2NkluNWFXODhTTGJGSUp0MjRlbzZ1Z2VSS3UtV0pQNVBvS1RQNlpnaEc4eWxoWUp3OWd3Q0ptNE5GZ056clluWThJdHJ6ZXg4eFFMMnRZSFlwakVvcmpNSlp6cThRMUFya1hDdWpiUjFxeUE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T17:25:03+00:00",
-      "summary": "Claude Fable Next：关于路由泄露，我们目前所知  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Gemini Titanium 对比 Kimi K3.1 Pro：封闭式与开放式网络能力 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6QmNaWTVyTllGWHI1b0VobHVfZUhWNFRCRXVERk1vMTU5Wmt0UEw4SlBISXhISFNnTXpGX1Z2SDFSRWoxMWRTeU1UVEdGR0VodnhHdGZma0l3S3VyRTVrSHBXVS1kSlNKb0Z4MEFKQ2RpdHF2NEd4Yw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T16:51:15+00:00",
-      "summary": "Gemini Titanium 对比 Kimi K3.1 Pro：封闭式与开放式网络能力  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "聚合站卷成麻花，我却靠AI大模型躺赢了 - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GRUFicU9LaXlKYWYtVnNYc1ZJMXh5V0JUSUx6RUs4bWdTWHJkV0wtYV9yMHd0amF4bVZDa2V4Q1NzSDlFTURGQy1zaHZsczBXZzFSQldKZjVLeGhTeFE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T16:30:39+00:00",
-      "summary": "聚合站卷成麻花，我却靠AI大模型躺赢了  CSDN",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "大模型API选哪家？文档摘要实测避坑指南来了 - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rUlk5ZVRUTllsdG02anREQzRZcGtVRlBhWnZqaDFIdUE3cHYtdFpzOFNsTHk1Z1Y2cV9kaEh2emowWkVPN2NDdG5ZZHhUemdXSXp4aC1uOVNwcmFkWmc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T16:23:18+00:00",
-      "summary": "大模型API选哪家？文档摘要实测避坑指南来了  CSDN",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半 - 大河财立方",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LS0ZYTlBqNnlqRTQxYkFuM0lmVHBFZzFpN1R0ZUZyQlQ3LUZtenU5SWthVGIwdDY3NXRWSnNRSzVpZXA0Z1IwbVRUbHN4LUpMM0Vz?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T16:10:04+00:00",
-      "summary": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半  大河财立方",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
       "title": "OpenAI称11月ChatGPT智能体遭网站拦截率降逾50% - 观点网",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MblBlREVQSDE4bVpXbEZTWG9Vdm51WDZPWHBtUk52RzRRMWhzR1hjNllhRUV4R2NqeVYyMFh5QTFHU2R0Q3RNV0dVTmpOaXpZQUU1Ymw1a0F1dE5FXzFWZW9R?oc=5",
       "source": "Google News - AI(中文)",
@@ -181,121 +295,6 @@
       "summary": "OpenAI称11月ChatGPT智能体遭网站拦截率降逾50%  观点网",
       "categories": [
         "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "AI新观察|当模型自己会干活，是否还需要智能体商店？ - huacheng.gz-cmc.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS3dnMFFDbGRnOTJYQndDMzNnTU1ER1ROajZ2MVJtN3BYeGRkOTFETE0wTEQxTlVCTGtzVXhEMFVudTZfbjJEelVoS08xMFRYMC1tUl9vSmE5cVRwZ3JhSk1tZkVXMHVjejlXaTdsNG9MZWg3clJjRVJLbjlDTmJsMlJkbklQZW52cHc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T14:42:36+00:00",
-      "summary": "AI新观察|当模型自己会干活，是否还需要智能体商店？  huacheng.gz-cmc.com",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "榕基软件携手华为发布智能政务一体机 - 新浪新闻",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRSjdudExKM1AxT0FMZWpTbVdTZlFBdmdJUlBkR0lxUFZPRVpJRGw3RHhlTERibzhjZFhmUmgxb0E4SUxEcmZORURyNl9vSHBvSUdsazI3UjZzdWh3d21LUHI3cTNTUlRxa0RvNGxRQmt5ZUZBZmc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T14:37:00+00:00",
-      "summary": "榕基软件携手华为发布智能政务一体机  新浪新闻",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "华为云LATAM Spark 2026发布智能体云产品矩阵 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT1BSSDdEbUkwamt1UnZ3NVdSMDl3TkwzTFZycjdobks5enR4VGtCbjBYeWV0d0M2c3FPTDhwY1ctRjhqcUlzMWpxWnI0c2RHOXBQWmd2d3FYbXdqTk1QWi1reS10OWNseVgwYmdLRjluWkZZbEpibXRVbkN3VnBlT0hJNmFqcnRf?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T14:20:00+00:00",
-      "summary": "华为云LATAM Spark 2026发布智能体云产品矩阵  Sohu",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "《自然》发布2027年AI七大预测：物理学将迎来变革，AI开始自我进化，模型崩溃风险浮现 - 麻省理工科技评论",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EdXFxRUZQS2UxODBxYVdIZ2tDa1A4aDR0UTlZNms3b1NnXzFXZUxuUG1HaE9pYVhxQXRtV2p3QmhaN1ctWEt0M1RwUWVadm1SYi1OaXBOdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T14:14:38+00:00",
-      "summary": "《自然》发布2027年AI七大预测：物理学将迎来变革，AI开始自我进化，模型崩溃风险浮现  麻省理工科技评论",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Anthropic报告披露：内部AI智能体达4.3万，约为人类员工规模的八倍 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1kxVUl5Z09aS3R6MC11b296N0NWUXR1dzN4UTFCTWZZbFFWMEZwNklkUUZJc1h6TFdJOEM5MjZiYVY2ZGtPQ2UxQW01VnctMFVIUVoxTFh1SnJXMElRSlJhR25Ob1FSVEdGb3d6eF91d2o2bVhJbENteU9VbWVsbjRxYXlVanExTFhmdg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T13:10:00+00:00",
-      "summary": "Anthropic报告披露：内部AI智能体达4.3万，约为人类员工规模的八倍  Sohu",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Fable级性能在此一举 国产大模型本月还有惊喜：不是DeepSeek - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kTEtoTVNKSGVMSmEzMlExS1VrRjZPbGYxYjJtT25oSUF3SWFPb0FhN2dCRXl3V1pEci1hWkl5RENiTER0eHotMThZdHQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T13:01:49+00:00",
-      "summary": "Fable级性能在此一举 国产大模型本月还有惊喜：不是DeepSeek  凤凰网科技",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "重构国产AI全栈算力体系 中科曙光发布新一代系列超节点 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTFRvdEp5aUEwYWxOXzktbnFCazhET3Y3WUxTd21VZFR4ZzdDUDVsVkJiTHlvNXpNZ0w5Y3J5UUF0SmpWa0tlNXQyQ1NmYVRUVUtXTEpPV1c2ZnBIY1VTMENFZnBQZk9VTVNIQjRaR2JfRl8tSDU1b1FucFcwNWk0MHFR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T12:39:54+00:00",
-      "summary": "重构国产AI全栈算力体系 中科曙光发布新一代系列超节点  新浪网",
-      "categories": [
-        "chips"
-      ]
-    },
-    {
-      "title": "华为混合云践行开放、务实，帮助懂行伙伴以智能体惠国计民生 - 新浪新闻",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZNzJhVHVhcW92ZFlrS01wam9YLUlQR05GRWNTcHp6TXRXTUg4b0xUZC1idHlFa2MzX0R3SjJHeXEteGYxV3M2Vkp1VWUzSWU3RV9KWFFvMHpVTklrSGhacm1NZGpRWFNmTmlZeHZJZ0J5MGxDR2c?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T12:26:52+00:00",
-      "summary": "华为混合云践行开放、务实，帮助懂行伙伴以智能体惠国计民生  新浪新闻",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "世界品牌实验室发布2026年“五星钻石奖” - 新浪新闻",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1saTVvZ1VjRzR3MjV3Q2xyOW1oOXBncWpWX3B4T2k2M0FlSEJLNllUbTI5dzRrOWU1dm9uZUxfdEpkMElHN3NKM3hRMkhHMHJRamtCaElWY1BZdkZJRXVWanBhNko0N1dDM0xZam1VcEFhYVlycWc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T12:22:38+00:00",
-      "summary": "世界品牌实验室发布2026年“五星钻石奖”  新浪新闻",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "物流AI智能体开发商Augment完成1亿美元B轮融资 - 观点网",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QYktpQkcwRzFhbVRPeV9pTGpHbXMxbE1TNHNOR0NPUlRQNDhURERPSGg4M1U0bzZrTFBUU2dINTVwbHlFbUc3VG1WYWR3MGhmVXFiSDNTdExiZ0VWckdrMFpB?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T11:54:54+00:00",
-      "summary": "物流AI智能体开发商Augment完成1亿美元B轮融资  观点网",
-      "categories": [
-        "breakthrough",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "影驰发布首款搭载 NVIDIA RTX Spark™的智能体PC - 三易生活",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WUHFicE11RUJfQks2UGpFNG52OGdHczZxV3N2S1V4bHl1YV9tZ29DcWZRdTNfb2hoQ0hRRnNicHJsT3FXbzhFUVJMZFNoNF9ZX3lnbmV0b0NRNXBHS0tva2hveV9PUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T11:51:25+00:00",
-      "summary": "影驰发布首款搭载 NVIDIA RTX Spark™的智能体PC  三易生活",
-      "categories": [
-        "other_big",
         "tools_apps"
       ]
     },
@@ -330,6 +329,18 @@
       ]
     },
     {
+      "title": "Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展-36氪 - 36kr",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xajZpdTlOWlZDMG1sYWhXNW92a0F2cGdWc192VFBuSlNlVWpfRXNCeWN2NVJNOHBpQU9wS1FhYm5zYkYxRkRuLUNHSHVxMkhDdXFuUVRrRzMzSEFDWlE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-16T07:12:00+00:00",
+      "summary": "Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展-36氪  36kr",
+      "categories": [
+        "anthropic",
+        "tools_apps",
+        "open_source"
+      ]
+    },
+    {
       "title": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U-Bench - 上海交通大学 新闻网",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4dkRlb0UtcXpXUTd0YldaNDZabGRNSHdDME84WC1HcW5oUDNuWTQ4SDY0eW5TZ0JaWHpKY1RURndxMkNfQkluRHRja3Q1VzVNUnJ3akNmM0UxN0lGS1lr?oc=5",
       "source": "Google News - AI(中文)",
@@ -357,17 +368,6 @@
       "summary": "全国首个建筑学学科大模型“筑芯”发布  西藏自治区科学技术厅",
       "categories": [
         "breakthrough"
-      ]
-    },
-    {
-      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUjM5Y0hMQnUwNDZuVzBfdGZ3YmJZVFRjZXRZSUt5cVc3aFNwN1FUbGZNWWJsREplc3pJSngwZE45OUY2RllCeDM1VTI0QQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-14T08:03:00+00:00",
-      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线  36Kr",
-      "categories": [
-        "openai",
-        "tools_apps"
       ]
     }
   ]
