@@ -1,12 +1,219 @@
 {
-  "updated_at": "2026-12-17T23:47:54.207127+00:00",
+  "updated_at": "2026-12-18T04:34:17.909774+00:00",
   "items": [
     {
-      "title": "刚封神就降智，大模型为什么总在反复横跳？ - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53OUxxNkJEdWFoS19qY3ZSZWdrS2dmdDBoMnJrNlVfa2I2YmJZLVN6ZGYwVzhvUnJGNEk1RWozcGpkTWExR3JBQ3BqVTlmX3VK?oc=5",
+      "title": "成都市卫健委发布108项人工智能供需清单 3家企业现场签约 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RU3V3bkNGOXhDbFFNempCaFFKU1ZRbkV1bXlqZGRiWDRVMjFzTmhKYUFJMmhzT0Y5bV9ReGdJLVIyckk0MHgzaWF6bnNfM0hSNXk2T2JvNmp2WWxZNXEwTkY5cHpmeDFjb242ZGc0ak9jZw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-17T23:42:50+00:00",
-      "summary": "刚封神就降智，大模型为什么总在反复横跳？  36Kr",
+      "published": "2026-12-18T04:12:41+00:00",
+      "summary": "成都市卫健委发布108项人工智能供需清单 3家企业现场签约  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "ChatGPT智能体Dots登陆苹果Apple Watch - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjX3BsSWpmd3FnZXV5OUxHRjUxQUR2VmVjSWRvaVFtek5Sc3Z2MnYxSlZiTUxxLTlMTW1LM05tcEhPUEtpelY2ektPenY?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T04:12:20+00:00",
+      "summary": "ChatGPT智能体Dots登陆苹果Apple Watch  凤凰网科技",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "大学生把AI创意“卷”成智能体！荣耀・英特尔AI智造创新赛收官 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGlqenJFX2FHNzNjUFloY0dZMHBfeDZsTkJEdkRkWU9FOVE4QUlvN1ZQa1F1b3RGQVYtbFNiT2Joc3FRMkk3VmhaampkS2JpYURJNXRuLUxUTnV5RndsV01pMlpzQnZTcF9iNlhlaTV1ZmNvSnAzY05lNEUtMkl3eWFnWUIzR2FiSm55Xw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:54:02+00:00",
+      "summary": "大学生把AI创意“卷”成智能体！荣耀・英特尔AI智造创新赛收官  Sohu",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic洽谈再融资170亿美元购英伟达芯片 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhMEZ0Mkc5cDg1eXBPUFFyanBwcFBibDdLOVd3NHgwdVJEa0VmSjl0NVZOVnduZzlEN3Zyak5rUGswVFlBazZkeUxHSlRwdUJva3dJZVVxQWFsdkV5VE0wLURsQm1qc3hxM1pGQU1Ea0cwaGtyQ0RwdzVkcXI4QQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:37:44+00:00",
+      "summary": "Anthropic洽谈再融资170亿美元购英伟达芯片  新浪网",
+      "categories": [
+        "anthropic",
+        "breakthrough",
+        "chips"
+      ]
+    },
+    {
+      "title": "Anthropic CEO公布Claude猜想计划：“悬赏”1亿美元请科学界验证，不争署名、荣誉归验证者 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NQnJzcGFQRjlaMGpWV2dzUms2MjZsMWdBdWtLRmdubjlVOWY0bHFyRTIwZWtKWWdKV3FtY3FIb3lkSkNuYV9NZHhrRE5sNnotLTFlNkxmVlQ5Z2FRVG5TRw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:37:08+00:00",
+      "summary": "Anthropic CEO公布Claude猜想计划：“悬赏”1亿美元请科学界验证，不争署名、荣誉归验证者  ThePaper.cn",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Mistral预览DeepSeek V4.1 Flash 1214同档模型，仅需55%参数 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40TEZ1eUhSU1VRLWRKeTh0RkNhLTM4SHo0dm4yMW1pc3ZpUVVNQXR0bm81M2hXNGN2Zlh4Sm5LQ05sVU1ET3BpRk1YRjM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:32:21+00:00",
+      "summary": "Mistral预览DeepSeek V4.1 Flash 1214同档模型，仅需55%参数  凤凰网科技",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "Meta公布2027 AI路线图：上线企业版Muse、冲刺前沿大模型、WhatsApp开放竞品AI智能体 - 新浪财经_金融信息服务商",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXRFanZaNmY3emxDUU8tU3hFUUhjYXR0ZmhLN2RoQ09ucXdZMVNVc0JyTU11WWRXeWNPYVhTT3lEQ0JETTJWWHhMWHpITjNVOS00NXZ2MXBkbHJlWnpnUVZnWjUtVXNmYlkzTWtNLTJLWWUtUTRFeDdBRDNjcHFBUm00OWZWRmpYdnF0TUIzVFY4Q1df?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:22:30+00:00",
+      "summary": "Meta公布2027 AI路线图：上线企业版Muse、冲刺前沿大模型、WhatsApp开放竞品AI智能体  新浪财经_金融信息服务商",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "国内首个跨物种AI智能体亮相，人宠互动赛道迎来新变量 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OUUx1c080MzhhdFFOVXdNN2s4UF9DUFdQbTFVQ2JLOWgwblVHUnRSUFkwV3hyV2NFa3QtMEZJblN5ZlFLVVRiMnlXOS1NWC05UFFvVlI3bjB2ZlFsUUE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:21:00+00:00",
+      "summary": "国内首个跨物种AI智能体亮相，人宠互动赛道迎来新变量  上观新闻",
+      "categories": [
+        "breakthrough",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "动力工程系举办“智慧课程及智能体建设培训”教学坊活动 - 华北电力大学",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNVlqVXF4OHREcmZsdllHdGlFZnZVdWVqYTZZYlA3enVXNWNrMEphazAxMXg0SUhRS0cweXoxbVQwRGNOV3lteUotaWNfaTJKNVN6NnlaNFVrZ2hMTVBMaEtMSkFBS29paGZsRkdyMm0tYnVDd0E?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T03:16:44+00:00",
+      "summary": "动力工程系举办“智慧课程及智能体建设培训”教学坊活动  华北电力大学",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "文心智能体平台停运，百度AI商业化正在寻找新的落点 - 潮起网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zOFNxRTdxS1c2NVp0UGJoaDROTDE1MEVMTmRVZEp4ZEw3cHZmOXRFbVl0a3QxenRQazFwWEYzM1U2ZUZTTmpKZE9PU0ZXeVJlS1RudlEwNXQ4Nmt1S3YySnVoOA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T02:53:14+00:00",
+      "summary": "文心智能体平台停运，百度AI商业化正在寻找新的落点  潮起网",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "ChatGPT正式上线重大改版，Chat与Work合二为一 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5teTJkZWZGbXl3ZWQ3QUhXQmV0c3hrd1Q4N1Qxb01Kb0J2U2JFRjg3VUpIOWl0ZXhBd2FXQVF3Z2o2M3lILTVQQk1YaXltZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T02:47:09+00:00",
+      "summary": "ChatGPT正式上线重大改版，Chat与Work合二为一  36Kr",
+      "categories": [
+        "openai",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "Anthropic联合创始人杰克·克拉克称明年AI冲击感将是今年十倍 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CZXUtVW56VnJaZWhnWklCTWNxTkZXNVRKWkw2RVBONDhLUkZPQURkamVjN3gxUmNEWjEtdmlvVmE1SWV2N1hodW9mdmNQemFmU3I3R0hGNmZ2QktlSHF1MGNKR0txeFFLTndKSDZxOVAxTlU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T02:41:23+00:00",
+      "summary": "Anthropic联合创始人杰克·克拉克称明年AI冲击感将是今年十倍  新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "武汉算力券首次覆盖国产大模型词元服务 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tjTUdkelNzZy1wN3lmb0w3aDNFc09ZdFVIT2E3ZFN6andRbUNUbmdGeUlwNmtDVU5TUF9rUWhDZVk4VVFXb2RfVHR6Q3R4QUJlWk1FbHZDdGJLV0xGQ3hGUkRPTkFsNk9kYldXa0UzcV9pVU9LblJ1SUpFSld2ckY4bk1MTzVy?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T02:37:10+00:00",
+      "summary": "武汉算力券首次覆盖国产大模型词元服务  Sohu",
+      "categories": [
+        "chips"
+      ]
+    },
+    {
+      "title": "deer-flow：智能体沙盒化架构与内存隔离设计范式 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiT0pobzJpaWVodUVpSjdlSnFKd3FwWmRLOGZ4a25oS3JmUUZZZ3pxbmlad01iM25CQW1IVGhEUDR6NkdOcGFyWHRSTGFlRlhfaFpYLS1ycEllUU1BdDhJMg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T02:15:39+00:00",
+      "summary": "deer-flow：智能体沙盒化架构与内存隔离设计范式  CSDN",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "智能体安全评测体系实战：从提示注入到工具越权的全链路防护 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvMHp1cHNnc3pqSkhJR2swb1pObzVNVktqaE5PVGtnazQ2Vkx1eWRrU0JqeU5xd2hrTW1BbXg0dl8xeElBZFZvM3BJVmJma2l0dTczNDM2V083YjdpbjRB?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T02:14:59+00:00",
+      "summary": "智能体安全评测体系实战：从提示注入到工具越权的全链路防护  CSDN",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "启元机器人：大模型负责想清楚，身体负责做到位 - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sNmdsZk5hV3Z0YzZIbzhLbkw0MUpNd1lhanJoal9TeUltdnR1NWVKdDhBN2Q3cFJDV1NibHYxUHZISFlGSkpoQlc1M2REQVdXUjNYQ2dQeFZjTXg4bWc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T01:21:43+00:00",
+      "summary": "启元机器人：大模型负责想清楚，身体负责做到位  DoNews",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "“域见未来——智能体应用生态大会”在杭州未来科技城举行 - 杭州政协",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JWlhlME9nVHk1NzFQNjdnM0JVVnBEdGYzdWJ0cVRsWE1fSzRKZnpBOWJaXzBTQmo0UFRwMG96SGFLZ2oyWjlhMURUelRNQ3pJWjFNY0JMUDdkLV9KR3ZOSEZOcFd0b1FVQUwyNFFKSQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T01:20:13+00:00",
+      "summary": "“域见未来——智能体应用生态大会”在杭州未来科技城举行  杭州政协",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Mistral 5 对比 Gemini 4 Carbon：便宜 19 倍，落后 20 分 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBZUdSZlh3Uzduai0teVpkZTl5WS15TnhqQVBaSng4eUQ1Z3Y0UmtlMVRGYlY5SzVUekcyWF9RTnZndU85ZUZQRlIzajdFa3lnS3MzVjFlMW1VWGwyTGN1QmxNS0Nfd1JhVVhQZHZLNzcxeHc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T01:01:18+00:00",
+      "summary": "Mistral 5 对比 Gemini 4 Carbon：便宜 19 倍，落后 20 分  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Mistral 5 对比 DeepSeek V4.1 Pro：其中一个并不存在 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MGJ2SlBJXzB4bmhRN3VLNlFzWDRiRWtWWVI0TmRXTVhxemxmeklLR0FXTFlpNGFpUVZoQ05kUWF0M3p5T2Z5dDZBSXBKcGZfVnJfX2FDV1J0Sm9YOHdqdm02QXRxVzJ4MEI1R0M3WTBpc1MzYmc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T00:59:53+00:00",
+      "summary": "Mistral 5 对比 DeepSeek V4.1 Pro：其中一个并不存在  OrcaRouter",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "MolmoWeb 2 与 Molmo 3：浏览器智能体 vs 3D 感知 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jWEFfYWhPTUNKd3pteVJNak5qMzJCNWhfeVRrMVB4Zm5pSlJvWTdBZEFRNzhxY1NtdG9YUkZUYndlWXE5RVAxeGctUDhQSUhMVF9PeFlHZ2ZFV1hsLUd1XzZlTGFHSGUx?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T00:36:38+00:00",
+      "summary": "MolmoWeb 2 与 Molmo 3：浏览器智能体 vs 3D 感知  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "大模型名字眼花缭乱？AI巨头们动了哪些小心思｜热点 - 财新",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnclFQTlp0Z1VlNF9KRGtfZWM2cWNDRjJjSUdhYVo4NFZmakpYMGFQcEFVVkdRcUpGaG9JTEV1dlNxNEpLX2dOalowT09HMlVicFVpVlJkX0l6ZFRKMUE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "大模型名字眼花缭乱？AI巨头们动了哪些小心思｜热点  财新",
       "categories": [
         "other"
       ]
@@ -63,46 +270,6 @@
       ]
     },
     {
-      "title": "Esri两款ArcGIS产品正式支持MCP，为AI 智能体赋予位置智能 - Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUmtJWkFpb05QQ184NjlBQTI0N1BvMlcxcmF6d0Frb2tLeUNyMXBMODVHSmJnNUZCSTFreWg5YUk0bmJmWTVDcU1XbVl2bGF4NDlMeXVxVkZKZktnR2w1c2lIbmlqcVl5NEhj?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T22:06:00+00:00",
-      "summary": "Esri两款ArcGIS产品正式支持MCP，为AI 智能体赋予位置智能  Business Wire",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra 对比 Claude Fable 5.5：其中一方是真实存在的 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aRDdFdGw4ZTN2cS04TllhMHV6Vk04RHVUcDVLY1hHMHlyN0dBRmlKUHNZTWxjbElSZUJSanA5ckppSDB6WGlqbnNtS2JQMDFncmE1QnR3UE0xVlMyeU5rM3NlUk5NdmN2NjBVZkJSbUdyWGxrZEFBUHVn?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T21:30:27+00:00",
-      "summary": "GPT-6.3 Astra 对比 Claude Fable 5.5：其中一方是真实存在的  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Gemini 4 Neon 对比 Opus 5.5：Devin 的实时 A/B 测试发现了什么 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CUGJIYzlkeW94WWJTQU9VOXVVTmo2eDJLRzdGTDc3OVcySF8tZUNvR2VxXzNxcjRpazVZQjZHT3o2T3N6RGNTazNkWTFhWGJtY3RqYXMyR3lRZ01wTFFhZFFMSGFBa2pQTmJ5WS1HaTRaU3EyZGExcEhvYw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T21:28:46+00:00",
-      "summary": "Gemini 4 Neon 对比 Opus 5.5：Devin 的实时 A/B 测试发现了什么  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "Muse Realtime Voice 对比 Gemini 4 Live：同为 87，两种用途 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0toOFlCTGtSdnEyOElrbzNyY2xUVHlwVEpHTWpTWEx1WklrV1BFb3NyZEw4TDZfNWI1ZlRkaWI3cFNwSXc1bG0tZHp1SUwxWHZQS1RsSnFTY2dneHItQUJsUTN5OC1jNVRJVmJsMTh0TFN4SllDOHRVT3JPcDh6dlJiYw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T21:25:01+00:00",
-      "summary": "Muse Realtime Voice 对比 Gemini 4 Live：同为 87，两种用途  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
       "title": "Gemini Live Duplex 1 与 Gemini Live 1：该发布哪一个 - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVcGc1aEpvUWJkUGFpT3hjMDZhRm1SZFM0UHJsbl9IaTZqaHN4eFQ0N081Y0xQQUkwMnJsWFNsalhFTm05aDdOWFoyR3ZxYVNWNEFpUGE3bnBJOUd5SE1ha0J4OE1vRVhmYkd0aENqci0tOWJRM0dRclBDZXVQbjg?oc=5",
       "source": "Google News - AI(中文)",
@@ -113,21 +280,11 @@
       ]
     },
     {
-      "title": "Koa Decisions 对比 Gemini Decision 2：2 分，2 倍速度 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IaGxBUzhCY1lSRmZEamxFZkNzanJUY3NvYVdsVzVMdy1GcDZzRGFYT0puTGRGMm0wTEVpOEhsSERSakFDQ0dtQXhVYUdsSnhvOENpN0xNU25QZzM4VWw5TFA0YWVCVHd0dXJaMWVjUGg1cWgtR2dsQ0ctUQ?oc=5",
+      "title": "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1ZUVJVG96a29yOFQ2Vi1fMDJCTEN5cnMyRXVYUkxsbFNIamIyNE5QY2JnZV9fVThBRnVHMXdmYzQyLVo3Y2lwSENqb1lfYld6N3c?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-17T20:46:26+00:00",
-      "summary": "Koa Decisions 对比 Gemini Decision 2：2 分，2 倍速度  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言 - QQ News",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpV3NOR1lPSG4wMEp4bHQwaEhtdGlaRmIxX0lSR2UxMVVqc2hzYXFrby14WXg3eTBaZTJKNGRtMk12d0cyajRIQzlDd29uUE1zLXphYllR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T20:16:05+00:00",
-      "summary": "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言  QQ News",
+      "published": "2026-12-17T20:14:14+00:00",
+      "summary": "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言  Sohu",
       "categories": [
         "anthropic",
         "tools_apps"
@@ -154,77 +311,6 @@
       ]
     },
     {
-      "title": "NemoChonk 对比 Gemini 4 Carbon：开放权重 vs 领先 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyY2drVW1iektyQ3FJWGF2YzhJTl9LVGtiRF90MFVDMzUzNU5aT0o2SjNQNExLNlhYcUhEWTVPcUZyY0N6VTFzYWdYMWdMYTVGWU9zSUtvMzJhWlNJMTBqN0dBR0lxaDdnblRYSjFIQktBcG8?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T17:17:37+00:00",
-      "summary": "NemoChonk 对比 Gemini 4 Carbon：开放权重 vs 领先  OrcaRouter",
-      "categories": [
-        "google",
-        "open_source"
-      ]
-    },
-    {
-      "title": "爆火一整年的智能体，现在闯到哪一关了？八大趋势一文看尽 - 智东西",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrV0plc3RHdlA3bUw2M2VqbTVCam44NFIxN3NFWTY3T0pHRWNKa0otdnRWbTItTW93MlRiM0toanFmQ3d1ZXd3Yw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T15:17:49+00:00",
-      "summary": "爆火一整年的智能体，现在闯到哪一关了？八大趋势一文看尽  智东西",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "成都市卫健委发布108项供需清单，3个“人工智能+卫生健康”项目现场签约 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uRnVJbTREQTlfZVBBbFd6Vkt6dzBYbWFrU2MzQVJkeE9lX3gwX0NvZGlYVDBOdUVrQ3NsaU9OV2RuT09EMzd1cV8xMW8?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T15:00:26+00:00",
-      "summary": "成都市卫健委发布108项供需清单，3个“人工智能+卫生健康”项目现场签约  凤凰网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Voyage AI发布ilogs无损压缩模型提速26倍 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SRk1WS2NyS0RTQ1Z0M1QtNlpqd29DejFUZ3k2QXhTa1JBdUxtNld0bDhZRVQzZk44VGk3OF94eUhNS1A0Y2Zzdms5LUFoa29YYm4teENINW9HVWpzdWlxZHJtQXlERW5rNXlmX25sUnFobjNPVXNrZi10OWhRUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T13:44:44+00:00",
-      "summary": "Voyage AI发布ilogs无损压缩模型提速26倍  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "围绕“人工智能+消费”，上海发布行动方案 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzA4MTNTbmxpdTIxWVAtV1A0dkJkZFB6bjlnSTZkbUwwZ0pZN3VJZkNkOEpKQlBxMHVnWUlrMXdsNjZPSjk5Wjh6Nl84RjVFcFpjUXFpak9DTWZjaHF0T280THRqazQ2LUJiYjFVUmFvQkFBT0JXeVY4MTVvd1lNUThOaGt2b05zTUJiTA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T13:23:00+00:00",
-      "summary": "围绕“人工智能+消费”，上海发布行动方案  21财经",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Noema-1.5 对比 Granite 4.2 3B：27B 智能体 vs 笔记本 3B - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5S1ctQ2QtTk9XV1FLMktQRHNlajlrTU9ZSUVwZkNNX2tETm5nUWg5MFhCMkFta2FfRXMxSjVlTUFRRWRHcG9scDhKWVRobFFFclp4ZVVpSlgzR0pSS0ZDODAtMFpvdFJHWDhkQXZITVM2Zw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T12:57:34+00:00",
-      "summary": "Noema-1.5 对比 Granite 4.2 3B：27B 智能体 vs 笔记本 3B  OrcaRouter",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Noema-1.5 与 LFM3 1.7B Base：智能体与预训练主干 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xWldIOE1FZXBTczdiNTRjUmFYcTRaOG1tdW5JMXpKX0FIbzNlUnBqc3FxV2tsVDFLNmxZcW9xbVI1ZmxlSDJFdWJsN1cyTFJCc09uZVVCZjM1N1EzWjFlektPNmR2SGVXV0Y3TkFvZmV2dw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T12:54:15+00:00",
-      "summary": "Noema-1.5 与 LFM3 1.7B Base：智能体与预训练主干  OrcaRouter",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "Gemini Live 1 正式发布：开发者实际能获得什么 - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkVwSFhkVC1HaTlpR1ZhOUxxbHJzU1otaTUtNXF6U18tTGNGTXJ1Z3htTmVYcW9QWWRjRnpETTV3Ym5TUW5LOFdBbndvdmZaS0xQVXlDX2dtUG5Zdkx5eE55cmp1bWdaR2FLMDBSVDAyRXpDTzNXY0pzYmpqRDc4Qm9TNnAxcEE?oc=5",
       "source": "Google News - AI(中文)",
@@ -246,47 +332,6 @@
       ]
     },
     {
-      "title": "MiniMax M4 对比 Gemini 4 Hydrogen：账单 1.8 倍，速度 2.4 倍 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcWhrZzRwZjNkTjJOeXJ0TDZpekxIMTNLUW1Ham5xNGxxdlkzcTNETFFiWVVIdDVackl0SWdXQVJ5UkdKTkpSUThVZHVhRk9kWlhaUGpIRS1Pb3FBb1hXckMxM3pnRl9Fak5Fd21hMnRfQUhzT1lV?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T12:48:24+00:00",
-      "summary": "MiniMax M4 对比 Gemini 4 Hydrogen：账单 1.8 倍，速度 2.4 倍  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "MiniMax M4 对比 Claude Mythos 5.2：审核制 vs 自助服务 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wcUNpYjNTczhNRl84TVBJMUlCSEhselhvbExkZ003Ny1XRDFLaFMwczFyYUlVMjBENThaOVVPWUJhY0M2aTYyM3NHbThDZ05SSW1rWVNGYlY1bDM1VFJSVkJfQnVCZG5lQ2k2X2pMbFBnRExob1dV?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T12:47:07+00:00",
-      "summary": "MiniMax M4 对比 Claude Mythos 5.2：审核制 vs 自助服务  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra Games 在 ChatGPT 站点上达到 49,007 次浏览 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6Tk5UUURGM2s4UDRxMDlYS1kyenloQWlfRFd6WWNldDcyTnZ5T21HUnl0NjRGQWl0X2tsSU5ySjdPb0hlREs0NmRCMXZNY05Ua3NXaXdDQTBqak5ZYTZ4M054eG9LTFBBY2VaMlJERXFfV1ZmZTFfOFd0bmk?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T12:42:09+00:00",
-      "summary": "GPT-6.3 Astra Games 在 ChatGPT 站点上达到 49,007 次浏览  OrcaRouter",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "OpenAI首款AI芯片实测：比英伟达旗舰还快 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yZjRHZ3o2TUczOWxVTjNSTmZ2QTJOVHFQQW5kMmY5TzdPV3dYNFRUV25aSkJvN2NOTTFpS1Y1dUllYWN4dHJSZ2NGczk?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T12:25:32+00:00",
-      "summary": "OpenAI首款AI芯片实测：比英伟达旗舰还快  凤凰网科技",
-      "categories": [
-        "openai",
-        "chips"
-      ]
-    },
-    {
       "title": "AI“鬼故事”：大多收入来自循环融资，芯片、大模型和云厂商无一例外！ - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0JFSkFTdzN5bjFwZjNBSjZaR1BXc3JFam4zbHN0eHF1V0Vqc2xPVHlKQ3pubDRocWtkS3pxN0hNcERYMUxXb1EzYlBHbEs1VjBFR2FaU2FhMldvejJITUJOSGE5MDUzSkVYN0N4ZVRjX1pfOWlBb3Z2YlBSRkFtTHVR?oc=5",
       "source": "Google News - AI(中文)",
@@ -295,26 +340,6 @@
       "categories": [
         "breakthrough",
         "chips"
-      ]
-    },
-    {
-      "title": "垂域大模型看山东丨沃达智链：为校直机安装“智慧双眼”-新闻中心 - 东营日报",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CMjgxRTBGSHFIS2pkcDdnTmF4UnBRZzBsRmlUeVpqOXc3ek9CZTRra2tNMjRtM29qdzhQN1ZSWUZtSDAzajZSZUFINER1cER6aU4yZnplUlc5dENnR19kTXZnUkRBSlRTN3Y1NnFRVQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T11:09:00+00:00",
-      "summary": "垂域大模型看山东丨沃达智链：为校直机安装“智慧双眼”-新闻中心  东营日报",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "“域见未来——智能体应用生态大会”在杭州未来科技城举行 - 杭州网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yVDJiSjJES3dKMkZIZUpFcWVQZlZtcjBqTmRzZGQyeWFUWXdNWFduYld5X1lmWnhNeldmaXIxdG02R3dQS0hFcnRxRFpxX1lTYWI3cmdFQTdheEM3UnJSRG1YX19iNzh6M3ZuSmdDTk5Xd0kyQlRmMjd5cFdVUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-17T11:03:41+00:00",
-      "summary": "“域见未来——智能体应用生态大会”在杭州未来科技城举行  杭州网",
-      "categories": [
-        "tools_apps"
       ]
     },
     {
@@ -346,28 +371,6 @@
       "summary": "【科技日报】全国首个建筑学学科大模型“筑芯”发布  东大新闻网",
       "categories": [
         "breakthrough"
-      ]
-    },
-    {
-      "title": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半 - 财联社电报",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rd0drYmVLb2M2VW1UR0tCU0FfNHNUN25NNEJRcEpGamJ4VGhSNEtaVGtRd0gtek5hcWF4S2hPcGdocDYtNEE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-16T17:11:02+00:00",
-      "summary": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半  财联社电报",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUjM5Y0hMQnUwNDZuVzBfdGZ3YmJZVFRjZXRZSUt5cVc3aFNwN1FUbGZNWWJsREplc3pJSngwZE45OUY2RllCeDM1VTI0QQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-14T08:03:00+00:00",
-      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线  36Kr",
-      "categories": [
-        "openai",
-        "tools_apps"
       ]
     }
   ]
