@@ -1,14 +1,111 @@
 {
-  "updated_at": "2026-12-19T23:18:47.023038+00:00",
+  "updated_at": "2026-12-20T02:11:19.005892+00:00",
   "items": [
     {
-      "title": "福建师范大学发布大千新文科大模型 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcVhTNTd6VnVTRmY1R0ZxOXMtWXRabjB3SkJNdUxGd0pKeVFfcDJ1TElPSnZSaHN6cjFmcUM2VWowRjRFUGRLRHhNUk5fQ3ZWUGJJLWNTQ0xNaDJ4eUQ4eXFmQ3pSd3hiRTR0M2JCUl8wTGctLWVuZE5XUDJ5TzNYaFB1WWwybzd0amw1Rno5TXVhSmh3cUhuZGFBMTljbDdLZmNCYTFDLUV6QVB1dG5iQkhIcDhSY0xnZUxkaGk2eWpSWERnOU9sMGRkcXo5MWd5bWxQSEFJSk8?oc=5",
+      "title": "代码显示三星正测试AI购物智能体功能，用户可用Bixby助手快速下单 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RZkF4M2ktWEtGSjdVSnZYUEpDaTBOaHRtUVZFOVNrWS1FRjJLZXFsWWJpT0FmdjFPcXZtT1hIeEN1bF9SRUM3WEdhdTY?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-19T21:27:22+00:00",
-      "summary": "福建师范大学发布大千新文科大模型  新浪财经",
+      "published": "2026-12-20T01:55:23+00:00",
+      "summary": "代码显示三星正测试AI购物智能体功能，用户可用Bixby助手快速下单  凤凰网科技",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Perplexity为Mac版客户端上线Engineering编程智能体 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56am1lWVlZQUpaZE1JbjlrZ2VNS094NDFVZ2VOaHFSanlUZ0MweEVIM1RCajJ6bFJKWnRWN2ZUSWNWeWhjaDEzaHpxbno?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T01:18:21+00:00",
+      "summary": "Perplexity为Mac版客户端上线Engineering编程智能体  凤凰网科技",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic翻倍，AI应用需重视，中国大模型是真正威胁 - 风闻",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbXdzNkZ3TTkwTnJjV29ONmFzaGtSUmwyc296dDNrcnMxeS1tYmZRSnV1ZkZ2M1VzY1hmZFlobUR0c3NRY1BmZ1lMeVEzVWhET1RSaHJJQmRmdGRxS2pROV94WEY3OGxRZ2c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T01:05:50+00:00",
+      "summary": "Anthropic翻倍，AI应用需重视，中国大模型是真正威胁  风闻",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI研究：Codex智能体设计决策激增，人类监督力滞后 - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3ek9sa1NXSUlNempGMVpGOGFlZ2c3R2tDYTVLdXRBX3VOd19XaWFpVFBEZDJiVE1rVDZ1V2ZTUGxhMHd1aUNFTUlFTk9XQmJEcEJ2V0VQS0tIR0JEZFE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T00:51:28+00:00",
+      "summary": "OpenAI研究：Codex智能体设计决策激增，人类监督力滞后  DoNews",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI发现更多开发者利用Codex接管科研设计决策 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yaklqUzBwbHhPVEV5RG0tRTU1YkdEVEZvQkMxNUJudXBQbnk5dDBsRHMzWFRnWnluRHdNbWZJWGFza1hrczdDazNWZ1M?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T00:46:24+00:00",
+      "summary": "OpenAI发现更多开发者利用Codex接管科研设计决策  凤凰网科技",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "福建师范大学发布“大千新文科大模型” 探索地方高校自主知识体系构建特色路径 - 新浪财经_金融信息服务商",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeG5XOTJvWVNUd05hOEVSTmt3Zk5YQTNFOFFpcFRpcDhuUW03d0FMZXBTakt5LWlhVnpITTU2OGF0a0FiajBNc0FpcHV3NGpzc283M2JoY0VUZU9UYmZCNC0yUGZiMGtRLXVKODRxTldzWDlJT21XNU9LT2Jia0FUek1hVFNFdmIwdXBmSjZyZlM2ZGwtVnRvWndxU1ZyWFJuckZpbHNRZzlZdFpiQm5SRlFhNF9MRkVwWlVjdXJybXNER1cyeHBRZEk5eHlrTlZNZ0FVSm9vbk0?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T00:07:23+00:00",
+      "summary": "福建师范大学发布“大千新文科大模型” 探索地方高校自主知识体系构建特色路径  新浪财经_金融信息服务商",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "title": "突发！Anthropic全面禁止下一代Claude大模型预训练研发 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTV5YVlncTRRX0RwQVZFUlduSWVjc3R6MnUtaHduZzd6RFc1aDUxT09pNmJtamlKenFkSWdjcTJRWjk3VGZLTWJUSW1xSURuQ1dxOGo5OWtObmxpYTB2WC1Ick9Gd1JhdXdSczcxb0xkSEZ4cU1pUTl5cWJ4amJyNU5CaDlRMmphdUF4NA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-19T23:35:44+00:00",
+      "summary": "突发！Anthropic全面禁止下一代Claude大模型预训练研发  Sohu",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台 - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTS012VDB4ZWNObFFHbjdld0JkWDZ3dGRKWUpqQkZuNGtHZmNmdV8tM0lPYmVnYW82Ulp0WnRFXzJJRWh0LUlUWHN0SkxiWE1ZeUhV?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-19T23:34:17+00:00",
+      "summary": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台  大河财立方",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic限制Claude参与大模型研究，Hugging Face CEO称决定“非常糟糕” - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xamFsNDV0N21wYVRPdHJ3VmtUb292MUpBSFhpRFJpczBqa1VxZVRrcWdqMklsbnVsMERoMEpzMG5DS3E1ak1IQjdEbWo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-19T23:30:47+00:00",
+      "summary": "Anthropic限制Claude参与大模型研究，Hugging Face CEO称决定“非常糟糕”  凤凰网科技",
+      "categories": [
+        "anthropic",
+        "open_source"
+      ]
+    },
+    {
+      "title": "ChatGPT正式上线重大改版，Chat与Work合二为一 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5teTJkZWZGbXl3ZWQ3QUhXQmV0c3hrd1Q4N1Qxb01Kb0J2U2JFRjg3VUpIOWl0ZXhBd2FXQVF3Z2o2M3lILTVQQk1YaXltZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-19T23:00:45+00:00",
+      "summary": "ChatGPT正式上线重大改版，Chat与Work合二为一  36Kr",
+      "categories": [
+        "openai",
+        "breakthrough"
       ]
     },
     {
@@ -19,6 +116,16 @@
       "summary": "《人工智能高质量数据集建设指南（2026 年）》正式发布  新浪网",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "title": "Claude破译生命密码！神秘Model 7引爆270个生物学猜想 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ21uVHNYTlhkWnh3blFtSUVmdTh4QWQta2cxYVZfWk40bUpaMVZjQVhYUUpScTVjX2Q3MGJDMmVTN2hiX1Q1QktTbUFiTjNpc2QyU2ZoODJlOHJKSENNelU2Q0Q2RUpUQ0dmWUplYXZXcDJ4T0h0MGZKRHJ6eVJkeVMxcFptakNKUHV0cQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-19T16:24:14+00:00",
+      "summary": "Claude破译生命密码！神秘Model 7引爆270个生物学猜想  Sohu",
+      "categories": [
+        "anthropic"
       ]
     },
     {
@@ -55,7 +162,7 @@
       "title": "实测Gemini Helium：性能更强，成本暴降41%，又要震惊瘫坐了？ - 雷科技",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BWEUycEducnVNR195ZFFHOENxTTlfVGZxWWRVUkN6VjBvcEpRc25TT1Z4SDMtLUVWakhQbVgxWWl2ZktlRmF3SjZHSEI2UQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-19T13:06:03+00:00",
+      "published": "2026-12-19T13:06:20+00:00",
       "summary": "实测Gemini Helium：性能更强，成本暴降41%，又要震惊瘫坐了？  雷科技",
       "categories": [
         "google",
@@ -115,16 +222,6 @@
       ]
     },
     {
-      "title": "广州这场国际科创大会开幕！发布中国国际学术会议发展蓝皮书 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPckQ5UmpjMk1VM2JrWTNHSlhtY1Y3THdsR1dkOW9jRlp5Yk9WdUhzNXJBV1YzVjhic01UYWt2TXd3XzRoeWdnVS0xTHpEaVRkYndkcS15UHc4dVFGd2pYcDZZajRsY2swUjlEa0ZuandfNWQ1eDAtaXZLWkZvNmRWNmtlSFdxa245NUt3Sw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T11:53:00+00:00",
-      "summary": "广州这场国际科创大会开幕！发布中国国际学术会议发展蓝皮书  21财经",
-      "categories": [
-        "other"
-      ]
-    },
-    {
       "title": "智能体越界事件频敲警钟，清华陈天昊：配套的安全约束缺位 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWphaTFaQ1FJeUhOLWNOUWkyRGtFc2pER1YzTVk3X2c2dm9BUkFYcmJwM2c0SHItSjQ2QlhadmdlTmZOTDMxVGdZYWg4endid2VqYlJlSTNQWEtBdE5abzMxbDZwallwYmZBV3E5TmMxQV9pWGJJRkdua3FEcmg2dWRoVGJjczFX?oc=5",
       "source": "Google News - AI(中文)",
@@ -143,6 +240,16 @@
       "categories": [
         "openai",
         "tools_apps"
+      ]
+    },
+    {
+      "title": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二 - 财联社电报",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oNkZCX01CTmIxamRsdlJacHhqZHgzMVRTM29JM0ZpRmIwWUk3ZnctNWRmMGl5RVNKQ215Q0Zqd29iekhCakE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-19T09:36:00+00:00",
+      "summary": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二  财联社电报",
+      "categories": [
+        "openai"
       ]
     },
     {
@@ -167,73 +274,13 @@
       ]
     },
     {
-      "title": "独家专访SHOPLINE：当大模型变成“水电煤” SaaS平台何以穿越周期？ - 亿邦动力网",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUklKM1BhMW1iZkFaSWJtVjZaRDEyeDgzZ29XNHRmZ3JpaEpxWi1PMDQtdy1EY0V5Xy1malcyX2VfZVpOUzl6bVlVbTZXV3J1NV9FZzdR?oc=5",
+      "title": "福建师范大学发布大千新文科大模型 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVGstdm9ZelNhbWI0cnFZaDYyY3pySWx4Mk0tRVJGV2pTQ0U3NHBkMmlhdXAwRUF0Q2FFeXI5c3BsT0xsWTN6YlQxWlIwNE8ybTFEaTR2UEZYQWoxbW9kMEhPemcwMGFJRFlZTFJLdmlnbDc0UGV0NXNUY0RBd09LZXBGNnFIUC11eHE0WQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-19T09:04:18+00:00",
-      "summary": "独家专访SHOPLINE：当大模型变成“水电煤” SaaS平台何以穿越周期？  亿邦动力网",
+      "published": "2026-12-19T08:13:00+00:00",
+      "summary": "福建师范大学发布大千新文科大模型  Sohu",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra 刷屏72小时：大模型竞争的三重考量 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKcDd1eGhKV21DM1VTZkJUS2dYYkp2bVQ3cGQ5Mm84RnZpczh4RUlQaG83WllHR3VEYkVBMUtoaFg0UWs3VWw0RDc4LUc1UlplcGRHT0J4TmJkU29USm95Mg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T08:40:11+00:00",
-      "summary": "GPT-6.3 Astra 刷屏72小时：大模型竞争的三重考量  ThePaper.cn",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "前Gemini核心研究员创业：培养真实心脏和肝脏组织，让AI学会预测药物反应 - 麻省理工科技评论",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DN0JYa29tVDRxbDA5bWtLRnBlNk53WlRnQ3RqTkpVM3lscV9raHpYREhSa2p1alBOVy1mbHVmdEdUMGZyb3VCR0VPd3c5LVJWN0Z0d00zVQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T08:39:08+00:00",
-      "summary": "前Gemini核心研究员创业：培养真实心脏和肝脏组织，让AI学会预测药物反应  麻省理工科技评论",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "对外收紧、对内放行？Anthropic大幅更新模型安全限制 - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ER0x5V1BJazVGRkFwV1lpdHJULVdVVzYxYVpZakVhSWhuVWhHdHBhV3FwWW1OQ251ZHlYdE83eWRQWmczNnlwbA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T08:38:00+00:00",
-      "summary": "对外收紧、对内放行？Anthropic大幅更新模型安全限制  财联社",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "垂域大模型看山东｜山东炼化一线来了个AI“老师傅”-新闻中心 - 东营日报",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84RmlNMzg4aDQ2RFJONl9BUUw5ZF9Sam5raUVNMTRIbjBvR29WR1ZjbnJwSldwZXR5TUQ1aTJQeFhjci1vcWVma0NkXzQzZ0FNanpVaURrSll3M2RyTGtSSEJ4QjJRYTBlVnFBRlpaYw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T08:34:00+00:00",
-      "summary": "垂域大模型看山东｜山东炼化一线来了个AI“老师傅”-新闻中心  东营日报",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型KV 缓存平均命中率- 产业链 - 光通信Pro",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ENVhwRFZBSjZXZ0gwUjM5Wm1nMjBPQU9PdkVvUlNORjZKZ2Nhc21WeTJGUWVTVXlzTG4yUTMwT1RSN2JGRlg5blh2LUEtNjEyeVQ3UXdZRQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T07:45:38+00:00",
-      "summary": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型KV 缓存平均命中率- 产业链  光通信Pro",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "域外研究监管动态：AI 隐私审计、算法决策与智能体风险研判 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jdmhjVE1JR2VLTjVSYlpMb2M1U0JsdDNnNVB6NnFYTWxaYUpIWFRIZ0JiOVJjd01vREZSZTYydno1X0wwck9XT2NUOXcyUENTLUpaRzNNQVhMS0pGSXhlX0traXc1ZWxYWnpWVjllRHJOM1l0a2xfNFBSdWcxaEU?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T07:34:00+00:00",
-      "summary": "域外研究监管动态：AI 隐私审计、算法决策与智能体风险研判  新浪网",
-      "categories": [
-        "tools_apps"
       ]
     },
     {
@@ -258,16 +305,6 @@
       ]
     },
     {
-      "title": "谷歌发布Gemini Helium：输出token减超40%，智能表现仍与Hydrogen最高得分持平 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjlPSmx0NTNPYV9hQTNlcHRCY0kyOUJac2NzTzdLa2U4SWNuVkIwWTlmRlR2TGVfak1ZMXF2NU5yamhYaFZSVTRZazlXak0zYU1TNGI2aGg1N1AwYzIyUHVfOGZHSzlvMDRjUkloX0o0VW1MS2ZpcDFpOWU3UlBSOUlIU25EWFBzYlp3UA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-19T04:59:00+00:00",
-      "summary": "谷歌发布Gemini Helium：输出token减超40%，智能表现仍与Hydrogen最高得分持平  Sohu",
-      "categories": [
-        "google"
-      ]
-    },
-    {
       "title": "谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成 - 麻省理工科技评论",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CUVZfcHYtOHhpbnlzc2V1SWl4THJwdW90YTYzbUUzZXpiTElJZnhwUy1paTEzUHYzZ1B4ZHhCNC1nM2pLbXlmaE5GTjAtaWYwRy1BNGRPRQ?oc=5",
       "source": "Google News - AI(中文)",
@@ -288,24 +325,13 @@
       ]
     },
     {
-      "title": "ChatGPT“打电话”功能大升级，还“剧透”了OpenAI的首款硬件- 产业链 - 光通信Pro",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wWmlFUlkwMXFmTXU4bUI0TUs3SjZLVHNYVGJvYU1udnZaWnRNamtVa3J3TnRUSk11N1Qtdk8ycDJPeVY2RmxNel9lQklKWk1jYk9ick9fTQ?oc=5",
+      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件 - 爱范儿",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9mcmJzUE9zbjIzZERHLXIxaHZXd2xoc3BfcW4zeVhDRzVZWVo5VDlJM2hTbjRueGZqWEloUnI3OXRuU3c?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-19T02:39:52+00:00",
-      "summary": "ChatGPT“打电话”功能大升级，还“剧透”了OpenAI的首款硬件- 产业链  光通信Pro",
+      "published": "2026-12-19T01:49:53+00:00",
+      "summary": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件  爱范儿",
       "categories": [
         "openai"
-      ]
-    },
-    {
-      "title": "奇点今年夏天已来？Anthropic披露10月内部在岗AI智能体数量达员工8倍 - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pT0g3eVRJME9oU25GU19Bdkw5R0FjNW9SNFk4a1FzLXItdlhFUDctWV8yclRjWEh5Ym5EYzM5WHFHUE1yT21vQw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-18T22:21:36+00:00",
-      "summary": "奇点今年夏天已来？Anthropic披露10月内部在岗AI智能体数量达员工8倍  财联社",
-      "categories": [
-        "anthropic",
-        "tools_apps"
       ]
     },
     {
@@ -326,27 +352,6 @@
       "summary": "谷歌发布新模型Gemini Helium 宣称部分编程成本最高可降三成  财联社",
       "categories": [
         "google"
-      ]
-    },
-    {
-      "title": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热 - 财新",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNXB2WnQ4UUY4cVg0Z1dkNXpUUXdPM09ydXJGQ3k5U2NPY2pZYUxyWjFkeDlkLXV5SG1oY2hNYlIwSjhsMEpIMENSZ0VXRmlGeEVKMXhqdDhnTUhydHJGclpLajk?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-18T11:19:00+00:00",
-      "summary": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热  财新",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI推出面向营销领域的ChatGPT - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyM2V2ZTlORk15YnBUeC1HblZHZ0lvakJwQms2NHdEUDJQMWp0TnB3dnA2ZEVqQzJGQWVNMk9KQnk2QnItN1pqdUFVWjVFYWNVc1ljQUJlVEY?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-18T10:37:00+00:00",
-      "summary": "OpenAI推出面向营销领域的ChatGPT  36Kr",
-      "categories": [
-        "openai"
       ]
     },
     {
