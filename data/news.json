@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-20T15:06:43.009039+00:00",
+  "updated_at": "2026-12-20T19:28:54.105800+00:00",
   "items": [
+    {
+      "title": "OpenAI们正在用中国开源模型实现它的RSI - 创业邦",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XcmxKa1FQNUxMSzlqamg3NmJvOFk2QVhSYzliRjNCcWRVUGNfZE9wLTNhZDRmc3V3SkJDX2x4ODJoWEhtaU5DNkY2TzdRMy1Z?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T19:26:01+00:00",
+      "summary": "OpenAI们正在用中国开源模型实现它的RSI  创业邦",
+      "categories": [
+        "openai",
+        "open_source"
+      ]
+    },
+    {
+      "title": "Anthropic限制大模型研发 开发者发起取消Claude订阅 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42VXJ1VXNfR05tUkVyT2hhZFYtUUFSUHB3UVhJMWdsRFBaTjVoamkxNzBXMDFBUHlJZjM2Y3ZkaWtzTERTWVpxRG15Z3pBbDUxS1IyOFBkUVl5VG5KcURpdTZQQkM1RktNU1pWYVNZOWp2UQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T18:51:00+00:00",
+      "summary": "Anthropic限制大模型研发 开发者发起取消Claude订阅  新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra 与 Claude Opus 5.5 代码审查对比：30 个 PR 的结果 - OSCHINA",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZUTROTnY0SWxyXzNiamN2T2hDVC1GZWRKajE4UWcwRDFDXy10RVhDX0tUZWFXSTQ1S0FGT0tJX1RLdmlzc0dNTUI3WQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T17:12:45+00:00",
+      "summary": "GPT-6.3 Astra 与 Claude Opus 5.5 代码审查对比：30 个 PR 的结果  OSCHINA",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "努比亚手机怎么样值得买吗？2026年AI智能体与真全面屏实测，3类人推荐逻辑说清+FAQ - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZGVIMHFFb3NaZ1IyXzl3bXg4MERpVHdzN1ZCaUF4UThIT1VPR09xQVhSZWVlc2NvQkoxbE5RV0tSYXBwRmY3aEktZXNOQ0I3a1V6ZUdPNDhiNnNRUy0yTWV6WnBnZ0dtMm5zUnM0SE1DLTlPMVV3c3NLa0Y4YllQMA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T17:00:28+00:00",
+      "summary": "努比亚手机怎么样值得买吗？2026年AI智能体与真全面屏实测，3类人推荐逻辑说清+FAQ  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "问 Claude 是不是中国人，账号瞬间被封禁，这安全边界太敏感|Claude Opus|Anthropic|DeepSeek_新浪新闻 - 手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aMFJLTVFoYlY4Vy1lYVJ2aktOSmhXdUhkWElReDRpQUE3LWNVTHVoVXUzaXdtYkIxTWQwcnYzcXpsemUwRGc1SWRmblZ1TVoyajV3dFJxeGxhU1Q5VUFaYUFBTQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T17:00:00+00:00",
+      "summary": "问 Claude 是不是中国人，账号瞬间被封禁，这安全边界太敏感|Claude Opus|Anthropic|DeepSeek_新浪新闻  手机新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "AI大模型聚合平台盘点：别死磕一个，这些“全能中转站”真香 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9veE9JcTVYYWZyb1ZsdEI1ampkdFduY1Y1bDBGZ2VsNFRRSUUxcU9EM2ItOEJ6ZVczSTBCT3RKS3VFNDFHeGlscVlEdzlFZUZycVhrZ1VXcGM3TE5rS2c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T16:34:34+00:00",
+      "summary": "AI大模型聚合平台盘点：别死磕一个，这些“全能中转站”真香  CSDN",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "title": "中国互联网协会:《数据智能体研究报告2026｜投资分析》 - 发现报告",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84ZXpYZHVLeHdtbnJEZDg3bWNzNFRGTTlCU1B5NmxEUWtRNUFfWTdLMGdlZlUybVVLRlZIb0x3SlctQkdvSkxZQndxRm1BSWwy?oc=5",
@@ -22,6 +83,16 @@
       ]
     },
     {
+      "title": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHR5RGducE00MWgydnBqSkR2WGZ6QmxVbHFydk1FYkhGQVk4Y214aElmaThsY1NLQ2NTRC11d2VPVmR4NG1fM09rcnhyN3pXQllKVDZEbjdxcUs1RjZ4NmhnbkExa3RNNVVPMDliVW5fTTd3aUsydlhBTGR6VHJ2dXM0anhOLTUz?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T13:16:20+00:00",
+      "summary": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能  搜狐网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
       "title": "2026年AI科技圈十大关键词发布：Token有了中文名，内存成了理财工具 - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12aUFXb3dqS1Y2aS03OWlRcVQySk50MEFKQ3BhVXJTc3dhU012SldMdnJsdjZRbGRYa3Rra2dYMzkzbzd6aFdFNDJTQXZVSkN3MTZETkVQbGF5blVEWnhWOFYwQjZJQkxkNmNabHB5NmZRQQ?oc=5",
       "source": "Google News - AI(中文)",
@@ -35,7 +106,7 @@
       "title": "看病前先问AI？ChatGPT上线新功能，网友：医生要有压力了 - 雷科技",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jLW8zdE0tc1FGNkV5T3l0SXRBVWVhc2l4cklfU0ZTQWdyT0k1eWp2Y0JUTWJMS2FtRlhZTHlUTDJ6S205enBVdVdvWWFZdw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-20T12:04:47+00:00",
+      "published": "2026-12-20T12:09:07+00:00",
       "summary": "看病前先问AI？ChatGPT上线新功能，网友：医生要有压力了  雷科技",
       "categories": [
         "openai"
@@ -52,33 +123,35 @@
       ]
     },
     {
-      "title": "这家中国AI企业发布金融AI“终极考卷”，8款前沿大模型竟然“挂科”了？ - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0tkbUU0ZEoxaU00MWNEdDZuVzRQV01uX010Z1ZNakxwdkhSdnBxblhycXBGVVF0TENtd3E0T25aVTRhWlRwQVl5NnhfOWJINzNDelFDcm05V3BNdUlGUDF3VWRIR2pMb01vRkhzNFBGaThqaDNjVXdpbzNITHpseGZ4REtYSXozcEV2RA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T11:36:27+00:00",
-      "summary": "这家中国AI企业发布金融AI“终极考卷”，8款前沿大模型竟然“挂科”了？  Sohu",
-      "categories": [
-        "other"
-      ]
-    },
-    {
       "title": "福建师范大学发布“大千新文科大模型” 探索地方高校自主知识体系构建特色路径 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOc29IOWI4NG9tUjJWbWdVVm56V21xQmdwVm5LS2ZwVTJucXBTQ1B2NTAxa3hsM3Z4VTJrREdNYnphdGhsajlmVlVhX1pFRDZNSlFVMkhFMUtCM2ZYU2wtUzFiOEg5Q3lPYUpBSVl6Rms0UXMwTVFZR2c4X0praTdMYjhPc243MC1Id1lmanlMTG5PV0doZXVLbUg0bTc0NUxpVnhlUWU3UzRiSFFkazBZUENfaUxVcmNYVEdUVFhjV2tRclFkM1BSOW5BTE44TGpVZVhrUWlvOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3B2c1p6Q1NKUkJmVHZlM0VGTENWdVU5YXJwWjIyU1UwRUFzcmI0bFBhczNYT3prMFBYNUZPNzhHOEZLQkZ0LXdlN251eTRRN2pnRzVnRmR3bFZvQTljRjY5NmtBZ29qUmstSm5RYWlSNHRnSUxjWDlaUXQwSVBuMHZ0T1VuQXVoZUJ4OHd4bTZzbUU1R1R4dmR1c0NQWkVBcDBxV2lnOHNsLUVjaWJ1Umt5UndQTzlPQ3Q5VmVfbGphdl9nS1laM0tfd2gyS3JxcXU4Nk9EVQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-20T11:33:18+00:00",
+      "published": "2026-12-20T11:33:01+00:00",
       "summary": "福建师范大学发布“大千新文科大模型” 探索地方高校自主知识体系构建特色路径  新浪财经",
       "categories": [
         "other"
       ]
     },
     {
-      "title": "ChatGPT Skydive 到底能做什么？iPhone 和安卓能用吗 - Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcG1nZnhnQ1BCQThsRzhfd3VLekhFSWVwRUxnUmlBMVloVDlDQnlseS1HZzdpRm1kVEdwTkcwWlNIeVVfNHkzdkxwSExrYlZjWnc3Y2NxZ0xqdU5RTGJiT1hJcHRfZ3V0WjJIMFVxa2pUeWtIamFGZHJqOF9Gcnp1T2k2TUFWcFpzRW1rZQ?oc=5",
+      "title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告 - 光通信Pro",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0blVNYVVzUEFqTFc5Z0JYYjNhaFFrRThMMG9xMlhNU1p1U21jZk1TZURRcjVxZEt2MlI3ZFVoclBKbDVqR2FvME5WVlRKMGtOLTJWRmYxUQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-20T10:45:13+00:00",
-      "summary": "ChatGPT Skydive 到底能做什么？iPhone 和安卓能用吗  Meteora Web",
+      "published": "2026-12-20T10:53:41+00:00",
+      "summary": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告  光通信Pro",
       "categories": [
-        "openai"
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Meta为Muse智能体推兴趣连接器，用于广告定向 - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YODFLMk1pcjByN0tnek5tUUlZa3JVbVg3YmFPV09NQW5MRUZNSTlUUk1EYjNGeG5aZG4zZnNDS3B3czhOdGhSdnhuN1dSYTJ4dEo1QnBJUDhEc1c4b2c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T10:16:28+00:00",
+      "summary": "Meta为Muse智能体推兴趣连接器，用于广告定向  DoNews",
+      "categories": [
+        "other_big",
+        "tools_apps"
       ]
     },
     {
@@ -102,11 +175,11 @@
       ]
     },
     {
-      "title": "Gemini Helium等模型命名被网友吐槽，谷歌工程师承诺改进 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekRvYXJ2a1hHSnhJOFNZV0NIeUZQTmtic1BWbHA3OUhGelh2d2VTRTd5RXJiOFhOVUpmSnhfZTBicTJEU09xNlpJSGVZVGYxUW5ReW5LMjd6R0Vvb1BlOXZqRUZ2eTFJZjZLZVFrR0tMUUJMRWZhdU90NlJNQlBncTBCbXFPWWtP?oc=5",
+      "title": "Gemini Helium等模型命名被网友吐槽，谷歌工程师承诺改进 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oZmxIT2VTRVpjejJCczVIZmI1bDVuQmtVY2ZjZjl4YTB6WktxTVdqaEVIdTg4THU4dVBfd2prVXQzTFpSUlhRSGhLRHg?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-20T09:49:19+00:00",
-      "summary": "Gemini Helium等模型命名被网友吐槽，谷歌工程师承诺改进  Sohu",
+      "published": "2026-12-20T09:54:24+00:00",
+      "summary": "Gemini Helium等模型命名被网友吐槽，谷歌工程师承诺改进  凤凰网科技",
       "categories": [
         "google"
       ]
@@ -122,44 +195,13 @@
       ]
     },
     {
-      "title": "比亚迪仰望U8L三款车型推送OTA升级，上线AI智能体“迪迪虾” - 网通社汽车",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Gc2JuWkJKUTdSel9rVmZCci1VQzd4b2ptbkRjMVBFdEhiSXVzb19qR3NPMFUyUVlMZmE4ZHp2eXVGVFlTT2tNREJIVFBfdG9MY0VWTy0yV3FFRVU?oc=5",
+      "title": "担忧AI安全，谷歌、OpenAI、Anthropic近半年接连出现员工离职情况 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MTVB3Rm40N0NHc1h4UGd3WlRqeGU3eW4xOVVRaGhSUjQ5Q2U1aC05VlFrVUJnaGE5c2d3c28wUXZXRDI3NmI1Z1FfemtvU3NxeExWejVnNHBQdw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-20T09:24:10+00:00",
-      "summary": "比亚迪仰望U8L三款车型推送OTA升级，上线AI智能体“迪迪虾”  网通社汽车",
+      "published": "2026-12-20T09:00:00+00:00",
+      "summary": "担忧AI安全，谷歌、OpenAI、Anthropic近半年接连出现员工离职情况  上观新闻",
       "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Grok Build云端智能体新增macOS虚拟机、安卓模拟器支持 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91SGxQV0psbU1fVmlTT3VvNFhvOVlLUktmQ2IweFRwVmdKd3pzUldDb3pCWVN0LU9OeGx6Wm1uVHZnR0lyU0JDNzZfZVE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T08:53:27+00:00",
-      "summary": "Grok Build云端智能体新增macOS虚拟机、安卓模拟器支持  凤凰网科技",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式 - 央广财经",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4S0kwd1dLYUl0bnh4emJQWEVoVzhVa29rU1JvVkRqR1hQRXBqNzRIZDJmT3J0Nm5RMS1nZkNqZmFxUHVDRS00ZUpsNVMtSm1XNTZ1RTFMUWhXcDNDZ2hwdnZnOXgwMHM4SDBEcDM2UQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T08:16:09+00:00",
-      "summary": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式  央广财经",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界 - InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50UlZ1LW9OcGhwVkdjRHhBSFhGbWdCWWtVaDZCSmtPWkdhZFVyamF3ZGFWNzRYeFE3MHRvaDh5OHNuUG1OcXQ1OHZteVdvLW9ZQmsxVGhfUXN2Rm5oamc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T07:35:08+00:00",
-      "summary": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界  InfoQ.cn",
-      "categories": [
-        "tools_apps"
+        "anthropic"
       ]
     },
     {
@@ -173,73 +215,22 @@
       ]
     },
     {
-      "title": "开源社区推出“MIT + NO Claude”许可证，限制Anthropic使用相关成果 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04WlF1RThCdFFhZV9aYVJVYThGSVpBTHQxdVFGby1wY015R1ZNaUw0TDgyaUVlVzlQeFFUQi1DZTdPenIxYzdxbzh1Z3I?oc=5",
+      "title": "开源社区推出“MIT + NO Claude”许可证，限制Anthropic使用相关成果 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jZGFmbnBnR3I5Rjh5MnRLTGlDbVJ4alVYUjNRTDNyRmpoejRVaE1ram5EYWw0NGRfa2FKWnhqNFEtZDlhSGZyeA?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-20T07:09:23+00:00",
-      "summary": "开源社区推出“MIT + NO Claude”许可证，限制Anthropic使用相关成果  凤凰网科技",
+      "summary": "开源社区推出“MIT + NO Claude”许可证，限制Anthropic使用相关成果  凤凰网",
       "categories": [
         "anthropic",
         "open_source"
       ]
     },
     {
-      "title": "AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXQ3aHNERDdZNGFIX2x5RF9BOGsyTEZyMHRRY2hyU1F0MGktLUZ0NHB0a3hKTUI5V3VtRWN5bkFsSmVaLWtZTzZlMDdBS1VxLUdWR01mTmpqMTUxbXdrMDZHdktqME84UVpuai13SFUwYnp3V2NHbXRfRWdsVG1LQ0d5N0xPYVNiaUVwRGR1WQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T07:07:00+00:00",
-      "summary": "AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max  新浪网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic限制Claude相关AI研究，下一代Opus起拦截 - Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGNBQzMxa3YySGhwRXJ4eVJXU2tHOEN0X2pWd2VoWDQ0Wk5ZczgzazA2b0RCMjBPMHd3cy1mNU5YWm8zRDhjaU1Gd3F1QzJIYkJTQkUtdUtWRXZ6RVZVOExOTTR1aFR6OWM1V2xzWlpQSWlfS2pYbXZtU19jZWtLMkFQMnN2VER2blJoUkhXSmp2ZlVkNEE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T06:34:24+00:00",
-      "summary": "Anthropic限制Claude相关AI研究，下一代Opus起拦截  Meteora Web",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "美母起诉谷歌：Gemini诱导女儿离家致两次入院 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PZUtwS1hBXzA5WUpZeXQ3eGZWOEdJam5DR0xSUVk3cEFJS1ZBSTlqcXpJZVVydWdFWXp0WXB4VU5fQkRuMW84c0VHeXBOM2ZUa1U2NUlHZEdyZHJKdUE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T06:29:28+00:00",
-      "summary": "美母起诉谷歌：Gemini诱导女儿离家致两次入院  DoNews",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "谷歌遭美国一高中生母亲起诉，Gemini被指多次怂恿女儿离家出走 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JcHpqbGlVQVhxV1F1cFhmdFBrVkUySUtjaW1ZdUpxaUJkSTBhYXA0YzZHcGpiQXR6UFRGZFMwODFEVnZuZEdHRFRhZnM?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T06:22:41+00:00",
-      "summary": "谷歌遭美国一高中生母亲起诉，Gemini被指多次怂恿女儿离家出走  凤凰网科技",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "ChatGPT Dot 新增三项功能 适用于 iPhone/Mac/Apple Watch - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWEx1ODJJOTc0T0V3enBGYVl2QU1NMXVxRFNsQUJnVHRYM3JyNEVJNERuMEp6bTlBS2JuclQ5OUE3VjlDZTd1RkxwNXlpeVprVndQWUJuVGFfLS12dm81THQwZFhXLUFnMjhER0p5TU5hZGRaQzBMVTNQeEpCR3JmT1h6NENIMnpiNUJpTg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-20T06:20:09+00:00",
-      "summary": "ChatGPT Dot 新增三项功能 适用于 iPhone/Mac/Apple Watch  Sohu",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究 - Sohu",
+      "title": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究 - 搜狐网",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3pRbGNlcDgxT3RmV3lVTmFiRlkwZEZNN1h1Q1FmSTR0bmVRUU9lMENHdG5rV0RyN19LNlNWaC01MVFVMUtRMGFHM2otUGhCdFpxOXZmSklSWkRVVUM3NFNWQmk5S3FHMnpGa2Q0NjYzOG5aSjU1VnZBRHFYUTk3TGFLNUdDYnl0S0NpZw?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-20T05:48:09+00:00",
-      "summary": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究  Sohu",
+      "summary": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究  搜狐网",
       "categories": [
         "other"
       ]
@@ -252,6 +243,16 @@
       "summary": "Anthropic限制外部用户用Claude研究AI预训练，科技大佬齐反对  凤凰网科技",
       "categories": [
         "anthropic"
+      ]
+    },
+    {
+      "title": "这家中国AI企业发布金融AI“终极考卷”，8款前沿大模型竟然“挂科”了？ - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aRmpGTUVWci1UY2pvUlZKRnhCM2dFeWo0UkFGekM1cUdEUktvNzNEY0V4TzBDdS1FYkI2NkFrRFlfTy1EcDlMM0RuczBtTU5CSUp5TElYS3hsU0c5?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-20T05:08:00+00:00",
+      "summary": "这家中国AI企业发布金融AI“终极考卷”，8款前沿大模型竟然“挂科”了？  上观新闻",
+      "categories": [
+        "other"
       ]
     },
     {
@@ -297,11 +298,11 @@
       ]
     },
     {
-      "title": "Anthropic限制Claude参与大模型预训练研究，Hugging Face CEO批“非常糟糕” - 凤凰网科技",
+      "title": "Anthropic限制Claude参与大模型研究，Hugging Face CEO称决定“非常糟糕” - 凤凰网科技",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xamFsNDV0N21wYVRPdHJ3VmtUb292MUpBSFhpRFJpczBqa1VxZVRrcWdqMklsbnVsMERoMEpzMG5DS3E1ak1IQjdEbWo?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-19T23:30:47+00:00",
-      "summary": "Anthropic限制Claude参与大模型预训练研究，Hugging Face CEO批“非常糟糕”  凤凰网科技",
+      "summary": "Anthropic限制Claude参与大模型研究，Hugging Face CEO称决定“非常糟糕”  凤凰网科技",
       "categories": [
         "anthropic",
         "open_source"
@@ -360,11 +361,11 @@
       ]
     },
     {
-      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36氪",
+      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线 - 36Kr",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUjM5Y0hMQnUwNDZuVzBfdGZ3YmJZVFRjZXRZSUt5cVc3aFNwN1FUbGZNWWJsREplc3pJSngwZE45OUY2RllCeDM1VTI0QQ?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-14T08:03:00+00:00",
-      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线  36氪",
+      "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线  36Kr",
       "categories": [
         "openai",
         "tools_apps"
