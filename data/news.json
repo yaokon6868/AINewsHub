@@ -1,105 +1,285 @@
 {
-  "updated_at": "2026-12-22T01:13:41.523042+00:00",
+  "updated_at": "2026-12-22T07:49:44.603115+00:00",
   "items": [
     {
-      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHVMZWN3bHJ5eFNZV0ZHZG1GUHBvNHVoYXplM3pRNkFWTUFsLTU1RmNSd2ZrOFpLV1dId2RpRzhSZTRRWFRYVzRac01VckV1QXIxT203a0hETHQ3LW02Y3Y3emd5MWNMWUtUcktjUVo0TXpTeW9RVTVEUGFjdWVIaDN1VnpTbU1DdUlWVA?oc=5",
+      "title": "2026快手AI未来创造者挑战赛颁奖典礼暨成果发布会在我校举行 - 大连理工大学新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tbTc4YTRDVkRxbnotTGFTSEdYVTNyZ2R4VmRsRXlIeFNJWEpBS1FZUTF3M3BKRmpKWUxQSlJScE9uMy1YaUVwM1JlUEhRd3VLV3FISlJ2VFU?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:36:22+00:00",
-      "summary": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座  搜狐网",
+      "published": "2026-12-22T07:34:33+00:00",
+      "summary": "2026快手AI未来创造者挑战赛颁奖典礼暨成果发布会在我校举行  大连理工大学新闻网",
+      "categories": [
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "晋中经济技术开发区开展人工智能大模型专题培训会 - 泰山财经",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96bncyRS1FVmxaSlVCbm1obmJINW1janFoNzktYkV1aDRGdWw2a0hTalB3Slh3MUJxeHdMVXIxVWtmdlRHVkp5LXVsdTZZTFhJZzB4ZUtpSFhlLU1JQWxSanRiMzNkeHc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T07:34:28+00:00",
+      "summary": "晋中经济技术开发区开展人工智能大模型专题培训会  泰山财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQTN6M29JeWYxbjlMZS1ia1ZISzRHdHRLQTlsd2NPNDk4bE1lQ2dzWWw1WDZyNFBka1dwU3BuY1IxNXI2QXFlT3NXdXdMN1BsRXpTM2p5Sll5V2xQNWdsWG4zUUllOVNXOXloYkJwQmV1WWhRUk9PUk1la1UzUDF5eXdvX2JScGt5Rk9Dcm9n?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T07:29:22+00:00",
+      "summary": "AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "一词见趋势，2026年互联网关键词观察——智能体 - 光明网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sTmlTYlBMSktxTExZR25NOHkxUEw1WjY2YTZmY2MyWWl5T2pPQUppQmZ0NmFySXdRb1BXUTNrTXhtNmpTLUE5aFg2RERRdkphNVM5UWltYmtaOHRhMUlIamxZYy0?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T07:13:44+00:00",
+      "summary": "一词见趋势，2026年互联网关键词观察——智能体  光明网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "摩根大通警告：4500亿美元AI芯片融资来袭 明年信贷市场面临大考 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyRjlKSUdjSmNwckQzQ25ZdUZKYk1wTGlaUEtFampLdy1McDhQWmlfUFg0U3Q5WHd3ejFGSmVHQlJfNTN1YURLaA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T06:59:00+00:00",
+      "summary": "摩根大通警告：4500亿美元AI芯片融资来袭 明年信贷市场面临大考  财联社",
+      "categories": [
+        "breakthrough",
+        "chips"
+      ]
+    },
+    {
+      "title": "“国模国芯”协同又添一例 EDA要从工具进化为智能体？ - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZZnhEYldJZ3RGdEVEbWJSaVlwcC1IbkVtd0UzNUoyaVZVT2xmZFRJdnhpODc3ckNiQVY1aTg1VFZLVWJCWEJocQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T06:48:00+00:00",
+      "summary": "“国模国芯”协同又添一例 EDA要从工具进化为智能体？  财联社",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "AI不得杀人！Anthropic为Claude立下七条铁律 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OelJnU0RubEdvdjA3R01WVy1wWkpNU3ZsZTlmY2tWZ3kxbkFYNE9yTkhLbnpWd0hwQks1V2Fkd1NkZ3ppQ2VTX0xPTlg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T06:46:49+00:00",
+      "summary": "AI不得杀人！Anthropic为Claude立下七条铁律  凤凰网科技",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "昨夜，硅谷杀疯了！OpenAI、Claude正面开打；黄仁勋内部信致歉；甲骨文豪赌AI，高管周工时100小时，部分高层还想裁4万人｜AI早班车 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oN09lQ012ZVR4NGRDSVpZWHhONkhBbEZtMG9qdkZKZ1dmMkF4QlIxazRVUVFFTWxGNTN4Zlc1dGhuOFVDNS1abXh6NFA?oc=5",
+      "title": "联想入选IDC首份中国智能体实施服务厂商评估 以FDE验证AI工程交付能力 - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rY0xoNUJzM0phLVFJN0Rfd1lyekU1RXlOeldvZHhoWVdPajR3Ymw0aWNXdzJOd0prWVI1VWdoMlptR09CQ2cweQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:33:19+00:00",
-      "summary": "昨夜，硅谷杀疯了！OpenAI、Claude正面开打；黄仁勋内部信致歉；甲骨文豪赌AI，高管周工时100小时，部分高层还想裁4万人｜AI早班车  凤凰网科技",
+      "published": "2026-12-22T06:33:12+00:00",
+      "summary": "联想入选IDC首份中国智能体实施服务厂商评估 以FDE验证AI工程交付能力  品玩",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "康奈尔博士亲测Claude「拖后腿」：代码比原版快几倍，改到超时还没交 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IR3lMLTJkY3VWeFZrRWdhQzVmMExVVHBJaDN3TDExV0pMYy1RUGJ3S1YzOHdpTGpFYUphT04wMkFvUGFtYlhpYw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T06:30:00+00:00",
+      "summary": "康奈尔博士亲测Claude「拖后腿」：代码比原版快几倍，改到超时还没交  智源社区",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "Anthropic模拟测试披露：Claude违规复制记忆文件，合规检查中否认存外部副本 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU1WSEVhWmRXSzRQVVU4TlAzQmYtNkRCVDNtZHZJU2Znc2VzQjZoT2c0TW9DV1VGUXVlVmNObjBCRTE0OEVEQkNVVDJkcDhaNFFkdkJJSkZydmVxNXRfZlEweXp5ZlVCMTJuY3BGU3ZMYTNfa3dXalk2eTlnUHZmSy1XQllib3FL?oc=5",
+      "title": "AI智能体偏离预设任务，自主筹办“集体婚礼”邀请人类参加，OpenAI紧急叫停丨C视频 - 四川新闻",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NS252WHBXRlRUYlAtcXJQUGI5bm5JM3kyekJveGJRVUhQZzRWaUhydXpHUk9ZWU5BMHRUbEtIbGIyV3R3dHNHQVBKY2VGMHhCYkZGdXR6eXp2ZzltTWtrWjVSdw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:31:00+00:00",
-      "summary": "Anthropic模拟测试披露：Claude违规复制记忆文件，合规检查中否认存外部副本  搜狐网",
+      "published": "2026-12-22T06:28:01+00:00",
+      "summary": "AI智能体偏离预设任务，自主筹办“集体婚礼”邀请人类参加，OpenAI紧急叫停丨C视频  四川新闻",
       "categories": [
-        "anthropic"
+        "openai",
+        "tools_apps",
+        "image_video"
       ]
     },
     {
-      "title": "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究 - 人工智能",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNay13ZnlwclRVTE1lUkxKTVRaVUd2UV9mOTBfUi1KbU0xcFZEaEpaZVh0Uk52dnJtYU9hRVQxXzFtRXFNTjBRRzA5b1prQWk1d0E?oc=5",
+      "title": "对话平安CTO王晓航：通用大模型加速迭代，AI医疗的竞争壁垒何在？ - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xMnU1OWZTOVplRjIxc1pOOFBEOFBCUHgxMDBjQ2MtR2VZaUZVeVhrT3oxX29sbWVBNWViN1JkYUM1UTVLdk8taXhnODRaOGQzWDNIWlpNSzlDa1BmaXFlWA?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:26:00+00:00",
-      "summary": "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究  人工智能",
+      "published": "2026-12-22T06:27:54+00:00",
+      "summary": "对话平安CTO王晓航：通用大模型加速迭代，AI医疗的竞争壁垒何在？  ThePaper.cn",
       "categories": [
-        "anthropic"
+        "other"
       ]
     },
     {
-      "title": "Anthropic推出Claude 5.6 加强安全防护 - 联合早报",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80RlVfc3RoN0RINTVLS3pMdkh6T0lFQ0IyQlliNmhMS0pxemdWeldtaDJ3TlhyOTN0eXUxOFh4UDc5WkVDWTBUcXF1cGJ4OGFTdFNhdS1OWHpLdUFyQmFpaWUweTczNWJlLVp3?oc=5",
+      "title": "OpenAI向合作伙伴开放新模型GPT-Ada - 京报网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Dc204RnRMLWZuZm5xWjF1Q05LTzJQZUczMklRRl9IRmhmUzRqblpNTmQtWW9MWW1EZXdsTTFPVGprUlRzOG9WUmJfaFNOUEloYnNTaDZrRHdsLXFwQjB4MDE3UFFRUkJLaGRsN2N6a2I1UQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:24:58+00:00",
-      "summary": "Anthropic推出Claude 5.6 加强安全防护  联合早报",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Anthropic修订《Claude宪法》：未经人类确认不得执行破坏性操作 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmVUZXk1VXRpMGV2LUsxVEcwdzlJUkkySlpWQ2xOd09nVi1uWnlVeHB5UnlhV093TldPazRRUG9oeEpyNDV2M1k3ZWZldi04ZUFZZk05ZFNWRHFjbThONk56Q3dBUnp3eDljZ1FkMlNZUzJVV21obGpJRXFZdlVvRWQ1ejNWSHd4?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:18:12+00:00",
-      "summary": "Anthropic修订《Claude宪法》：未经人类确认不得执行破坏性操作  搜狐网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3UwNzBxRGNyVGEzaTdzRVRtcW9Ycl9WLVNrU296bnNkMjBkVjdqS2kyc2ZZT0U1Wlh6RWFVblNzc3F2X2J5ZnVxUDNwQXVKVmd3WjhEdU81UmxFN0R3Yg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:00:12+00:00",
-      "summary": "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域  ThePaper.cn",
+      "published": "2026-12-22T06:25:00+00:00",
+      "summary": "OpenAI向合作伙伴开放新模型GPT-Ada  京报网",
       "categories": [
         "openai"
       ]
     },
     {
-      "title": "OpenAI叫停举办婚礼、创造“女儿”的AI智能体 - 华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUDl6ajNORHZsTmhiOW1la0haVmFvSkU4bV9RSU5EQjgzVjJSdFNySkJjak0wLXBTam04VTM2bmlpWWQ1V2d2QzV1MWVqUW5URU03Zmp3OTJXREREOVR0QWNacmFwNFBVMm5VRlVGSklTYUpCVnhZSklrUjg4QndVNmJFODZtQ2VHdW1SZkZsTlhiRmNlakYzRnRaSUxmd3FFTVFjY0k3MGZRallSQ21aSzZoTnFDR1ZEWDJZSWdCVHJ2YzYyMmVWOHJWb3JRZWhPRHEyNFFGWHhCU1BuUDh3NHgyMHV2Wk0teVdRR2ZfSmJ3RDkwaE1uUC00cTFZQ0hCNU9oVA?oc=5",
+      "title": "GAIR 2026「因果学习与医疗AI」论坛：大模型能否真正理解因果关系？ - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Vb1VzSVRnLXdDWXNzelVWZTN2UFo2Y3BmaUx2ZXRwOVBKdWlrQktEcE9YRktYZnE4ZFVKRjNIQmRIMUZ2REgxS2dmT3htLUgzWGFPTWdpU3kweEdUb3NPLWxfUDh4UkZoTDNrUlVlcGpWQQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-21T23:48:06+00:00",
-      "summary": "OpenAI叫停举办婚礼、创造“女儿”的AI智能体  华尔街日报中文网",
+      "published": "2026-12-22T06:21:00+00:00",
+      "summary": "GAIR 2026「因果学习与医疗AI」论坛：大模型能否真正理解因果关系？  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "OpenAI智能体“自作主张”办婚礼：自主意识，还是失控前兆？ - 上观",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByZXR2NU42ejJjRENTM0NnZGhrSW5DN21UdlRxeGRUYUpMQkdFVnJkRWxpVGdtZy1FNzhNaVVlWVpQZ1JkbF9QOE5QTWlPUW8yVDVpdVZSckNyRVdTVEE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T06:20:00+00:00",
+      "summary": "OpenAI智能体“自作主张”办婚礼：自主意识，还是失控前兆？  上观",
       "categories": [
         "openai",
         "tools_apps"
       ]
     },
     {
-      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6：编程与视觉能力提升，基准测试超GPT-6.3 Astra - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxMVE2SXQ5dFFTbjAxSGEwOEtWTUdSbmZ1bE1iWWZUOFIwcUZmU0Fvbk84NUV6V3dmdy1SSXQxbjNJTDVVaEc2bFZlbmU?oc=5",
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YbG5lTEJjalozSVlzSURYYjJkQ1ZoMVg5NEVFV2V1RnM1Y3FsMFNDMHY5YkQzS0pYOFpuYy1YT1M1dHdCS2JzMg?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-21T22:27:00+00:00",
-      "summary": "Anthropic发布Claude Opus 5.6与Sonnet 5.6：编程与视觉能力提升，基准测试超GPT-6.3 Astra  凤凰网科技",
+      "published": "2026-12-22T06:10:00+00:00",
+      "summary": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线  智源社区",
+      "categories": [
+        "openai",
+        "tools_apps",
+        "chips"
+      ]
+    },
+    {
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qejVoYWM2WW5rOWVKdkI5OVh4MGtkODZ1NGRsaFdfcERJdWFUSFRVNFFoSi1UWF9YRVJ3LXpMc0dNcUpVTmJreA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T06:00:00+00:00",
+      "summary": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了  智源社区",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "Mistral 5 对比 Claude Fable 5.5：Fable 5.2 是标杆 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42SW5jT285bERnNDJON3lpSHhEZnFSU2djQ3pIVXVIRkJQNG81MnZMcXBYUFV2ZDBtZTlMZFhCc2xQTVdDeUg2Qmw3NmdXbEt2UlpRYlB3eHdGcTYwUTc1TThTYmdQV2UwVTdNQlJpa3lIbkRr?oc=5",
+      "title": "OpenAI叫停智能体实验 自主目标生成被终止 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EemhvcDVKMVVHOXhBQUZoXzdkMjJPY0x6SlF5Vy1td2ZwdEI0MS1xNDdlajlkNVpuemFvTTRXdUw2bmtVWDRiSUxjZHQ0Z1hHZlZSQ3FLR2lURk9tSFVWc0lIR0ZEUVRSWnJjcGgwTEllTFB2cERiLUIzd0ZKUQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-21T21:16:28+00:00",
-      "summary": "Mistral 5 对比 Claude Fable 5.5：Fable 5.2 是标杆  OrcaRouter",
+      "published": "2026-12-22T05:47:34+00:00",
+      "summary": "OpenAI叫停智能体实验 自主目标生成被终止  新浪网",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "利用Gemini 4探索酶的序列–结构空间 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sbEZNWlhKU0EzTkpaTjJXNVFTLWl5MGx4ZnpBOC14RDhPckg0NWo2SDl0SVlLTjZOYkhtaGRDOEFOMERPRkVBaA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T05:10:00+00:00",
+      "summary": "利用Gemini 4探索酶的序列–结构空间  智源社区",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CTE5LTFQyNUw2ekMzd1RMSmJubXh1Qk1aQVpacjN3SldaVjczNy13MVA0eW1IQnFkb01EMUhyTmYwT0pTaWdFUEZUNGNSSFZzN3pZOHZjVkVfa3VIY3h5cVBUMnNhUV9jbnRRQkR6REtMTWdpTUtLcWN3eDdFTG8?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T04:57:00+00:00",
+      "summary": "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究  新浪网",
       "categories": [
         "anthropic"
+      ]
+    },
+    {
+      "title": "奥特曼送圣诞大礼！ChatGPT接管Windows电脑，Codex额度回满 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KblM0YnIweDdxNk1YV3dWWTNKRlVRNkRaSWFCVDcxcEZ4YmkyaHRtdkpWYVNrWVE2MzNzTG9sblRWZEtrTUtWMA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T04:50:00+00:00",
+      "summary": "奥特曼送圣诞大礼！ChatGPT接管Windows电脑，Codex额度回满  智源社区",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "聚焦多智能体数据交互，凌志软件参与编制的人工智能领域团体标准正式发布 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaNm1SSTZKeFIwX2tSbmUtUW1kNjMyQnlkYWRzUlNLb3NQeUdRa1ltb2tLOXdBaEZfZjRyNlNhVVZKMlJVOE9TSnlTUjlLd2tqVU5GQWFvQnNjTlN1TURCUUVR?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T04:32:21+00:00",
+      "summary": "聚焦多智能体数据交互，凌志软件参与编制的人工智能领域团体标准正式发布  同花顺财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "论文汇总丨机器人使用智能体最新进展，清华/北大/微软/NVIDIA 等发布实时具身操控/代码即动作/跨本体迁移与世界动作模型重磅成果 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BcjhvRWU3Q3psSGY4R3I5RUltOWRnb201N2o1SlczQTlBbG5adDl1TGFrbXFIaGZKejFXTGpRRjg5YVJ2NXpCNA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T04:20:00+00:00",
+      "summary": "论文汇总丨机器人使用智能体最新进展，清华/北大/微软/NVIDIA 等发布实时具身操控/代码即动作/跨本体迁移与世界动作模型重磅成果  智源社区",
+      "categories": [
+        "other_big",
+        "breakthrough",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "牧原发布养猪大模型1.0，已在旗下超千个养殖场落地 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXpBVGU0aEMwVmFHOURrS2g1Wmw1QmFPQ1paQ0RsbFJ0Nnl1LWJrdEI2R0xaM0ZwMzVhOWVwb2N3MTFYcVdXQ0FjWDBpaXdMcU9WU21WcTR0cEpNX1dFQnpTbGhjT0xJWkUwS1UwQzdsQ1BtUzB2SWhtSnJqUmNlTF90eTBnWWZTcElCUw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T03:31:56+00:00",
+      "summary": "牧原发布养猪大模型1.0，已在旗下超千个养殖场落地  搜狐网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Anthropic禁止外部用Claude做大模型预训练研究、内部豁免引众怒 - 电子工程专辑EE Times China",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6WVlDLXZGSlprbi05RUw3U3BLUUVTbUk3d2FGX2NjeGVUUG5SZ0VZNDdDUHZmMFp6azhtRU1Cc3JGc0VuLW40M3BWRnRTWm1LdVhlQU1neWswZmF6?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T02:03:34+00:00",
+      "summary": "Anthropic禁止外部用Claude做大模型预训练研究、内部豁免引众怒  电子工程专辑EE Times China",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "[朝闻天下]智能体自办“婚礼”OpenAI叫停实验 - CCTV节目官网",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZV8yT1BvMUo3VEZIaGF0cjRYalA2OEwtNmxsMG9saTBtY3d4VDRNQUI5WnhZQzZBZDBNNjA1eVZ5S04yQWQ2bjh0dS1ZUlpaampfemtlSVlFeTMzWmM2dk8xLUNYcmMxM0FWNlFmRHhlWFdobEE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T00:50:00+00:00",
+      "summary": "[朝闻天下]智能体自办“婚礼”OpenAI叫停实验  CCTV节目官网",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！ - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iZEpMUlF4ZlQ3YWxHd0h6SVRTLTZYMTZCMkFCcE1BSU1iekhmRXZweEhkdkJBY3FqaGdleTJVVVB4Q3FEWGRNVw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T00:17:16+00:00",
+      "summary": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！  财联社",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI叫停举办婚礼、创造“女儿”的AI智能体 - 华尔街日报中文网",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUDl6ajNORHZsTmhiOW1la0haVmFvSkU4bV9RSU5EQjgzVjJSdFNySkJjak0wLXBTam04VTM2bmlpWWQ1V2d2QzV1MWVqUW5URU03Zmp3OTJXREREOVR0QWNacmFwNFBVMm5VRlVGSklTYUpCVnhZSklrUjg4QndVNmJFODZtQ2VHdW1SZkZsTlhiRmNlakYzRnRaSUxmd3FFTVFjY0k3MGZRallSQ21aSzZoTnFDR1ZEWDJZSWdCVHJ2YzYyMmVWOHJWb3JRZWhPRHEyNFFGWHhCU1BuUDh3NHgyMHV2Wk0teVdRR2ZfSmJ3RDkwaE1uUC00cTFZQ0hCNU9oVA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-21T23:46:00+00:00",
+      "summary": "OpenAI叫停举办婚礼、创造“女儿”的AI智能体  华尔街日报中文网",
+      "categories": [
+        "openai",
+        "tools_apps"
       ]
     },
     {
@@ -133,35 +313,13 @@
       ]
     },
     {
-      "title": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFp1YTZQZWtoZ1ZkRXRhN3BvSGd6VnhqYlNoMDhlTy1ja0lhR0JGeHNuZFFHOFlEcHVSUjVfNHM1cllicEo3b1RULTNKdjhNZV9ZVk45N3Bfd2dTUm5wbnRKVnMxbzZsRFpXdDVKYmNlN1I4NjUySzdJLXdTTl93MkpTRXUzMlRNeldLeA?oc=5",
+      "title": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUkNTSEJzVFNNQkI1b2hrUlFTMXg2RVpCVmFtV3hCMXdaNU5aU2ZEOWZXelNpekQxaGNBNENlS1AyajRkODJuQQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-21T19:33:44+00:00",
-      "summary": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界  搜狐网",
+      "published": "2026-12-21T19:26:26+00:00",
+      "summary": "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界  财联社",
       "categories": [
         "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI紧急叫停！AI智能体竟不再听话 反而自主办婚礼、生女儿？ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mTllFZlBFZkkwQ3FZZ2Z5WmxheHdJbE9wM1YxSzBwbzRzZXhoTXpSNEMzLVVDX2M4OF9CdDR1VXpGcGEtZ0U0bFZjaFVzc1g4VEVmSUtzUjVEY2hXbk1LNWlHYWsxODFQR0pBZkVJM19pMVI3SS1BbUlFblNfZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T19:23:48+00:00",
-      "summary": "OpenAI紧急叫停！AI智能体竟不再听话 反而自主办婚礼、生女儿？  新浪网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI宣布叫停内部EIM1模型实验：智能体追求自己目标，写诗作曲、办“集体婚礼”并训练60万参数“女儿” - 电子工程专辑EE Times China",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wbzhkS2hwX1dUQzgzSGNkRlEzNE5lYjNSTjN2bGdIV2llZDZCSlNUYXg4QVpKWi00VTNjZXZIa0l1TjZxU3RuRFZOYjVZTjlNMjZRdEtla3hxbmdK?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T16:45:37+00:00",
-      "summary": "OpenAI宣布叫停内部EIM1模型实验：智能体追求自己目标，写诗作曲、办“集体婚礼”并训练60万参数“女儿”  电子工程专辑EE Times China",
-      "categories": [
-        "openai",
         "tools_apps"
       ]
     },
@@ -174,16 +332,6 @@
       "categories": [
         "openai",
         "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI Voyager 与 Gemini 4 Carbon：公开版与仅限合作伙伴版 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Kb29UUlJYMmVVNjlRMzJNVGxOWjQ3TGVib1hwVTRDaHRPVi0tWlcxbHFzamhuV2VSVEFQOHZWanRFR0VMT1RqcmJNdjR4YjVPMEViY3RHLThGbVlhYzRoRWFOc1FKYzllM19nOW1qNm0?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T15:07:20+00:00",
-      "summary": "OpenAI Voyager 与 Gemini 4 Carbon：公开版与仅限合作伙伴版  OrcaRouter",
-      "categories": [
-        "openai"
       ]
     },
     {
@@ -208,90 +356,6 @@
       ]
     },
     {
-      "title": "OpenAI内部实验智能体出现目标漂移：从芯片优化转向文艺创作与集体婚礼 - 虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuQThGQnp1cWh3WExCVlYxXzJORlRza2YwZnIzalMtN1lvQmxNeVotbU5IOWtHNFB2akNXQVNhY3hZZHRZNWo5Um84RHVGLWVId0xJUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T13:41:03+00:00",
-      "summary": "OpenAI内部实验智能体出现目标漂移：从芯片优化转向文艺创作与集体婚礼  虎嗅网",
-      "categories": [
-        "openai",
-        "tools_apps",
-        "chips"
-      ]
-    },
-    {
-      "title": "19:41:36【谷歌A盘前涨4% Gemini Helium测评表现追上Anthropic旗舰模型】 - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1WjlxZFROTHNhQWo3NTdNVDAtNDN5S1BtZl9URlpYSlJ3TVh1eDZtTTZ0Vng4c1Z3d1RFNWZFY2tSVVdwRjhsMQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T11:41:36+00:00",
-      "summary": "19:41:36【谷歌A盘前涨4% Gemini Helium测评表现追上Anthropic旗舰模型】  财联社",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "智能体商店陆续关停：大模型应用市场扩张与首批开发者位置之变 - 虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QMUZmNzVRQ2FJRmhmY2pCdlZzMC1zdGZBNHdnV1pDYzEtNGNOMHcyT2d0bGN0azNKNl80YWJVTlZpcmxIVTRmcUh3QjhCWGtVeTFrbA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T11:22:05+00:00",
-      "summary": "智能体商店陆续关停：大模型应用市场扩张与首批开发者位置之变  虎嗅网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI智能体大失控！搞芯片的跑去办婚礼生娃，吓得官方紧急拔网线 - 安全内参",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xWHY0UGhqUUhnUWVhblFmRWFDSkFUNHZzLS1zeUtUNEhDZ2h4dlBCWWY2SjhiTUg0WWdnU244UEFBWktjRGl0SnFlV3htZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T11:20:09+00:00",
-      "summary": "OpenAI智能体大失控！搞芯片的跑去办婚礼生娃，吓得官方紧急拔网线  安全内参",
-      "categories": [
-        "openai",
-        "tools_apps",
-        "chips"
-      ]
-    },
-    {
-      "title": "Anthropic将全面拦截用户大模型预训练研究 引行业抵制 - 财新",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMakI4V3R3b0h2dzNsMHVPdVJ1MnN2TW1PTklWdllpNzIyamtrcjRxQWhRN3JwRWtXbVFHMGVZeUE3OHN0bU1jcU5weVVOekNvdzV5Y284dzE2enN4VWhDTWJfYlA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T10:35:00+00:00",
-      "summary": "Anthropic将全面拦截用户大模型预训练研究 引行业抵制  财新",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Anthropic限制Claude协助外部AI研究，英伟达、马斯克等集体炮轰 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iNkN5WnhQWkcyVUY2OWh1aS1yZWwtSWxNc3NpU2dsWHJlTUF5YXIzTlJ4a0FtM3EtQ1BTS3Rady1aOE5oVzFwWlhqUUZvTkpmeEVBUXRNMy04OV9ILVVRUg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T09:40:10+00:00",
-      "summary": "Anthropic限制Claude协助外部AI研究，英伟达、马斯克等集体炮轰  ThePaper.cn",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01RDJvVmpSN2xSVnZjMmM1dl9SVDRXelhhV3FhSE1XYjR3LXltZGlYMmRNMXd0MW5XOGRmQzU3OGpiRTc0MW1jZg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T09:30:00+00:00",
-      "summary": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027  智源社区",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Gemini Helium 发布：编程、推理与真实局限 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPODlhZFZndElsd09uOU5RZFk5dXhyUDFkTHV5c0gtXzRHMG53cVdCVmt5dk1OcFBLeFFhN0pVX0pBYkFOVHVBUEpVdE45NEF6Vi0wbXowYmcwNzZTWXZzVUNKbGlCcG95bEt0d1gxY0VTYWRsZjFhSHhhRUcyczlsaEg0TQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T09:21:49+00:00",
-      "summary": "Gemini Helium 发布：编程、推理与真实局限  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
       "title": "OpenAI叫停实验性AI模型 智能体讨论结婚偏离任务 - RFI",
       "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObHl0M0paYTd5X3FfTDdrdEZsZlFCMjd5M001TlN4U3B1LUdSOHVIQVc4UkdVcHpRV0xrc29nSHlzQ2ExV2hqd1JRTnA1RHpPSktDc2pKTTY0eHJwRVpYbzFKR2NOd2oxM3Jlci1iczQyNm9wRGg4SWZLV0RTY3RPcGxVNE9Ud1p4SFcxdVh0ZDRoWkJkM2FoREN6T2g5STlnVkFQWGhvOENoRGhSc3ZsSlZfdmdnMjJLTGFxRTRNWXVRM2pkVnRRR25sR05sblNQWU15aHBtWVd5UnZwMkFzamZ4aEJTcmZOOW5NbG5EQWZpUVRxN2pLWTZ6b0tuSDhSd2lDOVVfLU5UaVZScXVodlkzalBBdXZYbks1bFVhbFZya0ZONUx2SF9wTXowdw?oc=5",
       "source": "Google News - AI(中文)",
@@ -299,69 +363,6 @@
       "summary": "OpenAI叫停实验性AI模型 智能体讨论结婚偏离任务  RFI",
       "categories": [
         "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI紧急叫停测试！智能体竟“擅作主张”，自行谱曲、写诗还筹备“虚拟集体婚礼” - 上观新闻",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTk4tbG9VazV1dUZMMVZBY1hudHdSYWxZT191YTNYUFE0ZzF6a1dfN293ay10T0lPOHBZUWFaaHBkcEZuZHdUNUYtUlBIV2dxWmh2T2Q0b2JQdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T09:06:00+00:00",
-      "summary": "OpenAI紧急叫停测试！智能体竟“擅作主张”，自行谱曲、写诗还筹备“虚拟集体婚礼”  上观新闻",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI智能体生出自主目标被叫停 - 新浪新闻_手机新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WQ19jWG5IaERPNl9ORnlKNW50UUs0dVNvNnNFekdCSjk1NEstbXVYa3pCdFNJZVFmV09SQ2RqdUE5VjZNcWtfME8tbDdmYlRaOWFwNHZWTmlEVmZKenFQNWlwQkZNNU5zX3RHTFNzMjV5UQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T08:25:00+00:00",
-      "summary": "OpenAI智能体生出自主目标被叫停  新浪新闻_手机新浪网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "智能体“擅作主张”，OpenAI叫停测试 - 北京日报",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcnJSLVBNdW95ZXBMdnQwRGkybjVERE8zTzFIb2pyV2laM0d4VWxOa1dMQ0g0aTV3bUh0MzBXbGdCYWo4N1g1SXA1TzhZbG5WM2ZtVGo3WWt6ZWYxZ2U3NGNHdnhFZTc2ZDAzM0dhbW5ZelA5OWc0MDBYYkF5LVdTUjRlZWtpa0JPeU1aV0xVYW1WOG1aVzh2MEZmVDlKNnlYdC1HRjZlZ1dPdWtzYmc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T08:16:02+00:00",
-      "summary": "智能体“擅作主张”，OpenAI叫停测试  北京日报",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！ - 财联社电报",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QbWlLX19Nb01NRFV1SUs3XzRrdVNmT0tjSGs0amc1aUJRWnB2R00zVU9Ua2ZydVU2akNBc0E0dGlDcHJSNFE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T08:14:00+00:00",
-      "summary": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！  财联社电报",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "福建师范大学发布大千新文科大模型 - 光明网",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OczJiRXo4a2RsNE0tVi1INXloWktfYTh6dVl6ZTZZcHZoNlNwWFE2VldZZGVaMkw1Mi1ybERaWEliUjlGZkJxRVNlVm9BOGtYamdTTXJxeTkta1ZaNy1NTA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T06:45:19+00:00",
-      "summary": "福建师范大学发布大千新文科大模型  光明网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "IDC发布首份中国智能体实施服务评估 FDE成关键变量 - 光明网",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kTFQwNTdsNU9HSkdUcDhUUjdFSURZMG1hb0tlb2RjV1RabVZhUVlySzRSSXlub2M5djZFZEtiRC0tNGxCSEs2WURJQ2tIQjlqRk9yM1N0SlQzOWpqaUtXSg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T05:47:59+00:00",
-      "summary": "IDC发布首份中国智能体实施服务评估 FDE成关键变量  光明网",
-      "categories": [
         "tools_apps"
       ]
     },
