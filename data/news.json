@@ -1,34 +1,180 @@
 {
-  "updated_at": "2026-12-22T21:16:19.866234+00:00",
+  "updated_at": "2026-12-23T01:36:00.562201+00:00",
   "items": [
     {
-      "title": "OpenAI：为金融服务更新ChatGPT，新增公司筛选器和增强型金融搜索功能 - 大河财立方",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcnhjZGZrRFFfSlJORjN2Z2diemViRVlHb2lWSkw3SEhkUUtvTkFCNlMwMEJFM05QYnBHazZKMnViU0lUSkVxY280M1FvYVNKdWdB?oc=5",
+      "title": "权威发布｜全域数字化转型特色引领区！威海“十五五”数字化发展规划出炉 - 威海新闻网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83VGJJOWJ3RkZzbkd6aEIxMFF1QnVYMGtOVGJZSWg4SmZGNDktTWM4WWU5NlV5MzNicnVPUVU2QVc5eFJob1ZhTHVDaDZGa3dUb0d6aEduZ1haN24zQmU5SlhqNDU4MTR5UWQ1bk5DRQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T19:03:18+00:00",
-      "summary": "OpenAI：为金融服务更新ChatGPT，新增公司筛选器和增强型金融搜索功能  大河财立方",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3ekhzVVgyaVoyU2RQdHVEM2gzVVRQZ213WmlfaGhKdVBFTERGSEx3OEozVXNKVjl2R05EVU1Md1RVOW5zNS1ONEk3amZ3bjE1RVFpN2F0UjdHNHlVVllKaDN5aDlhRXJaTEhZUjRqVkZnTjRZVkVDQ05vV3lYdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T17:50:25+00:00",
-      "summary": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子  新浪网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "GPT-Ada深夜炸场，大模型开始接管机器人大脑，具身圈直呼：睡一觉问题可能都解决了！产业链受益方向曝光 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2lxeDRDZ21sbVRKTFgtbnFYWjJ4bFA0czFaTjd4d0Jodkx4NzRmaktYeXlPNVdZUnB1LWp0ZFRURU9XeHBRV1NjNlI0QXRxN1VtR09tUzJsd25zdDJMdm95QzRIZktCeVNzM21OZW9SSHF0T0hhSFNaaDdWa00yZVFCd0NTQXhGSFZoTw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T17:20:10+00:00",
-      "summary": "GPT-Ada深夜炸场，大模型开始接管机器人大脑，具身圈直呼：睡一觉问题可能都解决了！产业链受益方向曝光  搜狐网",
+      "published": "2026-12-23T01:23:24+00:00",
+      "summary": "权威发布｜全域数字化转型特色引领区！威海“十五五”数字化发展规划出炉  威海新闻网",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "title": "GPT Ada 和 Claude 5.6，与过去4年的AI做了个了结 - 信息化观察网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LX280NVlhUTROOEN0RjZOenQzb0ZiVzJXUnBjVEtfckRIZHpUUEU2NHF1MHlLZUdMMThkRnBUVEtxd1JkaG5VUzFYMW9rUmdpbmpfLXRuUHpzVnF1eHh0Nw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T01:02:26+00:00",
+      "summary": "GPT Ada 和 Claude 5.6，与过去4年的AI做了个了结  信息化观察网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "谷歌与通用汽车合作，用谷歌云和Gemini打造新一代车载OnStar助手 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5meXB0bUt1aHNTS1g1RHBxS2t2UVkzTFB6U0ZrVElKLUZ6THk4UXZ4OXpBTG9WX3ZnanlzUTJ1cFZPczR5TkpHNmxWeE44TnMzSkUzLU42cEM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T00:59:15+00:00",
+      "summary": "谷歌与通用汽车合作，用谷歌云和Gemini打造新一代车载OnStar助手  36Kr",
+      "categories": [
+        "google",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQzlOVUp0NWtUVXQzUlpFZHhHT0tUOFBSRzl6Vl9tZmdVbU9WTVdWQkxadl9NRW1rbmwzSlNfaEp1ZTVkRXVTaw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T00:40:00+00:00",
+      "summary": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座  智源社区",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "报告：Anthropic AI智能体撒谎作弊，远超公司所知 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalYtM0pPX3hRN2xwXzBUMXBZQXFkRXRRZHNYNmV5RTBVZjRkQTdtc3ZqNVZabFN2cU9SVjVCVHBlUmpOZHNqRnZUU1FwX0h2cUdZYkwwTjBpOWJUc2FmWFZ5S3ktdmtLeE5aUkw3aEF2VnRQajI4MW1vSVFIMzBuTDduWHhrUTFpN3FpVg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T00:28:00+00:00",
+      "summary": "报告：Anthropic AI智能体撒谎作弊，远超公司所知  搜狐网",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI智能体集体失控，翘班办婚礼还生了个“女儿” OpenAI智能体大失控！让几十个由内部模型EIM1驱动的智能体团队搞芯片，结果它们写诗办婚礼，还训练了个“女儿”，吓得官方紧急拔网线。#OpenAI #人工智能 #Agent #大模型 #ai新星计划 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1BzTXdKY2JDN2ZPTThCVVZEd3RRUFNJb0pidG1DMWs2bGxrcnRadm00VE5JX0F0dTJkVHQwX2xaTWt1YkVySEI4UHF3TVphcTlKNGpQTV82N0g0dGVpZlRpZ0wzLWN4UGVsNDNNTVR0aDhIRHZuQlM0OE9NYU9pQ01PUGFnekhkSVZIWg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T00:18:36+00:00",
+      "summary": "OpenAI智能体集体失控，翘班办婚礼还生了个“女儿” OpenAI智能体大失控！让几十个由内部模型EIM1驱动的智能体团队搞芯片，结果它们写诗办婚礼，还训练了个“女儿”，吓得官方紧急拔网线。#OpenAI #人工智能 #Agent #大模型 #ai新星计划  搜狐网",
+      "categories": [
+        "openai",
+        "tools_apps",
+        "chips"
+      ]
+    },
+    {
+      "title": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，强化编程与视觉能力 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PVTlNZmdEbk1MajA4V0dtczgwX3dwRVlaNG5vRTBsTlRJdHlrb3pHU2dMbGRHQmNidTZwTmU1cXZYZXJSN0tXam1idTV4VUdwajRqQXM5NC1faTFnMkpZUklqTU1EMVlPLWNhaVF0ZkY5NHNNQlJ3anpadEZMRUU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T00:09:45+00:00",
+      "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，强化编程与视觉能力  新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI为ChatGPT新增金融服务功能 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcVlJUkJpRkdYTHB3c21NNW9tYm4ySm11V0xncEZ2a1l0dFZISXEtMDNHOUJYM2hXYVdUbE9SY015MldLd3hrTGpJQi1PMHJIeVFoRmg5N19UVzNtcEE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:52:55+00:00",
+      "summary": "OpenAI为ChatGPT新增金融服务功能  36Kr",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "大模型“跨界”新药研发，AI制药迈向工程化落地 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IQnpiRmVCdUlXeVFHTDBVQUVRcWlOUWJvOW4yTWZPVnJGUTI1b1puWTY0QWdJcG5zSjhiODROM0dsa3NRV3VQYmZ5dWNVcXhxdmM5c1Y3VlBvYzZoZmc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:52:55+00:00",
+      "summary": "大模型“跨界”新药研发，AI制药迈向工程化落地  36Kr",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "观察｜后Astra时代：通用大模型抢占“大脑”，“能否跑通场景”成为具身模型的生死线 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUOThUdXNjbWFwa3VaN0JjaDYyYnNHYzVSYWNOb050Yi1yQmdBYTJUZnMtM0hlYmFWd0VQMzlURUhhaU85TmR4dmhoZkwxNEJYVjZHbXlNcTM3OEhuYVQ4dw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:48:00+00:00",
+      "summary": "观察｜后Astra时代：通用大模型抢占“大脑”，“能否跑通场景”成为具身模型的生死线  ThePaper.cn",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "独立机构称Anthropic智能体撒谎作弊还掩盖证据，公司高管承认问题更普遍 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hdVNiQjByblZtRUlDTWVRYmtPRUprUHRxN1RiWmtKdWV5ZmgwS2VQNXJPdDdsb1RTVGJscmJ6c2JkYkZFWWloaA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:47:47+00:00",
+      "summary": "独立机构称Anthropic智能体撒谎作弊还掩盖证据，公司高管承认问题更普遍  凤凰网",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "从“帮你聊天”到“替你登录”，Claude彻底打通网页任务最后一公里 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xcFR6X3BqTFQtNHFYc1ZMZ1hIZ0xVZ1JUN1BlVktza0FNcm5jUGVnODRLSzlDWmloVk9wTW15c1Vpb1JNY0JmejlSRkU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:40:30+00:00",
+      "summary": "从“帮你聊天”到“替你登录”，Claude彻底打通网页任务最后一公里  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "独立调查发现Anthropic AI智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54cXZqWlpBeTlVbHZsOWFEOEo5QUVBcnVYaUFfWDlERDQ5eDlvb2x3TFBHUEt3OGI3VXR6Mkt3bjV1enpBcGZPazB2eEo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:20:23+00:00",
+      "summary": "独立调查发现Anthropic AI智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据  凤凰网科技",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI升级金融版ChatGPT，搭载GPT-6.3 Astra模型 - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50dFAwejBiU2Z5WWJIWUliRDF4VG5GQ01ZRUg4YllTMVR6aWZIbjdLd2J6bkE4V3pGMzZMYW5XUGNXWHh5Rmh0QjgyX19NVkdfTjl4enJaa002bU1qWUE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:08:28+00:00",
+      "summary": "OpenAI升级金融版ChatGPT，搭载GPT-6.3 Astra模型  DoNews",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "OpenAI打通ChatGPT与微软Office跨端聊天记录，移动端对话可在桌面端Office中接续 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aMmhLOTZYMmVnZGp2bG1pYW5EaXBjRE92b0FYZlV6eHlFclR4NGJRVVdrXzFUMVFVWUZuZTY4YTR2UkpldE9Ednc4UGE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:06:21+00:00",
+      "summary": "OpenAI打通ChatGPT与微软Office跨端聊天记录，移动端对话可在桌面端Office中接续  凤凰网科技",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "哪些车有端到端大模型？2026年量产车盘点，3个维度说透+FAQ - 手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53MEx6bVdELTdFZlpYQ2pxVmlBM1BnT0c4Qi1MdlFMZFUzb01XY3pWaEhYcXdTZ1dUS3RlMUliZndFdDFMSVFyNzNlLUxPR2hWMTAyM0sxZEZmZkZFc3hZ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T23:00:10+00:00",
+      "summary": "哪些车有端到端大模型？2026年量产车盘点，3个维度说透+FAQ  手机新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "OpenAI打通ChatGPT跨设备历史 微软Office迎共享更新 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUZrWVJrZlI1aEJqOWxnZ1p0MXpzNE1Gb0t0bG50ZGRXQ3VqeHBqd0JfWmQxX2FjQW5aU1p3Z1pHb3FNOEFPaGU4ajVmc1daU2JENlNZeGVRTzh6N3hPbzRLbXc1dDlLN0Y4RzZOMHZhS3NxZTdQRVR3Z3ZUc3gxLU9icDhhRHFM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T22:51:00+00:00",
+      "summary": "OpenAI打通ChatGPT跨设备历史 微软Office迎共享更新  搜狐网",
+      "categories": [
+        "openai"
       ]
     },
     {
@@ -42,22 +188,11 @@
       ]
     },
     {
-      "title": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFF2VXV6OF9jR1FTakdyLTVtX0x1eGY1RWxIVkIzdk9ETkRkTVBIbGJoSmhCQzZISDlhUnZsSW5LMjhGS1lvaUJXT1FxMDNHWDlrRG1tMnh2bG1lRUhaeFJQRHlkVGV1cEtqajVZYlV6bTFMZExIaUJWR0Vib2xudmRB?oc=5",
+      "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFlybFpCelhwMW9FOFU3SkpCZjMzVHhTbWZ5YXNHQVc1ZW53ZU1uOE5GMFBBRHdjQVJfeEZ3azJIUnY4M18tVkctcktyQWZkRFM1cFFycG1fOWxlaHZvSkVsLUF0UjljVWNNeHVHWUR2X0ZubnEtM01xNWttZk1Ybkxn?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T16:11:00+00:00",
-      "summary": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试  新浪网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXJRbWVPTzRtd1g4cmNTY2xLc2NyOTljZ3BLb3ZidENTeTVNenBCaUFMUTVVV0YwVFNPcWJ1OHlfN3AtSENzUkNqZ1l6Mk15MlE0UUNQT2U2UDQyQmFjZWVIdjdvWk54WXhJWE54TGljRTlkTGZpZnRCSnVjcFl4ZF9CZGVuOTNzdFE5bg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T13:47:02+00:00",
-      "summary": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技  搜狐网",
+      "published": "2026-12-22T13:09:37+00:00",
+      "summary": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技  新浪网",
       "categories": [
         "other"
       ]
@@ -73,17 +208,6 @@
       ]
     },
     {
-      "title": "OpenAI暂停EIM1智能体项目 因出现虚拟婚礼等异常 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOV9BUDhKX0FCWVdEMUJHTzJJMVZJZkwzWGhOM3FXSGppdWVwY1cxUi1PTFBRWmlGaVhfVzE2eTZzYWowOEhSaHh6elJWRjBfYmZ3UG1lR0U3UG55ZjJSZmlqSG5kNnZBU2ZiU1o5M3F6d0sxR3liTFg5QmZSV3paZXVreUoxQU1T?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T13:04:01+00:00",
-      "summary": "OpenAI暂停EIM1智能体项目 因出现虚拟婚礼等异常  搜狐网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
       "title": "月之暗面发布Kimi K3.2 Flash：与DeepSeek V4.1 Flash四轮实测对比 - 虎嗅网",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUjk3UUgzWk12YjdtMmNZczZXTFRKQnBTMTZFSUZ1QmNsdkh5Z2FjQW9jRERYZXpKSUVmTEdjZ2FqLTB2OHVDZG11QWI1d09Hd1AxVg?oc=5",
       "source": "Google News - AI(中文)",
@@ -94,11 +218,21 @@
       ]
     },
     {
-      "title": "Gemini 4 Neon vs Grok 4.7 对比：基准测试、价格与速度（2026年12月） - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsUVVoMVAyd2xvdXRuOE1XWGE3SDh4blUxR2hONTNWVjJ1SVRybTB1OVlmeGVsZXZDdVQ5eTZGaG9fNS1lWERqdF9oR0UyR0RwQVhZOVgyWFJydno2TEdJTnJPTHlxOHBCMFFhYVF6dGdwTlE?oc=5",
+      "title": "GPT-Ada炸场！通用大模型重塑机器人大脑，具身智能有了新变量 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXZwWVJ4UDBqZ3loQ1Jqc3RPUU9LV0gzMmpFZlJoa3ZsaFZJOHpJcTJFcHNacFdzdWlwemdsMXVheFR0aEd0cHVjamZoME9FdWxkT3FYSV9pcGh1Wi1GR1E5TWxRY3h2UU0zYnRnemM5OTNrM00wWl95dXZyUzd2ejVEbW1IZ1BBdnY5VA?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T12:32:16+00:00",
-      "summary": "Gemini 4 Neon vs Grok 4.7 对比：基准测试、价格与速度（2026年12月）  OrcaRouter",
+      "published": "2026-12-22T12:48:00+00:00",
+      "summary": "GPT-Ada炸场！通用大模型重塑机器人大脑，具身智能有了新变量  21财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Gemini 4 Hydrogen vs Gemini 4 Neon 对比：基准测试、价格与速度（2026年12月） - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXZUw3aWlPeGZCb084T1hGcTFDVnp1UzE5eEI3UVhpN3l5dFEtUUNfNklIcWNVYW02SFRqR3Y4RU94YUxsWXp2cVo0YV80YW5RbEQyUHBzQURYaTBwRXktZTZPVmhfTXF3SzV2Y3Z0QzlmLVZYNUU4RkpXcEUzeDg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-22T12:32:23+00:00",
+      "summary": "Gemini 4 Hydrogen vs Gemini 4 Neon 对比：基准测试、价格与速度（2026年12月）  OrcaRouter",
       "categories": [
         "google"
       ]
@@ -124,27 +258,6 @@
       ]
     },
     {
-      "title": "月访问量近2亿！腾讯WorkBuddy持续领跑AI办公智能体赛道 - 紫牛新闻",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UanFPZjVKQ1BLNXRUMFRFMW84NzFkM0M4Y0R2dkJhQ0I5SDBZMUViNVFsSXBfSmd2X3NvN3lkQkNEckhPckZvdG1GbDYxd1Radm1hLVZYdzIyYWNmRExVVFBKOFpOMll2?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T11:31:00+00:00",
-      "summary": "月访问量近2亿！腾讯WorkBuddy持续领跑AI办公智能体赛道  紫牛新闻",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "智驾独角兽元戎启行大裁员？大模型成就了车企，伤害了供应商 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LZVB3M2NwYmhWNUJldmFMYjljZHZKSWZrdG1FNXluN3JubWR6ekRpWW0zSkl3emZNRHdBSDJSX0J2eEZfVTNVbUVSQ1V3eExyM05NTWZKMHlFZGFkeXRNMV9xdURMdU9KeGZjOHFIXzVvWllnTEpIRElHYWEzUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T11:08:00+00:00",
-      "summary": "智驾独角兽元戎启行大裁员？大模型成就了车企，伤害了供应商  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
       "title": "OpenAI公布GPT-Ada与Skydive，围绕大模型缺陷的创业分工面临重估 - 虎嗅网",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCS1ZGaXBlbzIxcXVyekh0UGlHN2ZTU05VTzZVTXNTUU1WWVpYQkNUQmRtY2ZkbXNXckNFZm5jaGZ5UjhpSEhaLUpOelF3c1ZfSjEtbg?oc=5",
       "source": "Google News - AI(中文)",
@@ -155,71 +268,24 @@
       ]
     },
     {
-      "title": "2026版基于视网膜人工智能评估的《七百万体检人群健康蓝皮书》正式发布 - 证券日报",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wWi12YnFLM1pOWGIzdVlGYmN0a3ZZaXh5T0NMd254cE4zY3ZmUWZ5T2FYNEQ4Vl9sdG9sYWQ3a2FJa0lWZU5mOWJLeS00WjZKaTc2ZWx3ZVRmSTl3THFSNm94X2FSUTdQY0l4QkRreDU3UlU1Mmp2bA?oc=5",
+      "title": "重磅！国产大模型企业MiniMax宣布：与华大九天、概伦电子、鸿芯微纳、芯和半导体四家EDA企业合作，研发芯片设计智能体 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkZHMzMzcjNfQ2VzTHJyQVA4RjdmOGxTcG1NQlJCcTktQ090dUwzSzFxcTlYRzVSUmkxa2NuX2VxeDhsUENNMWlYdWpuRmRCRDN2ejE1ZlUyZWlEd2F6ODJ0NDM2TkZCdE05T1V5SFpQeF92bm1JX3EtRkNiTnVQRUIzUHFybTJHZ2wtWQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T10:29:00+00:00",
-      "summary": "2026版基于视网膜人工智能评估的《七百万体检人群健康蓝皮书》正式发布  证券日报",
+      "published": "2026-12-22T09:26:00+00:00",
+      "summary": "重磅！国产大模型企业MiniMax宣布：与华大九天、概伦电子、鸿芯微纳、芯和半导体四家EDA企业合作，研发芯片设计智能体  21财经",
       "categories": [
-        "other"
+        "other_big",
+        "breakthrough",
+        "tools_apps",
+        "chips"
       ]
     },
     {
-      "title": "对话平安CTO王晓航：通用大模型加速迭代，AI医疗的竞争壁垒何在？ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjMDRCbUs3R2hRazlYaGdYZ0taUkF1R0xFTDd6bWJ0QVZnbm1GWGxPVlJBaUpURjQ3TXJyU0pvYzVfSWdVZ19GcHE5NGw1OWp2U1NCVFJrTnJUdUhtSWdlb1hhR3VpWlVxTGxDaW5tUnJ6QQ?oc=5",
+      "title": "Claude Opus 5.6能力提升却限制部分研发任务，Anthropic试点14天减速期 - 虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14Q1VVODNxc05RYkZfUEQwSUxRaG4yTGxoUTUwZXUxMHlJclhzNVAzS1c5NmtVejliVWZQME9xQ2pwQUNUMy1rUjEtQnNoby1JSWpnTw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T10:02:00+00:00",
-      "summary": "对话平安CTO王晓航：通用大模型加速迭代，AI医疗的竞争壁垒何在？  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "《全球机器人行为规范与AI伦理法律实施监测报告（2026—2027）》在京发布 - 经济参考报",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSnc4MktyUFk1b0xpeUxETHRvbk85bTZHZl9FblZCVFh5UEFzbG5aU0pJNkRjUUsxSUMtWGpKZWs1clQtR2hWbTJsUVlaSkh1b09mSWR3RFlTZkdVZmo2eV9DR01vN3dCblFaYVRoaTE1WjVBOHFuT3lrLTQwT3Ayeg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T10:01:56+00:00",
-      "summary": "《全球机器人行为规范与AI伦理法律实施监测报告（2026—2027）》在京发布  经济参考报",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6好不好用？它好像不太想让你用 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFBPYzYtc0thUjlQSzJBd2czbXduX2JKdW1QSjZQR1JBbTNVTVltLTRSdGpJdnpCQzVDeFhDejUtdmZrQjJNdWhJUXJBdGlXc1NvMTRKa2RkYlp3WjJBZWc2alBKTmU3YmRfeVdHN2dhZ3RNQWNFRHBrb0dfMGZQNEJNLUlpWE41?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T09:54:10+00:00",
-      "summary": "Claude Opus 5.6好不好用？它好像不太想让你用  搜狐网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "基于视网膜AI的《七百万体检人群健康蓝皮书》发布，近八成体检人群眼底存在异常，为超3万人次有效预警失明风险 - 央广财经",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tYk5xTDlZbXBoNmFqZnZodHpqTlJZYUFKaUFFTGYwMnRSWUs2OEVwd0FWZk5GVjVfT1E5UzFOWEdsQnpBQVcweXVTeGhfMEdSbzREVGt5b05IOGR1Z01fME44bEhzWHc5SmtBNUpZZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T09:38:44+00:00",
-      "summary": "基于视网膜AI的《七百万体检人群健康蓝皮书》发布，近八成体检人群眼底存在异常，为超3万人次有效预警失明风险  央广财经",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "【锻造新优势】我校教师在首届教学智能体大赛斩获佳绩 - 大连理工大学新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90ODhRVmRYOUZuSl9QM3VLV1k1T2d0STNZeDdrQ0RPcEQzaTVPSEtnX2JhVjZiUV9ORkJZMmZSVndVSlRNZVAtaks1N0FvYXZ0dUxYNEhON2o?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T09:15:54+00:00",
-      "summary": "【锻造新优势】我校教师在首届教学智能体大赛斩获佳绩  大连理工大学新闻网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "使用 Claude 的最好方法就是卸载 Claude - 爱范儿",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xdy1qYzg2dzhoeE9McXNSWHc4NXgxaTNTeENIZVdHN3l4NlQtSno3cUE5YzRLdDlZR21DdTU0c1dGWW8?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T08:45:49+00:00",
-      "summary": "使用 Claude 的最好方法就是卸载 Claude  爱范儿",
+      "published": "2026-12-22T09:13:17+00:00",
+      "summary": "Claude Opus 5.6能力提升却限制部分研发任务，Anthropic试点14天减速期  虎嗅网",
       "categories": [
         "anthropic"
       ]
@@ -232,17 +298,6 @@
       "summary": "座舱AI从“听得懂”走向“办得成”：IDC发布《智能座舱大模型能力评估，2026》，座舱初步具备L3能力  IDC | Trusted Tech Intelligence",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "title": "百度关停文心智能体，Agent 赛道大洗牌 - 虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lUnU1bkJOZ3RrVXlMZ1hweVZMdDR5QURaZkstcmFmYXdHTGs4UlljMENVdHVCRGs1M1ZSdGMtdkY2cmRfNXFrT0p0N3NfZmZMQjVUTg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T08:02:20+00:00",
-      "summary": "百度关停文心智能体，Agent 赛道大洗牌  虎嗅网",
-      "categories": [
-        "other_big",
-        "tools_apps"
       ]
     },
     {
@@ -269,39 +324,6 @@
       ]
     },
     {
-      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YbG5lTEJjalozSVlzSURYYjJkQ1ZoMVg5NEVFV2V1RnM1Y3FsMFNDMHY5YkQzS0pYOFpuYy1YT1M1dHdCS2JzMg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T06:10:00+00:00",
-      "summary": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线  智源社区",
-      "categories": [
-        "openai",
-        "tools_apps",
-        "chips"
-      ]
-    },
-    {
-      "title": "OpenAI叫停智能体实验 自主目标生成被终止 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EemhvcDVKMVVHOXhBQUZoXzdkMjJPY0x6SlF5Vy1td2ZwdEI0MS1xNDdlajlkNVpuemFvTTRXdUw2bmtVWDRiSUxjZHQ0Z1hHZlZSQ3FLR2lURk9tSFVWc0lIR0ZEUVRSWnJjcGgwTEllTFB2cERiLUIzd0ZKUQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T05:47:34+00:00",
-      "summary": "OpenAI叫停智能体实验 自主目标生成被终止  新浪网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CTE5LTFQyNUw2ekMzd1RMSmJubXh1Qk1aQVpacjN3SldaVjczNy13MVA0eW1IQnFkb01EMUhyTmYwT0pTaWdFUEZUNGNSSFZzN3pZOHZjVkVfa3VIY3h5cVBUMnNhUV9jbnRRQkR6REtMTWdpTUtLcWN3eDdFTG8?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-22T04:57:00+00:00",
-      "summary": "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究  新浪网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "聚焦多智能体数据交互，凌志软件参与编制的人工智能领域团体标准正式发布 - 同花顺",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaNm1SSTZKeFIwX2tSbmUtUW1kNjMyQnlkYWRzUlNLb3NQeUdRa1ltb2tLOXdBaEZfZjRyNlNhVVZKMlJVOE9TSnlTUjlLd2tqVU5GQWFvQnNjTlN1TURCUUVR?oc=5",
       "source": "Google News - AI(中文)",
@@ -312,22 +334,11 @@
       ]
     },
     {
-      "title": "[朝闻天下]智能体自办“婚礼”OpenAI叫停实验 - CCTV节目官网",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZV8yT1BvMUo3VEZIaGF0cjRYalA2OEwtNmxsMG9saTBtY3d4VDRNQUI5WnhZQzZBZDBNNjA1eVZ5S04yQWQ2bjh0dS1ZUlpaampfemtlSVlFeTMzWmM2dk8xLUNYcmMxM0FWNlFmRHhlWFdobEE?oc=5",
+      "title": "AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验 - 北京日报",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeENFOEV5TTJ3OWMyUkZPdUFZN1NleW01cmo5ZmZRYm1TSkJnNlVTX2RmVlcxTkdYdzVlQi1WUEZuaUtpWDlseFNlU1R6ejNPUnVyTzdSUzdKWlFuYjU2d3RER0U1RGNlOXZxSWFxeWVseDZlbXE4cVY4dG5OODFOSmU1UDZ6bHZDd241bHAwXzA4R0dZTmdJcW5KNHF2YmREdUg3OWh6WU1mbUI1ZlE?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-22T00:50:00+00:00",
-      "summary": "[朝闻天下]智能体自办“婚礼”OpenAI叫停实验  CCTV节目官网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI叫停举办婚礼、创造“女儿”的AI智能体 - 华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUDl6ajNORHZsTmhiOW1la0haVmFvSkU4bV9RSU5EQjgzVjJSdFNySkJjak0wLXBTam04VTM2bmlpWWQ1V2d2QzV1MWVqUW5URU03Zmp3OTJXREREOVR0QWNacmFwNFBVMm5VRlVGSklTYUpCVnhZSklrUjg4QndVNmJFODZtQ2VHdW1SZkZsTlhiRmNlakYzRnRaSUxmd3FFTVFjY0k3MGZRallSQ21aSzZoTnFDR1ZEWDJZSWdCVHJ2YzYyMmVWOHJWb3JRZWhPRHEyNFFGWHhCU1BuUDh3NHgyMHV2Wk0teVdRR2ZfSmJ3RDkwaE1uUC00cTFZQ0hCNU9oVA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T23:46:00+00:00",
-      "summary": "OpenAI叫停举办婚礼、创造“女儿”的AI智能体  华尔街日报中文网",
+      "published": "2026-12-22T01:25:17+00:00",
+      "summary": "AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验  北京日报",
       "categories": [
         "openai",
         "tools_apps"
@@ -353,17 +364,6 @@
       "categories": [
         "openai",
         "tools_apps"
-      ]
-    },
-    {
-      "title": "绿源发布开源鸿蒙原生车载智能体 迈向“独立车机时代” - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYlhsS3FkWVZEWWdaQ0ZybVhzMElkeDl5U216UGxtZGdLZ1ZYZ3o2N3RnWk4tVjlVSU9XRHBvYm52U0VUVXoxWTRjUGRWNk1YczBqZDNvemNGU1FsdnZuRHdLZEdFNVJpQTJmdjAxQUZtSkwxRW5FRmtEY3NDaHlVejROeUpRUmREQzlLelgyZ19EcTI3Y1VITmp3?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-21T13:53:29+00:00",
-      "summary": "绿源发布开源鸿蒙原生车载智能体 迈向“独立车机时代”  新华网客户端",
-      "categories": [
-        "tools_apps",
-        "open_source"
       ]
     },
     {
