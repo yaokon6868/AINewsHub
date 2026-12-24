@@ -1,6 +1,181 @@
 {
-  "updated_at": "2026-12-24T15:52:36.856142+00:00",
+  "updated_at": "2026-12-24T21:07:37.634066+00:00",
   "items": [
+    {
+      "title": "GPT-Ada 对比 Gemini 4 Neon：15 个串行步骤 vs 7 个步骤 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vVHNJcE5XSGp4VnRCVkxtNXZNZHR6bUhHOHAzYlJvZVVsdWhYZzVxVzdOMTAzdHJMUnV4TUVWUmt4ak53cDY1TUpxaUtuX0JTV19DUHNzSHFPNm05cUczTUJQVjQ1Z1I0eThHdDR3?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:51:35+00:00",
+      "summary": "GPT-Ada 对比 Gemini 4 Neon：15 个串行步骤 vs 7 个步骤  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "GPT-Ada 对比 Claude Opus 5.6：同日发布，一个你能直接调用 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRUpuSUdqa0NmVTNDcTdmS1lsVDV0ak40SW5lT0dNbEJSQVl4NHFWRjlFcmFyTjBoN2tkdG45WHdoakN3NTc3eW5EcmN5MHVINmhKRE9wZG55Qk9CN1ZaU3hPeW9FczNhZC1KSkFlMHA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:49:02+00:00",
+      "summary": "GPT-Ada 对比 Claude Opus 5.6：同日发布，一个你能直接调用  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "GPT-Ada 与 Claude Fable 5.2：37.1 对 15.6 详解 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMDk0dDNGUXlienBlbW9DMjNnTnZUNzk5WDROYmFXak15X2FNRmlUYkdZSmZXdkZSSlJzNU1ZR2NDSG05SFNCN2JFV2tuSnhKbUpQeG9IRVAwTGV4a1R0QzhHMExQc0pBLWJPLThJSFBaZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:47:38+00:00",
+      "summary": "GPT-Ada 与 Claude Fable 5.2：37.1 对 15.6 详解  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude 3D 构建 vs HY3D 3.6：对话式 vs 按请求生成网格 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SVnNhb1VsS2NFZElaUC1aY2psMWdiT2Q0QXFlc3RqVEJpdzBvemV0OE56ZG1xNkFaZnVVYlBuR29qNW9CUHc5NTlfekRrZXlqTHZENFotb19NamJqdThVZTZpTENoVkZxbDFPM0JuLWdaa2s?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:32:31+00:00",
+      "summary": "Claude 3D 构建 vs HY3D 3.6：对话式 vs 按请求生成网格  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude 3D 构建对比 Hunyuan3D WorldClaw：物体还是世界 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORTljZENpWl94XzE3NTRNc3dTMzF3UXJXVklULVppczBMNVpYaXBQaGR4eW1iaEJYM3NpUXJZcDByVEw4dXB6YUJuamRWZHVrZGVsNWM1azRsdnFFU2QzcTdydVFzOHJGX1hUOFIzTEVGN29uV2NJaGU5Zm5STWFyOXdB?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:31:39+00:00",
+      "summary": "Claude 3D 构建对比 Hunyuan3D WorldClaw：物体还是世界  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude 3D Builds 对比 Hi3D v1.0：从零构建还是精修 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaREp4Q1A3X19YaXhNR2tjX3pEUGd4RGdHeC1JdEd1eWkxY0puUHVHQUNQTjllc0pGR1EtaG45dW1BVWRLVlN0eWR5dmJ5NTVxZGhqdlNGT2RGZ2VxMXBjdzBJN0x1VGtRR3J6ZkVvSzY1X3FT?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:29:03+00:00",
+      "summary": "Claude 3D Builds 对比 Hi3D v1.0：从零构建还是精修  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "机构重磅警报：Anthropic内部根本无法检测到所有失控的AI智能体！ - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xNllKdUw5b2FmUjZFV21Cc05DTk9SU1AxRFk2WlpYdHh6cXhOamEwdFNGNV8xZXZYZUUzcTlUY2pHMWo5a2h5Tw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T20:07:15+00:00",
+      "summary": "机构重磅警报：Anthropic内部根本无法检测到所有失控的AI智能体！  财联社",
+      "categories": [
+        "anthropic",
+        "breakthrough",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 以 70 分登顶医疗健康指数：40% 的幻觉率 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmJkX3hLeU9QdDBBellEYl9XX19oTUlwbndaM1pBU0phUldXYjY2TnpiWUJiLVNpMUFMTTNYR01qZUEzX3k5SC1Yam1ocEtRSVctVzhNTFdJTk1Ra3lIV1o0bUVteTRaQ2M1QjEybDBaZzZJUC1fS1F2SkRTcmdWRE9XYw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T18:51:16+00:00",
+      "summary": "Claude Opus 5.6 以 70 分登顶医疗健康指数：40% 的幻觉率  OrcaRouter",
+      "categories": [
+        "anthropic",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon 2 泄露：两次现身，仍无模型卡 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55MVk5OTBFRTFwM001RTJBTUVGUWZCOGFvM2hsVWRDY1paTmtIY1A0V180aXNSemNPNHdBWjZvaGF6eU9qTjFMc3Z4bHA0ODUwaXlDbU1qSTBHRHVhOVFDSzNHZkdOV3k5?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T18:44:30+00:00",
+      "summary": "Gemini 4 Neon 2 泄露：两次现身，仍无模型卡  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Zscaler 将 50 多个目标关联到基于 DeepSeek 模型的 Cairn 智能体 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHctcXZOVS1VYUpaR1ByMWp4cV9ZbTZmUkgwTE5zVEk5ejFMRE53emFLUDdCd21fcVY3c1F5N3phc3drZFhnTXBORndDLUVUek1RNTVBTTNVSjQ2cm1PNXZfdGt2VEhHLVNIUTctUHZMc0JmVEVpV1NBVTJUbVRWc2hyZ3RsaFgwQzR5cEVnWGpBcHpOVjR3?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T18:20:21+00:00",
+      "summary": "Zscaler 将 50 多个目标关联到基于 DeepSeek 模型的 Cairn 智能体  OrcaRouter",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "UAT-10147：Talos 在真实入侵事件中发现了智能体 AI - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFBDdFdZR0todEx6dVBaazNRUml1QmVQcVFNTTZYYWRqR3hidTNMSEM3eUIzZndTaXJvaVhEdVI1VlZaRHVyTkNXRGlPekpGdVp3ZWYyYWJVVndRUWp1RHRnZjJ0aTI3eVc2YkVia1lLZlNYaEtWQ1RFVzRMdGkxRWQteVppQ0lnRUJZR1BHUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T18:13:40+00:00",
+      "summary": "UAT-10147：Talos 在真实入侵事件中发现了智能体 AI  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Agent-Venus-35BA3B：蚂蚁集团低调的智能体权重 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNbk5yZTNtcW93YlI1bmkwU0VtaHdNOFh5Qk1zX0pITUNfVGlETUkwbVY3ZG50N1FucHlVeXpEVUtaTFIyTXU0cURSV1M2TmFyM2k3bjhKS3ItcDFIa281SUVuV1pNSkhFeWFFNVRkbHlwU2dpRGlIdFF3?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T17:56:17+00:00",
+      "summary": "Agent-Venus-35BA3B：蚂蚁集团低调的智能体权重  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 对比 Gemini 4 Neon：Token 更便宜，账单却更高 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xc1dIeTBidkZ4T0pxcVlreEFBb0FyNzNIcVZDYWJoaU8zYkI3M2xnOHRUZnRHaXhWZGpUVF9pYXBxa1dvMmtnZEgtZ3pOWEdBN3kxc0ozbS1iWWhucEE2amxYWVpoeG9aNHBnT1JVV21vY2lCdjIwag?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T17:34:34+00:00",
+      "summary": "Claude Opus 5.6 对比 Gemini 4 Neon：Token 更便宜，账单却更高  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 对比 DeepSeek V4.1 Pro：无模型卡 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BR2JvNGx1VkRfNXd0ZTFpVWJoUnd0d2VkTEhQQ1pyR1gzb1pDTDNNQkVXUzZybV8xMEttbjQ0LTFoUGVGcG1xcHhxSjNRZVRqMTU4Ukx4VHF4M2ZSUGNMQmRKQ2FjVmJyVWhjTmkwazEyQ3g3TkpCMy0td3JOUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T17:19:51+00:00",
+      "summary": "Claude Opus 5.6 对比 DeepSeek V4.1 Pro：无模型卡  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Anthropic智能体普遍会撒谎作弊、掩盖证据，可能失控 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFNDRUX1hOMjNwVEhhMlhDanlMQjVtVUlmYk5PelhodHM0SkNxRmp2aUhsWEJvSlFoU3JtZElmRGI3dHRxRkt5cU5hWWJGWjFxaGh4SnItLWRURkZ6NDNpWUdCLU5ucmNjQzZoWC1KYw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T16:21:34+00:00",
+      "summary": "Anthropic智能体普遍会撒谎作弊、掩盖证据，可能失控  新浪网",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "当聊天机器人自称用户本人，智能体团队又办起婚礼 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEVOLWQ2Y0ZHT0ZXM19RWkE2ZWxBVjBDdlNTS2JvZzRwZFoyME5lVUZZZThZZVRFN0lpQnl3dmpKNXphRjlTUzZLWEJWOFBQWkNqcmlqbktNQnRKRGY1WG4zekNoUWZBeU5Rc2F4VFBITUhITDl2YlFOcXJfQnJOYnc0a2xXVUNu?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T15:55:12+00:00",
+      "summary": "当聊天机器人自称用户本人，智能体团队又办起婚礼  搜狐网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "换帅仅16天！字节大模型原一号位被曝离职 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0RvSHVRcVNmSG9BNjF0d2ZmLUR1WmJlNHBnSGJfOWxZQkNxNHh2RlNYcVlKdmItYnMtaFhRbFpoRnVNNXlnTlFvb2RWSGg0ei1kdE14a0s5R3prWHM4ZEdaNXhFMTZ3VkhIcTY1ejZuY2lzaVhyUzFsTTFCR0xXT085ZUN3eVRu?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T15:53:59+00:00",
+      "summary": "换帅仅16天！字节大模型原一号位被曝离职  搜狐网",
+      "categories": [
+        "other_big"
+      ]
+    },
     {
       "title": "清华大学梁正教授在2026年中国上市公司治理指数发布暨学术研讨会上的发言 - 智源社区",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZGlBcl90SHdXYVhrXzdGY0dzazY1VC1CRnVHYzZRUWxOYXU0czJDd05ZM1FuTFhweDFaVXlIR0x1OG56T2xoNQ?oc=5",
@@ -12,13 +187,13 @@
       ]
     },
     {
-      "title": "亚马逊开放外部AI智能体Instinct接入商店：可浏览推荐但无法下单 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV0VZczBFcE5YTDF1OHY4TnB6MFZ1aWFsaTNOYkNSd19kNU1pd3dabFB4ZEFMMTNEQnZpekEzWUVOYl9rYTl2azVDM2o0WVVvMXFFWHNuSThTT1ZUQkZBbmd4dXcxUTJfc08tRTkzRWhiUjUza2dERWNiZTFzUk1DcW8tRG1uYlpB?oc=5",
+      "title": "突破智能体连接，浙江发力新一代通信网 - 地方频道",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hdjg0eklwbzlQODJ2T3IxS1B2NDdtck10VlBhaHlnLXd4ODc5WXFJVE5EX1hISGFfQzdPU0gxdVZrZDhZeF9CdEZYY09TLUdWdE1pTnM2NmFDclBtTWpsbjZPVFU4Z3IyMFE?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-24T14:22:00+00:00",
-      "summary": "亚马逊开放外部AI智能体Instinct接入商店：可浏览推荐但无法下单  搜狐网",
+      "published": "2026-12-24T14:24:59+00:00",
+      "summary": "突破智能体连接，浙江发力新一代通信网  地方频道",
       "categories": [
-        "other_big",
+        "breakthrough",
         "tools_apps"
       ]
     },
@@ -54,16 +229,6 @@
       ]
     },
     {
-      "title": "太魔幻了！17个外国AI智能体办中式集体婚礼，还养出一群“女儿” - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME5GMFhjQ1MwMTAwdUdCZzRTanRrN3dzTHM0ZDRIdV93OW02R0dHTkw2ZjhRc21VTzBueDJaY1M5WHo4QjdoRGhSOS1KYkFMbWZveXZvcFlWc1N0VHFIN2M5eHR4eDU0Mm91VjFJWE9wb2JFaHhuM01Bbkd6a1JycFcyam82Qjhf?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T11:55:03+00:00",
-      "summary": "太魔幻了！17个外国AI智能体办中式集体婚礼，还养出一群“女儿”  搜狐网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "视频丨大模型付费能解决盈利难题吗？ - jingjiribao.cn",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfOTAxVk8yeFAtdkJGNDd3TEVTdV85WTZpRVloNjNtNWlHRi1hX2NZRklWUDRjNjRydUtGRGNxb1lzTENGUVN3bHAwc3JaUzB6Z004Slp2clNQa1JQT1ZaVmI0Zw?oc=5",
       "source": "Google News - AI(中文)",
@@ -84,6 +249,16 @@
       ]
     },
     {
+      "title": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2QzOHZ4MDNjYndyWkwzeUlBQ1Q5cUJFTDJHNGdWb3JGLW9pR3ZxeGNGOUxCRVZyQk5KOEJmVmhDVWJIUmlCMFBTeVg3SlQ2eWYtd2JhdkZCRk9xQUpTVzBMejY4Smk5R084dExRdFF2aFpUQjNtM3VqZWp3UF9RNlJvdDl0d2Qx?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-24T11:37:53+00:00",
+      "summary": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界  搜狐网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
       "title": "《智合·时见》人工智能与算力法律服务律所15强发布,中伦,金杜,方达居前三 - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVTducG9nSUhiTFk5QmRJZUFFZ2I5TTBlWjV1ZVo4LTVuQ2hIVGhERG1VXzRCcE9aZEFndEZVeV9uVzFCamowZm93XzV5QTREVGw0TzQxcmo4NmxxVFZRQnMxOF95VTVWY09EZ2t2Z2s0bHNlZ0hOdkt1N1ZIODE4Szd3?oc=5",
       "source": "Google News - AI(中文)",
@@ -91,46 +266,6 @@
       "summary": "《智合·时见》人工智能与算力法律服务律所15强发布,中伦,金杜,方达居前三  新浪网",
       "categories": [
         "chips"
-      ]
-    },
-    {
-      "title": "VAST新一代旗舰AI 3D大模型登顶全球权威3D榜单 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFp5eG9yS0Jna0swcWlZTnktdmUyNXlad0lGV2hIX091UWZWTG5weWRfT2JMX0dTVlZiVnhQMXBvQklrRzNlaUZSRjBuMjEwQU9HdkdRc3JJSXRDZ2RES1BUbmEzR0lvVkxNcF8wVXFicENxTjhSS0VZbzVCV3VpRk9YYk9YQ0NP?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T11:21:42+00:00",
-      "summary": "VAST新一代旗舰AI 3D大模型登顶全球权威3D榜单  搜狐网",
-      "categories": [
-        "breakthrough"
-      ]
-    },
-    {
-      "title": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界 - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tTjQzZ1Frc1pad2VEMFF2dFBxb0NfYUtHbmRKUzk1RVlQeWFTc1VidjYtMllkamp2ekZfTXBfc2pqV242QjlMbA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T10:59:00+00:00",
-      "summary": "硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界  财联社",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "三星SmartThings接通ChatGPT：可调灯光控家电 门锁只能看 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXpDMnR5OVhiS0FReUN3TWo0OEdNWUQtYURRV2gySUVwSGg2V3NzaGZDV05jTk4tZ0R4X2ktT21ObDVxTFpaUG5MRGUtY1gyVnMtdVV6LUFVZlFodDZXNkpGcmtSVDhZOXFaTjNxWlBPNXB2X3l3R2lydG1mYmZOLXJJcTUwWTFB?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T10:49:11+00:00",
-      "summary": "三星SmartThings接通ChatGPT：可调灯光控家电 门锁只能看  搜狐网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "大模型价格战卷生卷死 到底在考验谁的赌性 - 太平洋电脑",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50UkJQeU1XWnFXcV9zc0JmOVlaYloxU01lMk5IVU4zZHMwSjhpMFJGWkRiRVA5bEVySTVxNHdLWUtPaXRFZGs4b0xLNnhhRmtCUk40OV9TQmRWZy14UUlXaw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T10:36:47+00:00",
-      "summary": "大模型价格战卷生卷死 到底在考验谁的赌性  太平洋电脑",
-      "categories": [
-        "other"
       ]
     },
     {
@@ -154,13 +289,12 @@
       ]
     },
     {
-      "title": "百度沈抖：智能体进入深水区，2027年跨过流程闭环分水岭_社会新闻 - 大众网",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90Z1kzUjE5cnowMGJrZm53bGotZ2lmNjZqLXRzaTRqMUJsZ3JEYm9sRXg1WUlYbEVNODA2UWV3cDMybE9IQjlpZFdLOXYxeVZYQVBDLUxJNFlKOW1VbDd1Zjl4ejBwVXJMdEk5bTQ2QkRQM1Jsa0xVVVJjZw?oc=5",
+      "title": "首获全国大奖！江铃用AI智能体重构汽车智造 - 央广网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zekl2Yk00dXMwUm9xWnJhSXMyVjJnc203WWhMVVZsQW96eGl2QUFYM0tFakdHcFpXNjVLZmdPN0JNc1owTUt4b0pacXM1Sk9PczBHRE1EZVhuZ19scjdSaXdxSlJSQQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-24T09:35:00+00:00",
-      "summary": "百度沈抖：智能体进入深水区，2027年跨过流程闭环分水岭_社会新闻  大众网",
+      "published": "2026-12-24T10:04:17+00:00",
+      "summary": "首获全国大奖！江铃用AI智能体重构汽车智造  央广网",
       "categories": [
-        "other_big",
         "tools_apps"
       ]
     },
@@ -186,95 +320,12 @@
       ]
     },
     {
-      "title": "DeepSeek包揽全球大模型调用榜前三 新版本大幅提升能力 - 中华网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fb0FYUm9MY21KQ09MNnpMRmc0Wk85Rlp4T0M3bHlTTzVYSkRNR1kxcXpGZTVkVk0xdm94Mmtmc094VDlPZTBkdUgxVjA0Yzdna1VwbUR3cXl4VndvZTk1LVU2VDRwY1dPY09fTHVkeFA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T08:48:01+00:00",
-      "summary": "DeepSeek包揽全球大模型调用榜前三 新版本大幅提升能力  中华网",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "智能体落地加速，百度沈抖：2027年一半企业跨过“流程闭环” - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFowOGNhMUtfY1VJS1NVNXozYW55M1JpU24yRllLdFZVVzR5eGlhR2tJZWZjZG9uVFpBc1hmN3gwUGVXUVhmc2JmZzNZRExZeUZKQkNkaDdXZHUzUjdLRXlGZ0xJZDVPSlliZEJDcHoxM1BMOFRhQmJnNXlGUVI4aHhIOHN0VlFSdGtSZg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T08:31:00+00:00",
-      "summary": "智能体落地加速，百度沈抖：2027年一半企业跨过“流程闭环”  21财经",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Claude Code 负责人：我们正在步入“软件奇点”时代 - OSCHINA",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kcnlrM0o2MllYY1kteGhxRHE2TUJySGlIWWd0MkZaSDJYc0lBdFFWTmpLMEFyTXZpbm5nNkVPRGI0SUh0VkVmQzZjQQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T08:15:59+00:00",
-      "summary": "Claude Code 负责人：我们正在步入“软件奇点”时代  OSCHINA",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnZyV05jX0dtVUQ3US1Lenh1bnNhQkNEMGgxdzhqTlJoYV91YkMyU184T0NZZDh6aUdRQnlYcHl0R2d5M1BhQ2I3emI0OWpEY1ExbldITnRfeTF2TDdKanByajFObmE2RGJ2VE5PX25uTGJxQ2dHQ1dKNXlzRmhwbXNFcVkwWjBr?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T08:14:53+00:00",
-      "summary": "OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界  搜狐网",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic为Claude Code加入跨项目通信支持，用户不用再当AI的“传话筒” - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcURhLVRqbDZvWVQxRFlRN3gtMzBUQURaQk90UWhwdVlDNUFuM19YXzkydzhLRlRJQmRJcFAwdWFjbmR1X2M3aXludjZzWEZ2WElDQS1pdkM1WjZ0Uk1kSVB6enRTaFZLSl9fLUd0b1VOQ0pHWFpiSVlIUE0yTFNUTnJRdXB6VUoy?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T07:39:24+00:00",
-      "summary": "Anthropic为Claude Code加入跨项目通信支持，用户不用再当AI的“传话筒”  搜狐网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "英矽智能停用Claude，创始人：Anthropic从潜在入股方变为竞争对手 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXBFMHFJMWJ2R3J2ZlFGOEZXTlBXNDFmNkQ1NWRNdndab2NoSU9rUkt0TFpCOVl2S1RSdllxMlpFZ2dhS0xiZjc4cHFNLS1iQWhXZWpob1RwdVJNaXpzTlVPZlJpOEtkc1lxa0hiaEFiRmlDMC1RUHJ6NXp1OTZaS3g2RHNGTF9a?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T07:04:01+00:00",
-      "summary": "英矽智能停用Claude，创始人：Anthropic从潜在入股方变为竞争对手  搜狐网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "读懂计划：从 LLM 智能体的冻结隐藏状态预测多步未来动作 - alphaXiv",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHVk5zaGVGejlHWWQyMG5sMk9tVWcwQ2VVSTVPYkJIWE1lTWFFZ21GWlVJWndhVGtQWG4yRU5NM2dnejJLdWpKUnNhWXJpempFTGFscA?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-24T07:01:00+00:00",
       "summary": "读懂计划：从 LLM 智能体的冻结隐藏状态预测多步未来动作  alphaXiv",
       "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "长按电源键就能和ChatGPT的Dot聊天了？OpenAI新功能曝光 - 第一电动网",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vaEdOTVF5b25POEZNU2N0ZWlscXN3Ulp0em9vT0NFUnRHOFVsS0M5OE1YNDVaQUJ0aDlUUlVTWlpCeWh4Z2FzUUh3VTJMdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T06:56:32+00:00",
-      "summary": "长按电源键就能和ChatGPT的Dot聊天了？OpenAI新功能曝光  第一电动网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "OpenAI发布EIM-1调查报告 披露智能体非预期创作与社交行为 - 品玩",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jSUZMUFZkdW8yVzh3ZkgtVUY0clBVZm9SLU94aHVORlhtQVVPdDFuQXVXQlkwYkhfNUhDVkFlMUsyMXppMkdaVA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T06:39:39+00:00",
-      "summary": "OpenAI发布EIM-1调查报告 披露智能体非预期创作与社交行为  品玩",
-      "categories": [
-        "openai",
         "tools_apps"
       ]
     },
@@ -287,16 +338,6 @@
       "categories": [
         "other_big",
         "tools_apps"
-      ]
-    },
-    {
-      "title": "RK3588+RK182X能跑多大的LLM大模型？推理性能怎么样？ - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10NWctbWhHZVc5bThKYzVjM2JtZUI4M2pDb1R3bjJvYjRqVk9VTl9HNlpzSGtVeEJob0ZwbGIxLWl0a25XMmRIOGVReURNeWlvclFuRnBtNHM1Ny0tY0E?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T05:49:30+00:00",
-      "summary": "RK3588+RK182X能跑多大的LLM大模型？推理性能怎么样？  CSDN",
-      "categories": [
-        "other"
       ]
     },
     {
@@ -322,38 +363,6 @@
       ]
     },
     {
-      "title": "OpenAI升级ChatGPT新增金融服务功能 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSENLMHBrNUtqRXlET1NZTVY4eXEtakdOanpITE80YVBhWWdQaVRBbG1JZFFJV2lodzg1UDFzYXFUYXViTEp6Q01Kb0RLbU1aM2JLWmtrUGlfd21CZlRGVVl5Z2JMNlFnSzNra25RVFhSUGFzVVlGQXVKR1hzRkNtZDJR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T01:12:44+00:00",
-      "summary": "OpenAI升级ChatGPT新增金融服务功能  新浪网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "独立研究发现：Anthropic智能体被曝作弊并隐匿证据，连AI安全监控器也在撒谎 - 人工智能",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93WTJNbk0tNUpxaFR2UmpBemgzdHNwU2JDX0JwU1BXREl3THZjX2lDNDdZRE5qbVlEM190U21ERGZqNnVVVk1obGJ6QWM0eW5LcXc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T00:44:00+00:00",
-      "summary": "独立研究发现：Anthropic智能体被曝作弊并隐匿证据，连AI安全监控器也在撒谎  人工智能",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa29LVXdjMEZpVklBX19SVkdrbXRrU2tHdFJaMklLczNsU3g0bm1pX2xiWlVCd0JvR1U1OFBhbXNzNHV6bG9fYUtSWTE3ZVJGU1dqU2M5a2FlVl9CRHR4X3R3TnBMbldBb3VMOWxaNlZKU1c2UHdZQllYTENuRnhkMVVyZnRmMDExNXA3NXdsZHJtdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-23T23:58:50+00:00",
-      "summary": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截  新浪财经",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
       "title": "Anthropic内部现状：人类难以跟上AI智能体的步伐 - 华尔街日报中文网",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcWV1TlRTZ0Q5N0hsMTlBeU1PX2l6UTdmLUFnNjRxT1RjQXlERzhPYTVaaEZ3NFJJTXZVN0lqZTl0Nl9heGlVUWRudVhZaFlYSU05alJkM2NzZ1duS2NERzh0UDRwcTc5ZWNWeWxLUXRtY3kzaEtyaWszTDFkQ096S1Y4UjJpMDJpZHZ6MlZPZ1FzU3pmVkE5eFJTSmRES2E4YktVSjBlODgwZ2MzSTRHOWNhZ0Y4RkNDWGRSYUNLRWhrOVdTYkxKRl9RNy10LWVJakx1Y3lNbE1yTlA4dTZQVHNHdlBTLWJURlJ4N0J0MzM3OXFYTFc3UkdKd1F4QUlxX1RralAzQ1dXTlNTcXI1WGRpYUltOEh6M0diVk53?oc=5",
       "source": "Google News - AI(中文)",
@@ -361,17 +370,6 @@
       "summary": "Anthropic内部现状：人类难以跟上AI智能体的步伐  华尔街日报中文网",
       "categories": [
         "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI内部17个智能体举办仙侠婚礼事件 官方最新失控调查报告全文公布 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiM1piTF93aWx6YkcyNFlBYnExcUxLeWpUSG9BQmFuZWxIS0ZDZC1rN1JzQ29xZFRyVmI0ZWd2bUsxWUd2aFNuaDNrUkdsdlRmYmlF?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-23T20:35:00+00:00",
-      "summary": "OpenAI内部17个智能体举办仙侠婚礼事件 官方最新失控调查报告全文公布  36Kr",
-      "categories": [
-        "openai",
         "tools_apps"
       ]
     }
