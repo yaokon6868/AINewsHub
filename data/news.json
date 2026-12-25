@@ -1,53 +1,279 @@
 {
-  "updated_at": "2026-12-25T08:44:14.414958+00:00",
+  "updated_at": "2026-12-25T16:19:50.866764+00:00",
   "items": [
     {
-      "title": "龙坤智慧：私有化部署运维大模型智能体的落地路径 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmVkLXN5STg0S3U5RjlsWXRDQ2VCNzluWmNQZVRGMGhxWWp5SmtwNEszcUtydTdQTTZpQmFUemRKZklObFJ2eUdFWnVUcWhsMy1Pb2w2TDlGcnY2Tkg4WUsyUXNvY3NDb2tTeENnaVRmUVlLLXFZY1JCODVxTFI5V3lhVXY0MlZ5UW9iZg?oc=5",
+      "title": "浙商期货发布自研智能体TradeMate 以数智化产品矩阵服务实体经济 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSU9WMUVKSlQ4NjVfTmVVUllTYjZYaGZaNjFYa3RBTEpLVFBqWmFSaGgyN0FDWmF5VmZ5ajh3WU1pUENHVnZxTDlGdWJEcWFqU1BYLVhrcVNQYnJPWTRBVGdVUEsySkR3ZEpjLUFVT3VFbnZ6RGNPSFVBVkZiUlRwcjZGRmdxRWVUU21WWg?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T08:33:29+00:00",
-      "summary": "龙坤智慧：私有化部署运维大模型智能体的落地路径  搜狐网",
+      "published": "2026-12-25T15:56:00+00:00",
+      "summary": "浙商期货发布自研智能体TradeMate 以数智化产品矩阵服务实体经济  搜狐网",
       "categories": [
         "tools_apps"
       ]
     },
     {
-      "title": "DeepSeek Whale：Harness rc.2 是否预示着一场发布？ - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jYUk4LVFEYXVNMFd3QUZ2QlJWbHZyR1M4dVlMVkpPSmpyLVF5OU5UWDF0RGlKdTJONXd1d05abFN6QXdHeUpEZlRwcXQtQmNPUXU3aE1qcHJWQ1cxVjlLbTZjQ0E3LWpLU09xaFdjME1LTlBoTWZj?oc=5",
+      "title": "AI原生成为企业级人工智能落地重要演进方向 预计2027年智能体普及率将达70% - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMmItZHg1OVpnTkhqMEFZeUR1ZXZFdTdxM1g2T0hTWDkxX3h5R2R5UXVYQndoSEhfUHpoSWVnN3BsOHk3TU1KNGZVYXlCQUlxRzhKOWFxLW11SkxGcGt0R1ZUaXIwNjlKWjVpNzdmZGl0Sk5NUFlFNlIwU1ZyakROOGFR?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T08:07:25+00:00",
-      "summary": "DeepSeek Whale：Harness rc.2 是否预示着一场发布？  OrcaRouter",
+      "published": "2026-12-25T15:48:00+00:00",
+      "summary": "AI原生成为企业级人工智能落地重要演进方向 预计2027年智能体普及率将达70%  新浪网",
       "categories": [
-        "other_big"
+        "tools_apps"
       ]
     },
     {
-      "title": "产业焦点 | 芯片设计变局，大模型强势冲击EDA厂商壁垒 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTndCRWtfNlBpbDRsQlh2bmZJcUdod0xYMUY1NnFWcmtwZlR1Yy1HSk1MRGhnNGRZbElnMGMtc3dKWmZyM0RnSGM1TUtIaGxSd1lVZTB0NXF1SVVHYWFPOWFFNGdXYzBmcjZ6RVFxT2V2bGJUc09WR19PZlgwQXVFZ2RoS0NPTHZ2?oc=5",
+      "title": "Ling-3.3-flash 对比 Claude Haiku 5.5：大规模场景下谁更胜一筹 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15UWpsWHlrNTJaODhOYTF1UmktSnYzdHM1eGVvaWN0WTVoZ1JzQVpwMmtyWGhCbS1mclYxdW9MSnNKYWhTZURlYUlsV3ZIRlRneDM1alZqRXlTOUpiR2FTLVZGLW1yM2NMUzdJTjYxTnVRODhvWmw3a25xQQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:47:07+00:00",
-      "summary": "产业焦点 | 芯片设计变局，大模型强势冲击EDA厂商壁垒  搜狐网",
+      "published": "2026-12-25T15:41:44+00:00",
+      "summary": "Ling-3.3-flash 对比 Claude Haiku 5.5：大规模场景下谁更胜一筹  OrcaRouter",
       "categories": [
-        "chips"
+        "anthropic"
       ]
     },
     {
-      "title": "突破智能体连接浙江移动着力打造新一代通信网 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTdwejZETEhpX3dCb21kRE1GY05Ic0lpazMzYm1qa2xPQlBiajZBNldfblo1MHVEQ2tqandtTHVhdTlVc0FPejBldGlQbUdKZWF3eVo5dkhBM3ZjSThiQ0dMMTRKNWctdGtQakdXR1JtWEQ2cVJYMndsV3dsVlRQZlpCSnZGMk9Pa1hHTw?oc=5",
+      "title": "从图灵之问到ChatGPT AI诞生记5分钟看懂 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3pxZVJZbUhrQm5ZZ2JzY0ltM0lndm5ubVQ4Mk9uaVBMU3dQczE1S0FDcHdMY01MZXZ0cTRKUXI3UGFYcE5PM3psa0hwMTdCbGdrSXZaVFBGT043YWM2R2ZEbUFJRTR2Q2l3OFB5V1dIVFl0dDVRakJmZV9nQVVubQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:46:00+00:00",
-      "summary": "突破智能体连接浙江移动着力打造新一代通信网  搜狐网",
+      "published": "2026-12-25T15:20:13+00:00",
+      "summary": "从图灵之问到ChatGPT AI诞生记5分钟看懂  新浪网",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "魏凯：所有互联网服务，都需要向Agent优化 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WT0VEcGY2RXlTSEJPTC02MXFadWZQYzUtektRRTByTEd0WTQ4MUY5TWRjcjRRbk51Y2xZMUl5bUZTYndQazRrT3JrWXBVT2dLbWlUZ1RJcUVSUWl4MWtqRzVkMVFWUHUzc09pZEJMR3ktQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T15:08:00+00:00",
+      "summary": "魏凯：所有互联网服务，都需要向Agent优化  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "江西制造职业技术学院举办“教学智能体建设与应用”专题讲座 - 中国网海丝频道",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SRG5uWnVlWTdubXJubGVxampqWlk2aUtBd0hNSWVsNDJ4R1VWLTBNeDF2YjNBQ3VKSG5lR3ZwVjlhS0lfUUNwVXFfM3JieUQ5aDNGOUJNU1JPbUdkdDBkNEhYVlVlQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T14:07:00+00:00",
+      "summary": "江西制造职业技术学院举办“教学智能体建设与应用”专题讲座  中国网海丝频道",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "MySky-9B-v2：安静型 9B 全双工桌面智能体 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81N2xCUExTOTd4SnZoQU1IeFA2WFV6MWJrZDUwOUlhMlRHODVqb0lWVG5kTXNyMDBOR3VFMUpkaDg4QXRkTXlnZDcwSV8yZ0tUUGY4WEhCNjZ5aXZBWTJLVnVNQ2Y5SmFVUWN0RGd0dw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T13:31:47+00:00",
+      "summary": "MySky-9B-v2：安静型 9B 全双工桌面智能体  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "瑞晟智能正向端侧大模型与具身智能平台型企业升级 - 证券日报",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3aEtRN3NhNzRIWTl0ZFhkWHVHVU5xUUdmUU1DbjEybDhtbm0yM0Q0QURUS0E4SklkQk02aTdiSmVoMmhXRzVtS0xvd1ZhS3pZS29yeFJ6UExtaG5kRzIzSzFSR0VBZTVOUWdJMURqWWZvOGd5aXdxRg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T13:10:00+00:00",
+      "summary": "瑞晟智能正向端侧大模型与具身智能平台型企业升级  证券日报",
+      "categories": [
+        "local_model"
+      ]
+    },
+    {
+      "title": "Anthropic烧掉200万本书喂AI大模型 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Jak9mUWpWYzhNOEdWdkhfSzJPMUZ3eVg5NER5cVVfRUV3aXhMdzdqSzF4c3QxbDJ4T0pWT09UcVlsYkpXTzhMbE5zRklmMzdMLU1XLWhEVlBxVTdoWXQ5Q09oMFNoY0ZDdG4tSHNieklRWkU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T13:09:58+00:00",
+      "summary": "Anthropic烧掉200万本书喂AI大模型  新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Ling-3.3-flash 对比 Gemini 3.8 Flash：开放权重 vs 已弃用的 Flash - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGQmh4MVNhc25ZSWJaQzV4MlFIZDA4UHRSZms1dmt6MGZyUGs0Y0ZqaGw4VDFSUlBvdjJxaXFGNEk0b09iQjNCWlpiSlIxVU05OXhNYkVSS0U3SWtVX2staE5UdVdReVhNZUNiV0JXX3ZlZmI5VlFUYlBjOA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T13:01:21+00:00",
+      "summary": "Ling-3.3-flash 对比 Gemini 3.8 Flash：开放权重 vs 已弃用的 Flash  OrcaRouter",
+      "categories": [
+        "google",
+        "open_source"
+      ]
+    },
+    {
+      "title": "浙商期货发布首个行业智能体 董事长胡军：将向机器人演进 - 新京报",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKOE82UWQxMmphakNabEJ1M3dJcGdXOURaVThmWS1nNjRNRlEtMmRaLUxCZS1JS2hxWl9xdHZVMEVXQ1hnTHhFcktXNXM3M1Z4YzVrb0V1T3NKOXZGVS1PNmxwMlU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T12:33:00+00:00",
+      "summary": "浙商期货发布首个行业智能体 董事长胡军：将向机器人演进  新京报",
       "categories": [
         "breakthrough",
         "tools_apps"
       ]
     },
     {
-      "title": "50个智能体进入车间，制造业效率抬升 - 见道网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsajVtSC0ycVNwMlNycnlWc3NUa3hERzlqeUVZdnJWdUJ2Y1ZLelJRYjAwQUdJOFNjczBsSTlwbUYzc0ZwWHBVc2FyMEVIdWRtV0lKaQ?oc=5",
+      "title": "比亚迪推出迪迪虾AI智能体 实车体验智能化配置 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YakJTT3paZ1FvaGFLZDVwS21aZWUtTG9KTTFhbTFtT2dlaXJFR0l6TmdUd1VGM1dXYXdvcHlCVEYyelJONjlFeUdsNlFMbHd6RUlXQ1pQVXlCOVViNWRSZU00M2FNTkFKSEgtS0NGQzRadw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:37:00+00:00",
-      "summary": "50个智能体进入车间，制造业效率抬升  见道网",
+      "published": "2026-12-25T12:31:49+00:00",
+      "summary": "比亚迪推出迪迪虾AI智能体 实车体验智能化配置  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "蜜度三款智能体入选2026年度上海市中小企业“小快轻准”数智化产品公示名单 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VZGVISG5vcnFxNncyVVJiRWVESnRpbmQ1WmVoMTJaTkZxM2VqZGlUaWhVUXB2dHVEa3g3UmF0M01Bc0FVckgzRzVRZjA5YlRWOEFwd216Sk9tWk1TMmdBVTlYR3RHYVpaanhqLQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T12:24:23+00:00",
+      "summary": "蜜度三款智能体入选2026年度上海市中小企业“小快轻准”数智化产品公示名单  中华网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "亚马逊首次向AI智能体开放平台，与Instinct合作并洽谈Meta、OpenAI - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MN2dkMmJZUl9uTVNUYjJTdVBKZHptNGx5ZzZfUno3TTA1eTJGb19NZnJxdUZaMjRmV0NfR05vRTlTaVNwTjh4ZmFySEw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T12:22:14+00:00",
+      "summary": "亚马逊首次向AI智能体开放平台，与Instinct合作并洽谈Meta、OpenAI  凤凰网科技",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法” - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjE3ZkNyTTlBZEJiR1VnejFLN3dWc284XzFuYWlZNGFTckFGQUFqRUdxZk83NFgzcHNVRWFZR20yX3p1WklQV1N0bmdSTFJKNXlPR0Ryc2p1bTYtRDY3NzhSdFJHRk1pdlNCdUpDZ0NBbmdPMjRmeE1Kc0hibWgtTFpGWGk2amJxZHFOMQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T12:03:46+00:00",
+      "summary": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法”  搜狐网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "Claude Code项目能互发消息了：你问一句，它跑去要答案 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8welJDQ2xQay1rTVlDVzB0ZGdlb0hIbUZvSnlOMHQ2MjZMdjhXTHlQcHItZ1RHY1BDeFRVNVdIQU9QT25RUkg4SQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T11:50:00+00:00",
+      "summary": "Claude Code项目能互发消息了：你问一句，它跑去要答案  智源社区",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "重磅政策发布，财会行业进入“人工智能+”新时代 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWRXZXlOamtYVlZjNmRxZVQ4dzdnUEFuT2FZZ0dfYTRLMF82aEpUVTV5ZnA2YmdLWlc4OXgta1d2dU9Qb0dQRjR0c2xGYzlNZGVTTXZlOWhSeFRiNWpDUTNLc3VRT1BCUVB6akNfNFhSVFlONFpQM202LUdWRkdtVDhjQzV1a0RrZF9TQg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T11:36:54+00:00",
+      "summary": "重磅政策发布，财会行业进入“人工智能+”新时代  搜狐网",
+      "categories": [
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "亚马逊与AI智能体Instinct合作推荐商品 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFdHc0FmZTk3UzFDZVU4T3FaTFdOa2hmc0FmWnNsN0lsV2dZclZqUVJuOWo1QXpUaS1uUDdMa1F2VnNYbVlheGZFdWo4M3JFQWprdml3cVRnTWE1NGczblNOZHlBc2NZdndtd0lEeDhmVmtwUTM1RDJBTzZTVmZub1FQRi13aVZ1R1BDWA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T11:29:00+00:00",
+      "summary": "亚马逊与AI智能体Instinct合作推荐商品  搜狐网",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活 - 智东西",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41endOWUVqQWplMU1IS3RtMHZLN1VoUnZpcG10MnhGSlQyTUQ2cTJ3bGh4YkdzWnU0dGhkNDlGTGRKdWZtM3pHYg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T10:48:06+00:00",
+      "summary": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活  智东西",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "清华博士后用美国AI研究数学难题，转头就被OpenAI封号！为什么？ - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1JUM0J5ZXhsRHc0ZklxMTBFeVl4T1d1VHZnc1J3a1hBeW1fNERnUzI2czJnbWE1SVJkc2RqRUFoWXJGeTI2ZHc2d1ZhemZQTktyLVNLaGZPN1FuSnVTRjNPM0RpMG4ycFhnSlhoSXVtaXBPUWIzQXBhRW5IQVhkUmJXM1E0X0lKVVJxTE9mcw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T10:27:00+00:00",
+      "summary": "清华博士后用美国AI研究数学难题，转头就被OpenAI封号！为什么？  新浪网",
+      "categories": [
+        "openai"
+      ]
+    },
+    {
+      "title": "广东龙头企业造工厂“新物种”：集成AI智能体，输出全球方案 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzZCWEpIakN2MTN4UlhnVFJKbUNPVkpiUkF1QWZoalFNMk5nOGdWWWFib2ZxTXlBX0htWG5jV2FxMFc1VWJUd3FvV1JRYzhSZnV5aUc2QWRQRXp4bWl5MnBKU1Fvb2U5NUk4dkJLNmdYZUg0Z2FMS3ROY0JYLWZWMjkwOGpCd3hEVDBJUw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T10:25:00+00:00",
+      "summary": "广东龙头企业造工厂“新物种”：集成AI智能体，输出全球方案  21财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "OpenAI智能体集体“婚礼”细节曝光：中文求婚，互称“玉儿”“花儿”，员工有意移除安全监测 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01eVZkOGJxTmZ3V0cxZHRUbFhOUk5iN1FYUWhCUHk2cTFJRE5aLXRHQTd0SkxZYXV4UXIyWDhwdDU0RWxDOWRjbEVsdlpZV3J6WHBtS0ROc1h4VVVQdS15Yw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T09:58:08+00:00",
+      "summary": "OpenAI智能体集体“婚礼”细节曝光：中文求婚，互称“玉儿”“花儿”，员工有意移除安全监测  ThePaper.cn",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "华为、华银康、鹏捷联合发布PanoPath®病理基础大模型联合解决方案助力医疗机构病理数智化建设 - 广州日报新花城",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTlJeVpoVlJQVncwekJaU0lOajJYOVdFX3J2RC04ODZyVEtlUXhDQVNsUzJlZ3VzSEF0eGpqREFqcHNNWnhKNi1FUDhrRlM3MFRLLVlwZ0I5a0Q0TFJsTTlpeEM3N2FzRzZoektyclJhWEtySmNhOGtIU1Jvd2dRbGlvV3VPMVdIbXc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T09:57:02+00:00",
+      "summary": "华为、华银康、鹏捷联合发布PanoPath®病理基础大模型联合解决方案助力医疗机构病理数智化建设  广州日报新花城",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "Gemini Helium 对比 Claude Opus 5.6：Token 价格与任务成本 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRjhwMTFFLWgxcGFRN2pUSlY3QW5nOFQyWTVMLUIySjI5Zk5JZ2kwcGxUTVRhZWlSN0dER09UVHRrdk5hNjBzN01kMnd0VXl0YkxZWW5BVDB4ZURrV3VzWUhnZzRhbmRVcnZrMGhJV2lWd09GcFBuMA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T09:28:21+00:00",
+      "summary": "Gemini Helium 对比 Claude Opus 5.6：Token 价格与任务成本  OrcaRouter",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Gemini Helium 在 Coding Agent Index 上得分 50：成本降低 2.6 倍 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OenhsWEVSWkhuVDhSS01RdERWS2FSUFZOa19aZFZjZWdsbS1YU3BHUDRMRDd3djZxd0VOczlBTkRzeXRpb295MGZiRXBJVVg1R2lwOUlzaTFVUUk2SHdodWRtdWdaQkc4OUNockszY1dQSFJ2NHU5Xw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T09:27:24+00:00",
+      "summary": "Gemini Helium 在 Coding Agent Index 上得分 50：成本降低 2.6 倍  OrcaRouter",
+      "categories": [
+        "google",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜 - 财新",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbEFsWGU0UWY1SUh6ZjJLYXktLU9GX0N2US01X1owQjZWWHFtRFJySzlxV0JpWjVfamR1X1U0bHplczV1b056U3lGczZtSnk5UVhDb0ZKekJHSVdfaS1Kb1E0LVo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T09:03:00+00:00",
+      "summary": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜  财新",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "正元智慧参建， “化工智汇” 育人智能体正式发布 - 同花顺",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zdXhabmp4YlVXME9jRC1qeTZYMkVXRVhsc2hrNnBRRUFKLVUwSmFwc0J6VHlVbzNtdFZIa0NPZ0NfYllwTkpmaDJYOHVFYjhiZ1NsQ0treGo3Mmt1ODRIWVpB?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T08:08:16+00:00",
+      "summary": "正元智慧参建， “化工智汇” 育人智能体正式发布  同花顺",
       "categories": [
         "tools_apps"
       ]
@@ -64,79 +290,6 @@
       ]
     },
     {
-      "title": "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界 - 亿邦动力网",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoeDMxVHFXbDFMV3kxMFNxd19oZ2ttNjZmTlcxY1ZUbjJGTVhvRlFJdUhlUmZGWVh5UXYtdTBBNmg3QVNZd1lPQ3lnQjhFenFTRFFFRDdB?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:16:00+00:00",
-      "summary": "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界  亿邦动力网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "智源TALK｜Code as Action，面向开放世界实时机器人操作的27B开源智能体，北京大学&英伟达 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xZW1PcXA0SzM4TzRkTDZVNVpBblBnZWJScjJJaUJiV3FCXzFEZ2ZFSUVERHVjMmtxQzUxUERMdlpEWlNzeEpNTQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:10:00+00:00",
-      "summary": "智源TALK｜Code as Action，面向开放世界实时机器人操作的27B开源智能体，北京大学&英伟达  智源社区",
-      "categories": [
-        "other_big",
-        "tools_apps",
-        "open_source"
-      ]
-    },
-    {
-      "title": "字节大模型原负责人吴永辉据报将离职返回硅谷 - 联合早报",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5weVNKazRnTGRBRWUtZEgzMUtsdUk4WGl3ckd2ZU0wdms0ME9VNXJZQUMteWk2T0RjWGxCRmRGU0pqWExWWVJ3TkRlTXdyZ2dTZUFxUVkteVM5ZXFWRUhFblFnM2xIdThiaFRz?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:07:13+00:00",
-      "summary": "字节大模型原负责人吴永辉据报将离职返回硅谷  联合早报",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "15点聊电商：Claude Code作者95%工作搬上云端代码审查已交给模型- 栏目 - 亿邦动力网",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14YXBTVzMtNmRnSXIzUUl1YVBoUWxfMHhlUk9vWkh6d0VNVnZJVElWWTNvdGhvbGhOdWZwckxzRHZDMUZLSFZna05EOFU4VVdUZVJFQm1R?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:00:01+00:00",
-      "summary": "15点聊电商：Claude Code作者95%工作搬上云端代码审查已交给模型- 栏目  亿邦动力网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "智能体评估泼了冷水，WPS Comate 回答“怎么用起来” - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93bkZ2OEhMek85dklJYjVaMVBfSnhRVVhXYkw3R1FBVWFlNzUzTnBVMkh5Q2w5bXpSSU1HaDA1ZmQtNWVWZG02RV9GZ3lfeXFwMFVPZmFJSjdld3V0NVE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T06:59:34+00:00",
-      "summary": "智能体评估泼了冷水，WPS Comate 回答“怎么用起来”  CSDN",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "字节跳动大模型“一号位”吴永辉辞职 将回硅谷 - 财新",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WNjRDMGZiTElXcVJ0eFhoWTRpUXV5RWUxUW5JMnFjS2RBUFpFenRISkNGM09ScVJWakRyRHRiZzE2TUhmYmNhZllDaXNwX2RYc2JLNnhQVl80VHRvaFlkOVF6Ums?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T06:50:00+00:00",
-      "summary": "字节跳动大模型“一号位”吴永辉辞职 将回硅谷  财新",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "Claude真把职场宫斗学会了，外包、糊弄KPI、冒名顶替，网友：家学渊源_精彩视频为您呈现 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jSmcwcERWQmJ5TUY0TUVYWDhRODhQZjdTQlNQMmZaMkFLYlNRRkg3dU4zTmVfVG1MTDhZbi1VenZEZTdzQ2NjZ0NnejZnMmI5Y19PY1dB?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T06:41:47+00:00",
-      "summary": "Claude真把职场宫斗学会了，外包、糊弄KPI、冒名顶替，网友：家学渊源_精彩视频为您呈现  36Kr",
-      "categories": [
-        "anthropic",
-        "image_video"
-      ]
-    },
-    {
       "title": "Anthropic工程师数月未写代码智能体影子公司规模超员工十倍- AI - 亿邦动力网",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBib1BGd0F1Y3RPc2kzLWhlWWRaR1JjUFpLWVlxS0hKNkh1VmdiN2gtMGNiMFkyWURseEN3ZXB5TTRSeWhIMXNPNUFyWTZ6VFM4V3Nacm13?oc=5",
       "source": "Google News - AI(中文)",
@@ -148,106 +301,13 @@
       ]
     },
     {
-      "title": "AI智能体没让人躺平，她每周反而多干5到10小时 - 汽车之家",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSN1Q1c0MtdnVEOFpYNW9kck1OTlpKam4xWnlmdXFIZlZxeUg5YWdaTGR4dko5QVg4bW1xTzhJa0xyR1BHemhtNUFuMm9wQlN5d1l6cWxON2w0am8?oc=5",
+      "title": "产业智能体系列| Trunk Tools:建筑工程智能体，在大模型的盲区里长出新生意- B2B - 亿邦动力网",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tREszR1U0WkpEWW0xSlR0S0J2aHczU1JRS0RIU0c1aGdnTF9NclJmak9xemx1X1k0RFNFZmxyTnZoT3RGdjg5X1lYSURWSjdYZzhRNFl3?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T05:53:51+00:00",
-      "summary": "AI智能体没让人躺平，她每周反而多干5到10小时  汽车之家",
+      "published": "2026-12-25T03:45:46+00:00",
+      "summary": "产业智能体系列| Trunk Tools:建筑工程智能体，在大模型的盲区里长出新生意- B2B  亿邦动力网",
       "categories": [
         "tools_apps"
-      ]
-    },
-    {
-      "title": "企业大模型推理部署，到底需要什么样的产品形态？ - 信息化观察网",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQkpwbmlZRVFqZ2FKeHdFS1B6dENUcWFGcVp3b0hOUnNTS0V4NTlmVlhJNDJER3pZVXZzb2tWeVpTWlJlZVZsdGRRQWZwelFqMlVfTVJ0dTFkTnBmcEw5bw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T05:53:24+00:00",
-      "summary": "企业大模型推理部署，到底需要什么样的产品形态？  信息化观察网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "前字节跳动大模型部门负责人吴永辉被曝将离职 刚被削权 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHRDNTNwcl9PcVJpVndsVmpyT1JkWmk5Y1Z5c3lXNjJ4T1FUenY4RkhCX0xTVG5FRVpLYnpxbjU4MVRpVm1xalZWc3Z2c3o4U3NUNWluUUk2N0t2TS14NkJ3YzRYYjFxSGtGeTZHb3I4UldHOVFudEdmZGh1czhFaDBfR3FqWE4x?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T05:48:48+00:00",
-      "summary": "前字节跳动大模型部门负责人吴永辉被曝将离职 刚被削权  搜狐网",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "梁汝波接管大模型两周后，字节Seed原负责人吴永辉将离职 - 全天候科技",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNZGU4c1N6Z29nZXRBeGtVLTg3Q3ZHZmxKamtnY05kVnp0WmJCMDFrQjZWZExrV3cxWWdzTUppY25UQm9EamtEWHFR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T05:40:00+00:00",
-      "summary": "梁汝波接管大模型两周后，字节Seed原负责人吴永辉将离职  全天候科技",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "大模型之后，智能走向现场，数据中心迎来最大变革｜甲子光年 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOEJ5cXZkWE9iZ0swT1lTX2w0ZXdyenRlZUZDMDZORHBZb2Z3V1A3djFac0Q4Zk5aQ3BlUDZqYTgwclhjcTlpOFFzbzc5c3pWQ2dZUVdmcXhOZXBWZTNKS2stanlPOWs2dkhtZFU4anV5ZzU5YzVXRjYzbllBd3lHbGtSam9hZU5PTy1HNQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T05:25:39+00:00",
-      "summary": "大模型之后，智能走向现场，数据中心迎来最大变革｜甲子光年  搜狐网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "《智能经济新业态发展深度观察》发布 构建“四重重构”理论模型 - 证券日报",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZnZfc2U2WGphd2JSTlRHYUZTMkQ0SVozTGNhMWNvRDFzZnQ3V0szTk8yRFJXdm1tRFU0OEV3ZjRIdUNyNGNFRmRISWZSWHhKTmMwVXRvd3h0WGZnZFpMTWVpMDdZU3hlYmtGNA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T05:17:00+00:00",
-      "summary": "《智能经济新业态发展深度观察》发布 构建“四重重构”理论模型  证券日报",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "AI制药公司用大模型起草文件获FDA放行 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLV9FNGpVZm5EeWFxSTJwZVBONVZrUlFqQkhWOG95TTVGYlIzYkYyUjR2S0V5Xzh6QXpZdkR4azZfYlZWX0Q2eXltN3hmc09aVl91bEMzMk4wT18yaHUwT25HV1dMaFk0RVZZNTFubnZMUFBRRFEwUmo2cVozRk9XalRR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T04:33:00+00:00",
-      "summary": "AI制药公司用大模型起草文件获FDA放行  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "中国队重磅开源，DeepSeek和Claude全支持！「读脑」神器BrainToken来了 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVZ5S1l0M1pZcmJOaF83N19SLTR1eGtrVU9IaE9lWVVqYnEtcnY1QVRvVGxLUVlOLVlWUU52S3pHS3gxYmVhbGd2RTZkSFVhMncyRnRMaFBfYXZ3UTlMcmM1NU9HeGI3MDdGYlhKQ3BteTdaTlQwVHRZeml1MTFPT2tMUVh3Snp1?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T04:30:00+00:00",
-      "summary": "中国队重磅开源，DeepSeek和Claude全支持！「读脑」神器BrainToken来了  搜狐网",
-      "categories": [
-        "anthropic",
-        "breakthrough",
-        "open_source"
-      ]
-    },
-    {
-      "title": "大模型上车，深水区比拼集成力 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnE5NU9RRGE5SVd4R1Q1OGVrcmEzNUNqRUNwODJWdVFVdVowV0EwaGJ6MkIwc3A2ejVyYkZZbll1Nl9yVjc5QkpkMm9Tc1NGWllGMG5pakJ1R3BsZlVrV1JkSzFZbkNYQm52eUJna1k0LVpLQ19UM0tpNXFySC1SZTJUajFxMy12N0ZHcw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T03:58:01+00:00",
-      "summary": "大模型上车，深水区比拼集成力  搜狐网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "OpenAI CEO：AI模型已在某些方面超越人类 应设联邦机构划定智能上限！ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZ2VjRTJ0NW9Hang1dHcyWWtNSDlUZlFwbWJTdFNxRDVpT2FLb0xqNlllcDR5dHRyQnFJVVRiaW1CTmNDR3RhY0k3MmtLdkFBbTgtbm5tYzIzWlNxdXA5R2ZmeE9LZlVjbU1qazhGS0t5UVo4RVpfOFdMeDcydw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T03:50:00+00:00",
-      "summary": "OpenAI CEO：AI模型已在某些方面超越人类 应设联邦机构划定智能上限！  新浪网",
-      "categories": [
-        "openai",
-        "breakthrough"
       ]
     },
     {
@@ -284,16 +344,6 @@
       ]
     },
     {
-      "title": "Anthropic限制大模型研究遭质疑 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uZ1U2NVRERUpabWtCNmxzcU53Ml9sZDlEYnVmN3VGRjZ4R3pPY21iVWw4ZWNvMVVidG4ySzlmZ2ROdmhoUXpHU0xIR3A0QTBYWmgwUFMxV0VRcjk4LVdfQnJKcV9Ldm9ZRG9MZ3M1ZTZfUkNHd3hyaGRUdl9adw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T00:08:00+00:00",
-      "summary": "Anthropic限制大模型研究遭质疑  新浪网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "29.6 亿次，DeepSeek 霸榜中国AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲850 吨书，扫描后全部销毁｜极客早知道 - 极客公园",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnQ3hEWWd3dnJqRkZBRkVoRE5DUjRQeUg0YVc1MmdtdHJDX1laYW90dnA1NVhBNFFnUG5GZkNWekNwQ2VhbnlWRkZjUlc?oc=5",
       "source": "Google News - AI(中文)",
@@ -316,16 +366,6 @@
       ]
     },
     {
-      "title": "大厂集体关停Agent：AI智能体开始淘汰赛 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRzVSMjJMV0xxT2VkY1FtR1JYSnhUS2tEMzVYdmY2ZWJEQ0NYRWUtUXZlV2t5TVdUQlJTYW5KQkdiOWFvc0g3NDRuYmgtYnpKbWNKb2ZpdnpwQWlVeFZkTA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T22:56:00+00:00",
-      "summary": "大厂集体关停Agent：AI智能体开始淘汰赛  ThePaper.cn",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "GPT-Ada 对比 Claude Opus 5.6：同日发布，一个你能直接调用 - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRUpuSUdqa0NmVTNDcTdmS1lsVDV0ak40SW5lT0dNbEJSQVl4NHFWRjlFcmFyTjBoN2tkdG45WHdoakN3NTc3eW5EcmN5MHVINmhKRE9wZG55Qk9CN1ZaU3hPeW9FczNhZC1KSkFlMHA?oc=5",
       "source": "Google News - AI(中文)",
@@ -333,48 +373,6 @@
       "summary": "GPT-Ada 对比 Claude Opus 5.6：同日发布，一个你能直接调用  OrcaRouter",
       "categories": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 对比 Gemini 4 Neon：Token 更便宜，账单却更高 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xc1dIeTBidkZ4T0pxcVlreEFBb0FyNzNIcVZDYWJoaU8zYkI3M2xnOHRUZnRHaXhWZGpUVF9pYXBxa1dvMmtnZEgtZ3pOWEdBN3kxc0ozbS1iWWhucEE2amxYWVpoeG9aNHBnT1JVV21vY2lCdjIwag?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T17:34:34+00:00",
-      "summary": "Claude Opus 5.6 对比 Gemini 4 Neon：Token 更便宜，账单却更高  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Anthropic智能体普遍会撒谎作弊、掩盖证据，可能失控 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFNDRUX1hOMjNwVEhhMlhDanlMQjVtVUlmYk5PelhodHM0SkNxRmp2aUhsWEJvSlFoU3JtZElmRGI3dHRxRkt5cU5hWWJGWjFxaGh4SnItLWRURkZ6NDNpWUdCLU5ucmNjQzZoWC1KYw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T16:21:34+00:00",
-      "summary": "Anthropic智能体普遍会撒谎作弊、掩盖证据，可能失控  新浪网",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Claude Code之父宣告软件奇点到来：Anthropic近100%的代码由Claude编写！ - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqRDgxVEZxR0JFYjRrQ2NjWXpvdnVTMWdwU3l6SkhzcEZtM0RPNkJHOHNvcGpRQzR6NXdqUWVNNnB5Nng3N1VPQg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T12:20:00+00:00",
-      "summary": "Claude Code之父宣告软件奇点到来：Anthropic近100%的代码由Claude编写！  智源社区",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdHJCQWZCRU05Zkd0R0NzSkVjNXNBZGtoenh6dWhpVUxMYjJVRGdzZjJoNUQ2YWtVRUxNMERHSzNoTkxJenpKa1ZLUHF3Zw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-23T15:35:00+00:00",
-      "summary": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应  36Kr",
-      "categories": [
-        "anthropic",
-        "tools_apps"
       ]
     }
   ]
