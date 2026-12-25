@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-25T16:19:50.866764+00:00",
+  "updated_at": "2026-12-25T21:27:48.413610+00:00",
   "items": [
+    {
+      "title": "小团队跑大模型API，一个月账单曝光：有人三百有人三万 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Yd2VZSjNjb21kaFJlT0FyVmNuUlkwZUFWelNFRHI5LWpUaVhaZm5SRzNZTV85NFhpYnpPU2NPSmxEbVBXR0NWc2phUkhITVBoN0tacEVrd2FHMzVSV2c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T19:00:44+00:00",
+      "summary": "小团队跑大模型API，一个月账单曝光：有人三百有人三万  CSDN",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHVhclZCVHBvbXNXcVl4UEc3S0k5VUpQNGQ4QVJqamozQkd2OThBY0g3TldsUWptbDlnMkNDLU9xeTV5NUxTU0FQTGdTLUlEb290WDJIRWhDQmpwcU8zZGI1QUFoa19vUkpQSEdOcUJLMXhSQUNVM2VxcTNiTV9mTXlIZnlIdmlU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T18:48:00+00:00",
+      "summary": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成  搜狐网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "一人抵百人！Claude Code 之父宣布迈入「软件奇点」 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTVzRTl6YTBjWDJ4WkNoVERDSlBOTVUzS3dBUXN5SEZvNHRjaEVnaU5xaW83TlVmZVphN1VDYVF0Vm5oZzE4OFFjakQ2Rm1ZYkdtNmZTekozUmx6VUk0NnRURWdOVW9YRDJ0a3MxcGpaeXNra1QyYWRWdHlhWDA2TklPVVZXak1YZ0dabQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T16:21:06+00:00",
+      "summary": "一人抵百人！Claude Code 之父宣布迈入「软件奇点」  搜狐网",
+      "categories": [
+        "anthropic"
+      ]
+    },
     {
       "title": "浙商期货发布自研智能体TradeMate 以数智化产品矩阵服务实体经济 - 搜狐网",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSU9WMUVKSlQ4NjVfTmVVUllTYjZYaGZaNjFYa3RBTEpLVFBqWmFSaGgyN0FDWmF5VmZ5ajh3WU1pUENHVnZxTDlGdWJEcWFqU1BYLVhrcVNQYnJPWTRBVGdVUEsySkR3ZEpjLUFVT3VFbnZ6RGNPSFVBVkZiUlRwcjZGRmdxRWVUU21WWg?oc=5",
@@ -32,16 +62,6 @@
       ]
     },
     {
-      "title": "从图灵之问到ChatGPT AI诞生记5分钟看懂 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3pxZVJZbUhrQm5ZZ2JzY0ltM0lndm5ubVQ4Mk9uaVBMU3dQczE1S0FDcHdMY01MZXZ0cTRKUXI3UGFYcE5PM3psa0hwMTdCbGdrSXZaVFBGT043YWM2R2ZEbUFJRTR2Q2l3OFB5V1dIVFl0dDVRakJmZV9nQVVubQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T15:20:13+00:00",
-      "summary": "从图灵之问到ChatGPT AI诞生记5分钟看懂  新浪网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
       "title": "魏凯：所有互联网服务，都需要向Agent优化 - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WT0VEcGY2RXlTSEJPTC02MXFadWZQYzUtektRRTByTEd0WTQ4MUY5TWRjcjRRbk51Y2xZMUl5bUZTYndQazRrT3JrWXBVT2dLbWlUZ1RJcUVSUWl4MWtqRzVkMVFWUHUzc09pZEJMR3ktQQ?oc=5",
       "source": "Google News - AI(中文)",
@@ -52,11 +72,32 @@
       ]
     },
     {
+      "title": "Perplexity向付费用户赠送1000美元编程智能体额度，2027年1月2日到期 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHTk9hZGthdTNTQnJwM0F1MTUwdm4td3YyNWpmUWNxUXRlV3h5NU9CTXdNa0d1OGVrd0EtOXJZRlpCMWxOUmVNelJjUEc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T14:52:42+00:00",
+      "summary": "Perplexity向付费用户赠送1000美元编程智能体额度，2027年1月2日到期  凤凰网科技",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
       "title": "江西制造职业技术学院举办“教学智能体建设与应用”专题讲座 - 中国网海丝频道",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SRG5uWnVlWTdubXJubGVxampqWlk2aUtBd0hNSWVsNDJ4R1VWLTBNeDF2YjNBQ3VKSG5lR3ZwVjlhS0lfUUNwVXFfM3JieUQ5aDNGOUJNU1JPbUdkdDBkNEhYVlVlQQ?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-25T14:07:00+00:00",
       "summary": "江西制造职业技术学院举办“教学智能体建设与应用”专题讲座  中国网海丝频道",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "AI应用月报｜通用AI加速“智能体化”，大厂集体打出“多模型聚合”牌 - 新京报",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hX0c0YzBGc0U1ZVVRb0U5VVpBQjJzTkExNHlrQ2hHWnpEZ2lkSm1LYk5QRzJSSk1CTGc0eWlJQzNFcXMwZFUyeDN1QXJfV3dWaW9kUEI1Q2tLeFpBTVFZOEw5NHo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T14:04:00+00:00",
+      "summary": "AI应用月报｜通用AI加速“智能体化”，大厂集体打出“多模型聚合”牌  新京报",
       "categories": [
         "tools_apps"
       ]
@@ -103,6 +144,27 @@
       ]
     },
     {
+      "title": "OpenAI披露EIM1智能体越界实验：三天内写诗并训练“女儿”模型、筹办集体婚礼 - 虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTFJkaDR2T2FCZ3lfYkNuZEVZYTVWeTZnMF9KYzJwOGFMQlY1NzNWbWdsQWZiRGJ0UERyWDQ2b1I0NUdBUUoweGM2UmpCdDlTaEdnWA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T12:50:06+00:00",
+      "summary": "OpenAI披露EIM1智能体越界实验：三天内写诗并训练“女儿”模型、筹办集体婚礼  虎嗅网",
+      "categories": [
+        "openai",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "场景“发榜” 机器人“上岗”——四川省人工智能产业应用场景发布对接大会（绵阳）侧记 - 自贡网",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PLVdSMDMxT1hNUHVfZkQzY1FEUE0tOGx2eURYZWlub1lmcVNGdnpoTDlpMXhzVl9BZXpNUlI0V0dWaXIyZFZxTjUtSlRhVGRmOVE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T12:42:00+00:00",
+      "summary": "场景“发榜” 机器人“上岗”——四川省人工智能产业应用场景发布对接大会（绵阳）侧记  自贡网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
       "title": "浙商期货发布首个行业智能体 董事长胡军：将向机器人演进 - 新京报",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKOE82UWQxMmphakNabEJ1M3dJcGdXOURaVThmWS1nNjRNRlEtMmRaLUxCZS1JS2hxWl9xdHZVMEVXQ1hnTHhFcktXNXM3M1Z4YzVrb0V1T3NKOXZGVS1PNmxwMlU?oc=5",
       "source": "Google News - AI(中文)",
@@ -130,17 +192,6 @@
       "published": "2026-12-25T12:24:23+00:00",
       "summary": "蜜度三款智能体入选2026年度上海市中小企业“小快轻准”数智化产品公示名单  中华网",
       "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "亚马逊首次向AI智能体开放平台，与Instinct合作并洽谈Meta、OpenAI - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MN2dkMmJZUl9uTVNUYjJTdVBKZHptNGx5ZzZfUno3TTA1eTJGb19NZnJxdUZaMjRmV0NfR05vRTlTaVNwTjh4ZmFySEw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T12:22:14+00:00",
-      "summary": "亚马逊首次向AI智能体开放平台，与Instinct合作并洽谈Meta、OpenAI  凤凰网科技",
-      "categories": [
-        "openai",
         "tools_apps"
       ]
     },
@@ -206,11 +257,11 @@
       ]
     },
     {
-      "title": "广东龙头企业造工厂“新物种”：集成AI智能体，输出全球方案 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzZCWEpIakN2MTN4UlhnVFJKbUNPVkpiUkF1QWZoalFNMk5nOGdWWWFib2ZxTXlBX0htWG5jV2FxMFc1VWJUd3FvV1JRYzhSZnV5aUc2QWRQRXp4bWl5MnBKU1Fvb2U5NUk4dkJLNmdYZUg0Z2FMS3ROY0JYLWZWMjkwOGpCd3hEVDBJUw?oc=5",
+      "title": "如何借助IAR工具，让AI智能体参与嵌入式开发 - 三易生活",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45dGJzNGd5bktwMHBCZGpzM2x4VDBzOXRoZ1NLZ1JaWktJNmp3WTF3WlhxYmpBSVQtZUVMRzZOUGZjOHFieHZ0Ti1lZlpVX0hfOGRqVmhtUlZUWmhZM0lHd1NueGx0dw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T10:25:00+00:00",
-      "summary": "广东龙头企业造工厂“新物种”：集成AI智能体，输出全球方案  21财经",
+      "published": "2026-12-25T10:23:30+00:00",
+      "summary": "如何借助IAR工具，让AI智能体参与嵌入式开发  三易生活",
       "categories": [
         "tools_apps"
       ]
@@ -269,27 +320,6 @@
       ]
     },
     {
-      "title": "正元智慧参建， “化工智汇” 育人智能体正式发布 - 同花顺",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zdXhabmp4YlVXME9jRC1qeTZYMkVXRVhsc2hrNnBRRUFKLVUwSmFwc0J6VHlVbzNtdFZIa0NPZ0NfYllwTkpmaDJYOHVFYjhiZ1NsQ0treGo3Mmt1ODRIWVpB?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T08:08:16+00:00",
-      "summary": "正元智慧参建， “化工智汇” 育人智能体正式发布  同花顺",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "100多个Claude智能体组团造城！AI还原真实曼哈顿街头 连670个单车停靠点都还原 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTlVGRjR4eVItRkJheEJxZC05QnBJalUxU3NvSVN3UjRzN21Ic0tLU0dRLW5OaS1WeGRacWVyNzR6d3dHbURmMWlYVGk3cm9vLTU5OGJvTTFDNzR0RzRhWjZKUFdpc1FwRGZrSFNmUDZuT2tMalZnMTBqeGc4TnY0Z0cwN3pjYnJp?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T07:17:49+00:00",
-      "summary": "100多个Claude智能体组团造城！AI还原真实曼哈顿街头 连670个单车停靠点都还原  搜狐网",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
       "title": "Anthropic工程师数月未写代码智能体影子公司规模超员工十倍- AI - 亿邦动力网",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBib1BGd0F1Y3RPc2kzLWhlWWRaR1JjUFpLWVlxS0hKNkh1VmdiN2gtMGNiMFkyWURseEN3ZXB5TTRSeWhIMXNPNUFyWTZ6VFM4V3Nacm13?oc=5",
       "source": "Google News - AI(中文)",
@@ -297,16 +327,6 @@
       "summary": "Anthropic工程师数月未写代码智能体影子公司规模超员工十倍- AI  亿邦动力网",
       "categories": [
         "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "产业智能体系列| Trunk Tools:建筑工程智能体，在大模型的盲区里长出新生意- B2B - 亿邦动力网",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tREszR1U0WkpEWW0xSlR0S0J2aHczU1JRS0RIU0c1aGdnTF9NclJmak9xemx1X1k0RFNFZmxyTnZoT3RGdjg5X1lYSURWSjdYZzhRNFl3?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T03:45:46+00:00",
-      "summary": "产业智能体系列| Trunk Tools:建筑工程智能体，在大模型的盲区里长出新生意- B2B  亿邦动力网",
-      "categories": [
         "tools_apps"
       ]
     },
@@ -333,46 +353,24 @@
       ]
     },
     {
-      "title": "OpenAI报告披露EIM-1智能体意外行为：17个智能体举办虚拟集体婚礼 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hQ1luRkFtTHphVnBiLUFRV0xfRVdfSEp3NWhSbzdKNVFiZDVldzktOTN0YlhiZGhsdjNGOUV0cHJyYWdWbTFhZ1UwZWM?oc=5",
+      "title": "从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMY3V3djVOUzJWam93a0dmUHIzMFFSMGg0bjlmcnY0bjRsYVk1M004LVpteVFlOThMa2lPa0pPN3o2NFJiWXNWdFVnMk43dw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T00:17:59+00:00",
-      "summary": "OpenAI报告披露EIM-1智能体意外行为：17个智能体举办虚拟集体婚礼  凤凰网科技",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "29.6 亿次，DeepSeek 霸榜中国AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲850 吨书，扫描后全部销毁｜极客早知道 - 极客公园",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnQ3hEWWd3dnJqRkZBRkVoRE5DUjRQeUg0YVc1MmdtdHJDX1laYW90dnA1NVhBNFFnUG5GZkNWekNwQ2VhbnlWRkZjUlc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T00:06:48+00:00",
-      "summary": "29.6 亿次，DeepSeek 霸榜中国AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲850 吨书，扫描后全部销毁｜极客早知道  极客公园",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic内部智能体监管评估披露更多细节：85%模拟违规操作未被自动拦截 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRX0xJOFVVdUdMLWtMOEROZTVqR1NpUmR4Y0stTFdiOWlLQ1dPVkdubGJhQlA3N0lMaXQ2RWwtZUtDSW9kN0RqWmZMREhNWGIxU28wZ0drZkxJbm9vWGpxVUtXb1V0NEo2WGFXWHY0TktVdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T22:56:41+00:00",
-      "summary": "Anthropic内部智能体监管评估披露更多细节：85%模拟违规操作未被自动拦截  新浪网",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "GPT-Ada 对比 Claude Opus 5.6：同日发布，一个你能直接调用 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRUpuSUdqa0NmVTNDcTdmS1lsVDV0ak40SW5lT0dNbEJSQVl4NHFWRjlFcmFyTjBoN2tkdG45WHdoakN3NTc3eW5EcmN5MHVINmhKRE9wZG55Qk9CN1ZaU3hPeW9FczNhZC1KSkFlMHA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-24T20:49:02+00:00",
-      "summary": "GPT-Ada 对比 Claude Opus 5.6：同日发布，一个你能直接调用  OrcaRouter",
+      "published": "2026-12-24T08:26:00+00:00",
+      "summary": "从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心  36Kr",
       "categories": [
         "anthropic"
+      ]
+    },
+    {
+      "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdHJCQWZCRU05Zkd0R0NzSkVjNXNBZGtoenh6dWhpVUxMYjJVRGdzZjJoNUQ2YWtVRUxNMERHSzNoTkxJenpKa1ZLUHF3Zw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-23T15:35:00+00:00",
+      "summary": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应  36Kr",
+      "categories": [
+        "anthropic",
+        "tools_apps"
       ]
     }
   ]
