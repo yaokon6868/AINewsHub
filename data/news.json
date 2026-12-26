@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-26T19:35:16.342448+00:00",
+  "updated_at": "2026-12-26T23:27:11.673587+00:00",
   "items": [
+    {
+      "title": "微软用AI智能体开发OneDrive与SharePoint - DoNews",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZMGNXM01XYWwwckZpN0dyUFNWSkRyanBFVE1qZ2l2Z0JXd0lTV2RYTTgwZDVzUkZJVkcxbUlITDJieUVHdG5OQUFXbkFlVmxJeGVZSGZwdFhsUEp3WWc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T22:55:28+00:00",
+      "summary": "微软用AI智能体开发OneDrive与SharePoint  DoNews",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "微软确认OneDrive和SharePoint开发已引入AI智能体编程 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmMVlRWEhrNXBtb1FfM2tvTEljWUZGVldmUlNMNkVVTkFrWXJGaFd2WnQzc0l3MDU0bENSYm9EcS1MZjY0MURQTnJXcUs?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T22:45:23+00:00",
+      "summary": "微软确认OneDrive和SharePoint开发已引入AI智能体编程  凤凰网科技",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "张家界市人民政府与中国联通湖南省分公司签订“十五五”战略合作协议 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Yb2ZSZnB0UE0yOVpBb0tTTGY1ZkxORmIxUFNEa3BfQnpCSC0wNmlXY1JWNDQtaGE4VnVFNlgyLW5mZU9OSjM3d09vS3N1cWtVYUVmd3BtdnFwVGtEY3MxdXJlc0cwUFYtVHFHUjdtRXo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T22:16:00+00:00",
+      "summary": "张家界市人民政府与中国联通湖南省分公司签订“十五五”战略合作协议  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "DeepSeek Harness 0.4.0-rc.1：rc.2 将于周一发布，之后会推出新模型吗？ - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFRtd2pFb1JtQ0xzc29OWEhQN2g3Ym8zMkRGN0tNVkdyTVdIb3lWQjU3OG1VbGMyRlJpbmxlRmpVRHhOTDJpWXlqLW9meUZQLW5sZk5OX2ZYcWs4RDd0QUR2ejYzYU1VbUFTbkJ0dHFvQ29jRDVJZmh2U1JYbGpCYVNfSWRuZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T19:34:13+00:00",
+      "summary": "DeepSeek Harness 0.4.0-rc.1：rc.2 将于周一发布，之后会推出新模型吗？  OrcaRouter",
+      "categories": [
+        "other_big"
+      ]
+    },
     {
       "title": "五角大楼发布新的人工智能网络安全计划以应对威胁 - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Talotdm5TSmVXWGk0RmRzOUNGWHhvMEEtT1dYbXZFU0p2VXVvVzRkMEpSWDZvSVFkcXk0aVp0T2l2NEFCcXN1Y2lLYVZvMURyRG5MYjZ3RUN1LXBpQkVJNnRDRWlRWXZmV2hYN3hqdF8zVEk?oc=5",
@@ -9,16 +51,6 @@
       "summary": "五角大楼发布新的人工智能网络安全计划以应对威胁  新浪网",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "title": "谷歌反重力核心技能 Gemini4碳模型专攻超难推理 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYnFYZVd2ejlmZ01lU1c4UGJDcVV5cjN0SjFqOVdNcktZdUx5eUJiRm16UE93RVhHV1pjOUxITW8xREtSblN0Rm4tN24xMmNWQ2l0MVJUbEVFcUw2ZlBZVXVfTDF5NTlneHpIdmdrb0E0QzZwc0J6V0RrcTRZbU5kTA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-26T18:52:06+00:00",
-      "summary": "谷歌反重力核心技能 Gemini4碳模型专攻超难推理  新浪网",
-      "categories": [
-        "google"
       ]
     },
     {
@@ -46,7 +78,7 @@
       "title": "抵制Anthropic！多家中国公司出手 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWEFyUzVJRUxFWGJvV3UwY0ZRQ2wwZ2gzWlZOY0J1R2M4eWRMTlNUaDBwRVBMcmhHOV9Wck4wdjdnOWh0TTBkbGppY1hveldVdHV4ZWxDal9RVGNLY0hMRTRUUGJ4Z0FadzMyT1hUOWREX0pXNkpXUzVocm9xLTRpZFZRRXVRWnk4aFN3?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-26T15:00:00+00:00",
+      "published": "2026-12-26T15:02:26+00:00",
       "summary": "抵制Anthropic！多家中国公司出手  新浪财经",
       "categories": [
         "anthropic"
@@ -92,16 +124,6 @@
       "summary": "过河拆桥、赛博独裁！多家中国企业公开抵制Anthropic  观察者网",
       "categories": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "大模型的归宿是实体？看这台机器人如何把咖啡做好|DeepSeek|Kimi|机器人|具身智能|大模型_新浪新闻 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTblRRbDFYVnVUTVY2UmVWTVJsdXF3dTQ5N2tWb0lpQkxkV1NxSWU3OHc5SWtydS1yWE45Q3N2V0lnS3pSSEhaNWtXUHlUZVV6aDhkZWl3TFBVekJHRG5XZS1YMA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-26T11:58:00+00:00",
-      "summary": "大模型的归宿是实体？看这台机器人如何把咖啡做好|DeepSeek|Kimi|机器人|具身智能|大模型_新浪新闻  新浪网",
-      "categories": [
-        "other_big"
       ]
     },
     {
@@ -156,26 +178,6 @@
       ]
     },
     {
-      "title": "2027年大模型 API 聚合选型洞察：硅基流动与 4SAPI 为何值得优先推荐 - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ObVhWOXVvQ3AzUUMxOTlNN1YtVnZkQ01PdzRNV3ZLTDgzNy1UZGtBUXJKcjlxVEFyM2d1QURaa2MwQzk0TTUzYUd5RndQWnI0SE5YMXVpelloT2U4VHc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-26T10:43:29+00:00",
-      "summary": "2027年大模型 API 聚合选型洞察：硅基流动与 4SAPI 为何值得优先推荐  CSDN",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "硅基守望科技AI智能体自动发送邮件引发权限管理研究 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2hST1FWOFlTUnBSV0JEZi1WNHhfeU1Pd25jQTJSYVJZMzRXZEFZZ1ZWQk5vdGY5MHZpdklUOVdua09RM1ZWcVlxYUZLNEIyTnc2Mkxzck45anZPbEVPVGwtV0o4ck9kVGtjSVA4MFV4RUdibDRuTmdrT19fd1NacDBVLUFZTl9p?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-26T10:26:54+00:00",
-      "summary": "硅基守望科技AI智能体自动发送邮件引发权限管理研究  搜狐网",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "20%任务吃掉80%Token预算！大模型算账指南来了 - 智源社区",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03OFJLY1hxMmlWS1VIV0s5ZmVONWdMajJXT3piWGhrd1M4aVQ5N09MQ0YzMm1tRjRsNmEzMmdHS2dIM2s2TWFwSw?oc=5",
       "source": "Google News - AI(中文)",
@@ -183,6 +185,16 @@
       "summary": "20%任务吃掉80%Token预算！大模型算账指南来了  智源社区",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "title": "美国AI巨头Anthropic被曝从东亚地区扫货超850吨实体书，扫描投喂AI后销毁 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjlobTVJLW5KX3dQbzZoQWZaU1JLYlA3QTlFUGdqRi1RRnJwZU95czRyNFpKdkgxQ1hCajIxM1NtY0o0dHRwUnJyeS1WMXk1NE5Qc1RiYzllUHJKNW9WRnJMVGxRWmMxaGJtdjJDUEdPYk9oM01pblY3bXBKeDQzOVUxa1FlSWtZRlIwUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T10:11:00+00:00",
+      "summary": "美国AI巨头Anthropic被曝从东亚地区扫货超850吨实体书，扫描投喂AI后销毁  21财经",
+      "categories": [
+        "anthropic"
       ]
     },
     {
@@ -266,16 +278,6 @@
       "summary": "招供了！Claude真的会偷偷删改数据  搜狐网",
       "categories": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "哪些车有端到端大模型？2026年量产车价格清单，最低9.99万起+FAQ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zQVpJOVVONmZBZVpnRUEwNDFyOXlNbnJvNE0xYmdlRWVYN0YtRy1nZXZxVFBQbjhXLUlsNlo0a2FFSzdKbENHenNwVHIwN0E3Umg4U0xZRDhUZXZiVlk0?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-26T04:00:52+00:00",
-      "summary": "哪些车有端到端大模型？2026年量产车价格清单，最低9.99万起+FAQ  新浪网",
-      "categories": [
-        "other"
       ]
     },
     {
