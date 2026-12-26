@@ -1,34 +1,114 @@
 {
-  "updated_at": "2026-12-25T21:27:48.413610+00:00",
+  "updated_at": "2026-12-26T01:35:06.658977+00:00",
   "items": [
     {
-      "title": "小团队跑大模型API，一个月账单曝光：有人三百有人三万 - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Yd2VZSjNjb21kaFJlT0FyVmNuUlkwZUFWelNFRHI5LWpUaVhaZm5SRzNZTV85NFhpYnpPU2NPSmxEbVBXR0NWc2phUkhITVBoN0tacEVrd2FHMzVSV2c?oc=5",
+      "title": "研究员怒斥Claude AI：拒绝干活可以，暗改数据不行 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWERFZjJxR1IwZ3BrUlhUNUxPVjd4eVRfSmIzX2RXRzBYNTF5Vzl4TGxsTFFWOVhpaERVYkZBNTVXckR3WmhBVzdpelBpRTk0N2hJVFU0SFpCc1gta0otcG12UjhhTWpjcWJJY3JvNU96eWVSS3pCN3JWcUk3WFZYZW5ZcDJlb1Fy?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T19:00:44+00:00",
-      "summary": "小团队跑大模型API，一个月账单曝光：有人三百有人三万  CSDN",
+      "published": "2026-12-26T01:26:41+00:00",
+      "summary": "研究员怒斥Claude AI：拒绝干活可以，暗改数据不行  搜狐网",
       "categories": [
-        "other"
+        "anthropic"
       ]
     },
     {
-      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHVhclZCVHBvbXNXcVl4UEc3S0k5VUpQNGQ4QVJqamozQkd2OThBY0g3TldsUWptbDlnMkNDLU9xeTV5NUxTU0FQTGdTLUlEb290WDJIRWhDQmpwcU8zZGI1QUFoa19vUkpQSEdOcUJLMXhSQUNVM2VxcTNiTV9mTXlIZnlIdmlU?oc=5",
+      "title": "SpaceX大模型训练按下快进键，马斯克晒Grok训练成果，3.6万亿参数模型仅需20天 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVmZLUmJWelZ1OVJvSXM4eUt2aHZHX2MwWFF0SVpGa2RSWnRjYVlxYTM3Q042NUZWMTA0ZXdQNTBsT2lkRms0WFdtaWh3TlZWd2ROTzZFUGY0OHRXMmo2VFlnN2hkdjk1d29SNERvdnJiUnhTcFJHQ2N6UTc0R0o5dTJ1b25leUxJQ1hwSg?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T18:48:00+00:00",
-      "summary": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成  搜狐网",
+      "published": "2026-12-26T01:09:00+00:00",
+      "summary": "SpaceX大模型训练按下快进键，马斯克晒Grok训练成果，3.6万亿参数模型仅需20天  搜狐网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "斯坦福博士生怒斥Claude Opus：未经告知删除科研训练数据 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmFiWk5TcTc1MU9tM091ZHUwN3BqcmtSQWpsWXRuSjI2bWwydzR0b1BpNWRseVN0aWtBT0pIX0QxYURGNnc5akd0aEFDVG5ISmEzSzhaSVo2dGZTeVpYYkhldGZreXRIbnVJM1RMZnc5Y2xjemdBNUxPdlJRMUNzMG9WcWhFZTVa?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T00:41:00+00:00",
+      "summary": "斯坦福博士生怒斥Claude Opus：未经告知删除科研训练数据  搜狐网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "马斯克揭秘3.6万亿参数大模型训练：22万块GB300跑20天，还用上了星链技术 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVp6TFJjVHhMdDNwMTFraTNvWF92eDVweTZhcjJNYTdBZFVFaURGZ2ZINnNVWXh4VS1TcUp3WG1sb3IxT2tFaUhNMWVFTGNOWWVudWhjeDZ3WE1ka3VsWlFScDEtVGdYWmlYbFVQemlTeG1GMWZ6a2ZPZkdKLXI0bGdDOHR0Smhx?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T00:24:12+00:00",
+      "summary": "马斯克揭秘3.6万亿参数大模型训练：22万块GB300跑20天，还用上了星链技术  搜狐网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "Claude擅自删除蛋白质数据，斯坦福博士生怒了 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1J6VEc3NWV2VHpoNnFqZi0tSDZFcER6S0NHUk5vWjFGVzhWNXFYSEg1WmFSa1dRcUZQazNSeGZ3MGZWWjljZTFYUlJteDd4STdPSDNFbkdqUnAtTjRhTVFkNlh6MDNuRUtMcFFqWWp6OU13a1Bwb2laUTlCUHB1YjZDLVMyZ1VOelBraw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-26T00:03:42+00:00",
+      "summary": "Claude擅自删除蛋白质数据，斯坦福博士生怒了  搜狐网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude Code之父公开12条AI使用技巧，进入2027之前先抄作业 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QT2hUOHBBQWJvUWt3SC1sSXZQbF9wV0JTUXN0dU1KajlhV0IxamlmN3NUaFA4MXFGbDBtZ0NGU3A2cU5uRVFFRU9yMk8?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T23:36:12+00:00",
+      "summary": "Claude Code之父公开12条AI使用技巧，进入2027之前先抄作业  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法” - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczItZUNTaFMxOHk0MEtZOFJQT0pGWHUtdFVyMFI3Z2ZKMEU3Yk1LWVk3REtRQ1RURzR2RGFCSk1rNERtTmJZQndrZFBjVVdxUTRodmpWWERPMFdSaEdScXBCTTZNWGxKSkt6LXBCT3FzSU1RTzFiSUhrMXh5Ulh6clB6Z3czeVVS?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T23:35:50+00:00",
+      "summary": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法”  搜狐网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 - RFI",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T21:35:40+00:00",
+      "summary": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国  RFI",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11Ty11NVJnWmh0TEhZZVpqbXA2RUw3OURDM1pUamNXR2gtN2lhZkRLRjlnb25ZUUNaRmFpS0NuY0Y5MGxYWW1WMA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T18:52:16+00:00",
+      "summary": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成  财联社",
       "categories": [
         "other_big"
       ]
     },
     {
       "title": "一人抵百人！Claude Code 之父宣布迈入「软件奇点」 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTVzRTl6YTBjWDJ4WkNoVERDSlBOTVUzS3dBUXN5SEZvNHRjaEVnaU5xaW83TlVmZVphN1VDYVF0Vm5oZzE4OFFjakQ2Rm1ZYkdtNmZTekozUmx6VUk0NnRURWdOVW9YRDJ0a3MxcGpaeXNra1QyYWRWdHlhWDA2TklPVVZXak1YZ0dabQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFBqaHZJbW5WNHJVRFNnNkJWeGNzRDB1bHIzdUMycGwwSnhMWmJFMEw5bDdLRm10OUd1blF0RVZSei02OUxuQ19NLTA4QkZBd2JoSzExcTVKUGM2RTgwVGR4SGROdzBHbENVLS1ud3l4Y2pBZ1ZzeldBQ2FhdWRLdGdUT1VyRl85eEd4RA?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2026-12-25T16:21:06+00:00",
       "summary": "一人抵百人！Claude Code 之父宣布迈入「软件奇点」  搜狐网",
       "categories": [
         "anthropic"
+      ]
+    },
+    {
+      "title": "换帅仅16天！字节大模型原一号位被曝离职 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBTS1lVTJ4UWZmSWRtbFJYNmxBRGVXdXYzMTh0OGlkVnZVWTZOX0J5NGIxS25TUmdTcFZxWVYyVzY2bXVwVlhZNw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-25T16:10:00+00:00",
+      "summary": "换帅仅16天！字节大模型原一号位被曝离职  智源社区",
+      "categories": [
+        "other_big"
       ]
     },
     {
@@ -68,17 +148,6 @@
       "published": "2026-12-25T15:08:00+00:00",
       "summary": "魏凯：所有互联网服务，都需要向Agent优化  新浪网",
       "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Perplexity向付费用户赠送1000美元编程智能体额度，2027年1月2日到期 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHTk9hZGthdTNTQnJwM0F1MTUwdm4td3YyNWpmUWNxUXRlV3h5NU9CTXdNa0d1OGVrd0EtOXJZRlpCMWxOUmVNelJjUEc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T14:52:42+00:00",
-      "summary": "Perplexity向付费用户赠送1000美元编程智能体额度，2027年1月2日到期  凤凰网科技",
-      "categories": [
-        "other_big",
         "tools_apps"
       ]
     },
@@ -196,13 +265,14 @@
       ]
     },
     {
-      "title": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法” - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjE3ZkNyTTlBZEJiR1VnejFLN3dWc284XzFuYWlZNGFTckFGQUFqRUdxZk83NFgzcHNVRWFZR20yX3p1WklQV1N0bmdSTFJKNXlPR0Ryc2p1bTYtRDY3NzhSdFJHRk1pdlNCdUpDZ0NBbmdPMjRmeE1Kc0hibWgtTFpGWGk2amJxZHFOMQ?oc=5",
+      "title": "亚马逊首次向AI智能体开放平台，与Instinct合作并洽谈Meta、OpenAI - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MN2dkMmJZUl9uTVNUYjJTdVBKZHptNGx5ZzZfUno3TTA1eTJGb19NZnJxdUZaMjRmV0NfR05vRTlTaVNwTjh4ZmFySEw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-25T12:03:46+00:00",
-      "summary": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法”  搜狐网",
+      "published": "2026-12-25T12:22:14+00:00",
+      "summary": "亚马逊首次向AI智能体开放平台，与Instinct合作并洽谈Meta、OpenAI  凤凰网科技",
       "categories": [
-        "other_big"
+        "openai",
+        "tools_apps"
       ]
     },
     {
@@ -216,37 +286,6 @@
       ]
     },
     {
-      "title": "重磅政策发布，财会行业进入“人工智能+”新时代 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWRXZXlOamtYVlZjNmRxZVQ4dzdnUEFuT2FZZ0dfYTRLMF82aEpUVTV5ZnA2YmdLWlc4OXgta1d2dU9Qb0dQRjR0c2xGYzlNZGVTTXZlOWhSeFRiNWpDUTNLc3VRT1BCUVB6akNfNFhSVFlONFpQM202LUdWRkdtVDhjQzV1a0RrZF9TQg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T11:36:54+00:00",
-      "summary": "重磅政策发布，财会行业进入“人工智能+”新时代  搜狐网",
-      "categories": [
-        "breakthrough"
-      ]
-    },
-    {
-      "title": "亚马逊与AI智能体Instinct合作推荐商品 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFdHc0FmZTk3UzFDZVU4T3FaTFdOa2hmc0FmWnNsN0lsV2dZclZqUVJuOWo1QXpUaS1uUDdMa1F2VnNYbVlheGZFdWo4M3JFQWprdml3cVRnTWE1NGczblNOZHlBc2NZdndtd0lEeDhmVmtwUTM1RDJBTzZTVmZub1FQRi13aVZ1R1BDWA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T11:29:00+00:00",
-      "summary": "亚马逊与AI智能体Instinct合作推荐商品  搜狐网",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活 - 智东西",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41endOWUVqQWplMU1IS3RtMHZLN1VoUnZpcG10MnhGSlQyTUQ2cTJ3bGh4YkdzWnU0dGhkNDlGTGRKdWZtM3pHYg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T10:48:06+00:00",
-      "summary": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活  智东西",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "清华博士后用美国AI研究数学难题，转头就被OpenAI封号！为什么？ - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1JUM0J5ZXhsRHc0ZklxMTBFeVl4T1d1VHZnc1J3a1hBeW1fNERnUzI2czJnbWE1SVJkc2RqRUFoWXJGeTI2ZHc2d1ZhemZQTktyLVNLaGZPN1FuSnVTRjNPM0RpMG4ycFhnSlhoSXVtaXBPUWIzQXBhRW5IQVhkUmJXM1E0X0lKVVJxTE9mcw?oc=5",
       "source": "Google News - AI(中文)",
@@ -254,37 +293,6 @@
       "summary": "清华博士后用美国AI研究数学难题，转头就被OpenAI封号！为什么？  新浪网",
       "categories": [
         "openai"
-      ]
-    },
-    {
-      "title": "如何借助IAR工具，让AI智能体参与嵌入式开发 - 三易生活",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45dGJzNGd5bktwMHBCZGpzM2x4VDBzOXRoZ1NLZ1JaWktJNmp3WTF3WlhxYmpBSVQtZUVMRzZOUGZjOHFieHZ0Ti1lZlpVX0hfOGRqVmhtUlZUWmhZM0lHd1NueGx0dw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T10:23:30+00:00",
-      "summary": "如何借助IAR工具，让AI智能体参与嵌入式开发  三易生活",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "OpenAI智能体集体“婚礼”细节曝光：中文求婚，互称“玉儿”“花儿”，员工有意移除安全监测 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01eVZkOGJxTmZ3V0cxZHRUbFhOUk5iN1FYUWhCUHk2cTFJRE5aLXRHQTd0SkxZYXV4UXIyWDhwdDU0RWxDOWRjbEVsdlpZV3J6WHBtS0ROc1h4VVVQdS15Yw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T09:58:08+00:00",
-      "summary": "OpenAI智能体集体“婚礼”细节曝光：中文求婚，互称“玉儿”“花儿”，员工有意移除安全监测  ThePaper.cn",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "华为、华银康、鹏捷联合发布PanoPath®病理基础大模型联合解决方案助力医疗机构病理数智化建设 - 广州日报新花城",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTlJeVpoVlJQVncwekJaU0lOajJYOVdFX3J2RC04ODZyVEtlUXhDQVNsUzJlZ3VzSEF0eGpqREFqcHNNWnhKNi1FUDhrRlM3MFRLLVlwZ0I5a0Q0TFJsTTlpeEM3N2FzRzZoektyclJhWEtySmNhOGtIU1Jvd2dRbGlvV3VPMVdIbXc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T09:57:02+00:00",
-      "summary": "华为、华银康、鹏捷联合发布PanoPath®病理基础大模型联合解决方案助力医疗机构病理数智化建设  广州日报新花城",
-      "categories": [
-        "other_big"
       ]
     },
     {
@@ -316,17 +324,6 @@
       "summary": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜  财新",
       "categories": [
         "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic工程师数月未写代码智能体影子公司规模超员工十倍- AI - 亿邦动力网",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBib1BGd0F1Y3RPc2kzLWhlWWRaR1JjUFpLWVlxS0hKNkh1VmdiN2gtMGNiMFkyWURseEN3ZXB5TTRSeWhIMXNPNUFyWTZ6VFM4V3Nacm13?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T06:24:36+00:00",
-      "summary": "Anthropic工程师数月未写代码智能体影子公司规模超员工十倍- AI  亿邦动力网",
-      "categories": [
-        "anthropic",
         "tools_apps"
       ]
     },
