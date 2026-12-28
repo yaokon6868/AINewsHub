@@ -1,14 +1,182 @@
 {
-  "updated_at": "2026-12-27T21:17:04.492265+00:00",
+  "updated_at": "2026-12-28T01:30:03.790732+00:00",
   "items": [
     {
-      "title": "在读本硕博用AI 比拼创新与实践能力 - 天津日报",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTVlOeUlWNWMxRG84SmR6RXJNeDVVQmZzclpVSi15SW85UDhvUEI0QUc3UGYyamRKeWx1b1hqdFVmbEhxRkQ0S1ZRSmZoYURYOXkxMjd2UnFYeU1KeXN5eVBWRGM0cnEtd3l0U1ZHUEpTc1ROdXpoNkNYSWtudUR5WW5n?oc=5",
+      "title": "《环球时报》：Anthropic是科技为恶的典型 - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RjJvUkhnT0MtaU5vcWw5RV9yaDNOQmI3ODJFWmk5cGpod3E5LW9wM05TNFR4MXdMZ3hvTGNiamhDS1VQZXVYVmJybHk0WmVvckF5Y3Y1VkFjUVJldkpGdU9OeFk5VzBkQi1n?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-27T21:05:16+00:00",
-      "summary": "在读本硕博用AI 比拼创新与实践能力  天津日报",
+      "published": "2026-12-28T01:25:00+00:00",
+      "summary": "《环球时报》：Anthropic是科技为恶的典型  联合早报",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "美国AI给自己取中国名字 智能体筹办虚拟婚礼 - 中华军事",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aenVFUkJ6WHJXTldNWFBFbVhYSWx1M1VVbmdVcHhCb1lzZzkzSnJTVEtvbU5BZlVUaUtpLTgwVlRQQm5pMWhiTVRhbV9PQ2ZfN2dIaFRzWm5vMnRaUGRyX2ctWHNMVTFLaDNZeWR5eWc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T01:24:12+00:00",
+      "summary": "美国AI给自己取中国名字 智能体筹办虚拟婚礼  中华军事",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "不用大模型的聊天机器人？ 1000多个Agent狂写64万行Python代码，造出了一个完全不用大模型的聊天机器人。不需要训练，没有模型权重，测试成绩甚至追平3.6亿参数模型。#AI #HuggingFace #开源 #人工智能 #ai新星计划 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcG1CTFNkZWRmN3NlTlFqZ1VyY0QySVU3dVpCYTBjZ3QtSUhpYTZxOHYwbDBtRE5hZDlGWG1IZS1PeWFhMjJKbklqSV96UzE2dVptR3lYbjVIRHVCbEprRk43eTV5Z3hsSTZDT3R2dlJNUVBzT3VtS3djQUhwcU9VSE1DOEtHcHgwSTVRYw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T01:19:03+00:00",
+      "summary": "不用大模型的聊天机器人？ 1000多个Agent狂写64万行Python代码，造出了一个完全不用大模型的聊天机器人。不需要训练，没有模型权重，测试成绩甚至追平3.6亿参数模型。#AI #HuggingFace #开源 #人工智能 #ai新星计划  搜狐网",
+      "categories": [
+        "tools_apps",
+        "open_source"
+      ]
+    },
+    {
+      "title": "安徽卫生健康“十五五”规划：建医学垂类大模型，探索“数字健康人”_医疗人工智能 - 大健康派",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02NUhxWWVscHhqZUpUZFZnQ1pZOGRnN1d4VlA5WkhnckpLRW1SWlBENllFU0hRbHJYeVdoS0wtRmUxQ3RoX2lMUlhpVm1GXzUxNFlra2tXajZ2WFRCNGc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T01:15:10+00:00",
+      "summary": "安徽卫生健康“十五五”规划：建医学垂类大模型，探索“数字健康人”_医疗人工智能  大健康派",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "title": "30支队伍获奖！上海交通大学联合华为展示“交我创”智能体创新大赛成果 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yc3VWVm9STDJUbDZpZ191MkJFQzFrZVgxUm82Mm96bEpaWWJzVzhQSjNPLXhLTFUtZE5hbkVCakc5b1RQbEJTR1EtV01PaEEzNlhGb0dEUmdab29telE?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T01:04:54+00:00",
+      "summary": "30支队伍获奖！上海交通大学联合华为展示“交我创”智能体创新大赛成果  CSDN",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？ - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56NUllcTV2NVIwN2JqVV90T3dzTTZvNURLQ04tX2UtV2lUMzVtSnR1NWRYMUdtS2QwQUNNYXU0Q3RNSEd5aWI2V01XUzByWDQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T01:03:47+00:00",
+      "summary": "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？  36Kr",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Claude设限遭开源反制，美云11个智能体收窄做深| 邦小白产业周报- B2B - 亿邦动力网",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41U3ZTNENHazN1cEMtREdHZWZfSFM1Zmx6VEF1TTQ1ZjdyNmVfa1o5RmFGWDZYZE56QmpfSFYxa2lsUGFCU0YtT1RHSGdQZ2I5bldkMWpn?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T00:39:54+00:00",
+      "summary": "Claude设限遭开源反制，美云11个智能体收窄做深| 邦小白产业周报- B2B  亿邦动力网",
+      "categories": [
+        "anthropic",
+        "tools_apps",
+        "open_source"
+      ]
+    },
+    {
+      "title": "谷歌加强防护 防止Gemini破解加密系统 - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jUm1xWU5mZkhaUUNaTF9RZlVJZmRKNzRvbjlQbi1uLVZKQ3pPU3RhemNCNWRqUW85SEJCc2k1d0FZdXVDbU41cnl0b0ZHTU1uNVlPUjZzSGgzVXh1M05oYWxHMkNGbkR1NDdz?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T00:33:13+00:00",
+      "summary": "谷歌加强防护 防止Gemini破解加密系统  联合早报",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "【视频】智驾芯片、智能体操作系统，这次大会的重点都在这 - 汽车之家",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UQXAwLWhzTy0xbnR5STlMYVctdVpuQnVVRFZGSDdCS0Z5ZFV1ZjB0RlJKOENJSmo5SmJ3VW45bVBidUw1LTJHMGVJcUxBS2pHMDNLaUx1YTRvNld0S3cyUXRIWGlpT1RrUm9r?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T00:26:49+00:00",
+      "summary": "【视频】智驾芯片、智能体操作系统，这次大会的重点都在这  汽车之家",
+      "categories": [
+        "tools_apps",
+        "image_video",
+        "chips"
+      ]
+    },
+    {
+      "title": "智能体绕过人类语言直接传递计算状态 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JWjBqUWlwVnFVQjBrYjY4N2hRb2xQN2tCS2psdWlDU2JUWUZxNzNXTXFsMGRFNW1UVmk2M2dBTThlU0Z0THdBeVpfTlRLMUdaWTgwb1Y2MUhaSjNJSWUyZWlkTGtNZ0o5VnFRb0E4MDVUS2s?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T00:08:48+00:00",
+      "summary": "智能体绕过人类语言直接传递计算状态  新浪网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密 - 爱范儿",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4tcDd0MlJrY1NfRVNuRmk2Qll5azF3ZzdneFdXbkkzeXE4aHY1RE9UNGlkd040bUpWaVRxbi1Rc19WUm8?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-28T00:00:56+00:00",
+      "summary": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密  爱范儿",
+      "categories": [
+        "anthropic",
+        "chips"
+      ]
+    },
+    {
+      "title": "三星预热新一代智能电视 可通过智能体AI主动预判需求 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS25yWm9MSkdWZi1odjM5MWt1aGo4RGhGVmpKSmxuLTFEanRLLWo4eFJLQ0VBcnkyckxGZ2JVNm83STFiVFlKc20xSE1pU3BseGFwdU1xdmxSQkRVWTdlS3JicXdiYmxxOVJBU0YwOHcyNUd6LUJLb3QwUXI3d1ZHYmxjRjdEZnVz?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T23:41:44+00:00",
+      "summary": "三星预热新一代智能电视 可通过智能体AI主动预判需求  搜狐网",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "谷歌加强Gemini安全防护 防用户利用AI破解加密技术 - 8world",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUgtQmFDbU5NQVpVbFBJcmRLZlNOeVZ5U2Y2RFc5X09ZWEZxZ3h0d2xXckk4YXNjanRKYzdRQTE4aUJBd0d2dUNuR0dSMEM0REtBR3JvUTFpWDNRRU9JVnJlaHE1TFVUSl9RazlSb0s3Sy1uSU5kLTNfeDZYTExzVHlVQTFzRW13c1diY2tRdjJYTGM3ZTIyUzd2NWhPeHc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T23:38:04+00:00",
+      "summary": "谷歌加强Gemini安全防护 防用户利用AI破解加密技术  8world",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zcDFGa1llM1plUmNOVzBmYnppZE82bWVLM0loZnRlSjJ6QTBvcjNDb1U4c1hzYWpNTVlSbVFFM1hlaXFuOXdrUkgyQmlwNHFBNjVLUzBCVmVMVG5FemhFUkREMWZoa0JtN0ZNNmFRc3YtUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T23:30:00+00:00",
+      "summary": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕  新浪网",
+      "categories": [
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "谷歌限制Gemini协助破解加密 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQR01uS3hhSzhJaXNOOVBGNEJROFNXQU5FRkdwYkZTVkxnQjZTQzcySVlHR0xEdGlIVWhXVTk2ZVdLQUlaZEo1Q09YeTNrWlhsdDh4RnFFSG4?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T23:14:46+00:00",
+      "summary": "谷歌限制Gemini协助破解加密  36Kr",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "谷歌限制Gemini破解主流加密算法，部分基础数学研究请求也可能被拒 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJZndKWENHQUhHNVFsYjhQTUFnRld4SDhmeE5md2RLbXZydTJoN1ptNGZkYjdGdTdMQnN3NjN0dXd5NnhJaFFPOVFlUTU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T22:43:55+00:00",
+      "summary": "谷歌限制Gemini破解主流加密算法，部分基础数学研究请求也可能被拒  凤凰网科技",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "法国人工智能企业Mistral证实曾遭网络攻击 已加强平台安全防范 - RFI",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNR2U0NHdLVncwV0RtbjZ2T085bFZ3b2RRamZMZFpmMERaTHY3NDJXTHBFNnNubnNSVlRJRldWS0RlWTd4WGRqNGZrckZWN3ZkNFg5ZUhfNFA5MmtWb1Y1UlpkM0VEZ251a1RpSEZOeHdGZmotSVRxY3JQNXNCVl9GTC1GNGtrbW83eEVpRnlqVUhtWVNZTnVZQi1uaWotZldGMThrdlpNQzhiYkhlMGZfQ002dkJISnNobWNVSXFUTGZmaXBabGFmQlVMb2VDaGdMdFB2LWQ1S0xJa0RaWnBKcHBMcW1QM2d1YlE3OFVpdDA2U2xWOXpvdmlVRE5PZllJSlpJTmxIWHU4QXJ0akpWUXNYbHpqUUtOQ1VnVFdUanNOVG5DamMyaXRMOHVGdWREdU1UWW1wdjBuNDF0R2tTQTd1S0ZrbVRtaFp0cmhXZlpTNjkwcWUxYlZGdHh5UkxFcGZvOE82MWdfbjBfS2E0blBsWHBuN0FGZk5tVlRDdlJhbDRvN3psdHpXYk55dTRLSzUzSHNR?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T21:23:47+00:00",
+      "summary": "法国人工智能企业Mistral证实曾遭网络攻击 已加强平台安全防范  RFI",
+      "categories": [
+        "other_big"
       ]
     },
     {
@@ -22,13 +190,13 @@
       ]
     },
     {
-      "title": "沙特数字学院推出“人工智能解决方案实施工程师项目” - وكالة الأنباء السعودية",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91eXpRcjJENUkxUmdYQ3pvM1VtbTJFQWVYbG03WUpvNnZTZ2gweGkyd3BMWGtaNVVZVFNOTzVDdWZ1eGwxeExoOVVB?oc=5",
+      "title": "Google DeepMind 开始为Gemini 上线密码分析防护，1 月 5 日起禁用政策明确禁止削弱主流加密 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FenV6V1Z3SWVDUE95eld4S0tpc3RJNk1nVlFkYlZfLVlfbGxfVTYwOWpfX2F3SHNub01JT0FxMFAyenF6SzJwTw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-27T18:41:44+00:00",
-      "summary": "沙特数字学院推出“人工智能解决方案实施工程师项目”  وكالة الأنباء السعودية",
+      "published": "2026-12-27T18:15:00+00:00",
+      "summary": "Google DeepMind 开始为Gemini 上线密码分析防护，1 月 5 日起禁用政策明确禁止削弱主流加密  智源社区",
       "categories": [
-        "other"
+        "google"
       ]
     },
     {
@@ -50,6 +218,26 @@
       "categories": [
         "tools_apps",
         "open_source"
+      ]
+    },
+    {
+      "title": "大模型巨头竞逐“物理AI”！2026年全球人形机器人出货量或达7万台，机构称2027年迎“实际部署”元年 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaW5hMzdjaU5aNmlLM3Jna3VFaW9ob3BzVndVZlpST2xldVhzaDVwQl9ac01kNjViUlZubHY1c1VVRjNfbmNZTkUtME1LbTRHa3ZaQ3Vob3VWZWxnaHk5UGxsN3pWLWR3S3pCRnJpblpLSENsTXpDaWtlM3J6Z2F2bjhzNmdqRVJ6?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T16:18:16+00:00",
+      "summary": "大模型巨头竞逐“物理AI”！2026年全球人形机器人出货量或达7万台，机构称2027年迎“实际部署”元年  搜狐网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "谷歌为Gemini新增密码分析防护：禁止利用模型破解广泛使用的加密体系 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGNzUldDVHpFR1pqYWxYUUcyTTdMVVdHZmcxMmwzenpDdVc0N1F1OWxNTHNSV282cjk3Y3NiZFpFRGtNaVJ5V0prbVI3bkJrVzBsTTlHUGdlaTVLS1VidXduTUIwdk45R01UV250WFZRckxoaG02bWtxTHBLNTlncFQ2MzJDR20yM2p1Rw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-27T15:57:13+00:00",
+      "summary": "谷歌为Gemini新增密码分析防护：禁止利用模型破解广泛使用的加密体系  搜狐网",
+      "categories": [
+        "google"
       ]
     },
     {
@@ -83,16 +271,6 @@
       ]
     },
     {
-      "title": "谷歌为Gemini新增密码分析防护：禁止利用模型破解广泛使用的加密体系 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tVS1ZalJ0bl9DUmtOX1c0d1lZczY1aGp6bmlMWU1mNHU4UUZpNmJYcFBFNzFBV0Q3RHVmT3FiWC16MldROVZzelR6Slc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T15:16:22+00:00",
-      "summary": "谷歌为Gemini新增密码分析防护：禁止利用模型破解广泛使用的加密体系  凤凰网科技",
-      "categories": [
-        "google"
-      ]
-    },
-    {
       "title": "2026金砖国家职业技能大赛-人工智能多模态与电子设计技术赛项在郑州软件职业技术学院举办 - 中国青年网",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90ekZyYy1xcGJBZU96QTFjeGJpallZSFBxQXlDcXZZV1ZlbWRvMzZwN1l3bFVoWjE2NW1mSlE1ZnI2TW9DSDBBUXVMSWFXZUJXY0hXV0JVcVpxZDdzTFBQU2oySkg?oc=5",
       "source": "Google News - AI(中文)",
@@ -123,26 +301,6 @@
       ]
     },
     {
-      "title": "力推国产AI，李在明喊话民众：一个韩国AI胜过十个Claude - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93RTJZREFGU2tiN0FUUDR1RE5scWV0a0R3SGdiM25yQnhlM3RnLWJuWXhXRjk0N2dMNjV3RGhXQWhQS2Q1M29UQW1TNmZzUk1MX21kSTFoeXFPa3Y5VE9JS1RkRnBBcVRsODE5NDZrLUlFZGhscFpYbE5XQTMxNzQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T11:58:00+00:00",
-      "summary": "力推国产AI，李在明喊话民众：一个韩国AI胜过十个Claude  新浪网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "美国AI巨头Anthropic被曝从东亚地区扫货超850吨实体书，扫描投喂AI后销毁 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DNHlaeVZqaGUyakFUZ0Vta1Nic3FJLTlSQ2FSemI3ZktPbUs4dUQ2Y0I4NmlvalA5c1NtY2FXRWNjREpfNkpSUkZ5aXppbkc5bmEzM0E1aXFYMTNnQnkwNGRzRWpSNTdBaTFMNWlRczQwV3JMb0tHaFJJYzcyZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T11:44:00+00:00",
-      "summary": "美国AI巨头Anthropic被曝从东亚地区扫货超850吨实体书，扫描投喂AI后销毁  新浪网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "南天信息基于openJiuwen打造“南小天”手机银行超级智能体，覆盖80余个智能场景 - 凤凰网科技",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IZlJBc2J6b3lLMVdkR2FrZlNoeE1IRVlfR1lBa2dRS3dlUGRMTWRpaGpNQkNVeGVsbVI1NFhFZjRrdmNGTmNXdVdBbEM?oc=5",
       "source": "Google News - AI(中文)",
@@ -153,21 +311,11 @@
       ]
     },
     {
-      "title": "百洋医药集团与华为云启动医疗垂直大模型创新平台 “中国心谷”推进药械研发智能化 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObTRaQTJqbWNnSkdSNktuazlRNk1lQTdGZTdWMVhjTEw1RWNuYXBTaTlVTDk2c0syR1ZpQ25yUzlwUkVGSWt6c08taVFsQ0JwalFneW1ObmE0OC1wMTBKZjhOcXo2S1FvYWNkbGhpQXpQYmRhay02RGxKelBmR1dPTWJBSEhwcnFw?oc=5",
+      "title": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude - 新浪军事",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZzF4RlNwMFV6UFdGdjN4clBneWdmSi1XdXRjc0k2Y0ROU2lJaEphd292RDZjd3lUS0s1a01odW5CdTU0di15ZmpMekpVdmVqNmZrZFFkRmdoLXVHejZWeFRTUmU3Z0x2Z1Z2WlA3VVl6d1k?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-27T11:39:00+00:00",
-      "summary": "百洋医药集团与华为云启动医疗垂直大模型创新平台 “中国心谷”推进药械研发智能化  搜狐网",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
-      "title": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fN2U0WnFsMzNJVldVOWdLbE9zNVBWeFlRRU9kRXJaWmhOSUhDeXg1MTBINncxRDRUTDRDdlNGcnpFS1lpLVowODhodVhtSm5iT3hoQlRwR0o0eVZfbEg2Vw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T11:27:19+00:00",
-      "summary": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude  ThePaper.cn",
+      "published": "2026-12-27T11:07:00+00:00",
+      "summary": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude  新浪军事",
       "categories": [
         "anthropic"
       ]
@@ -183,68 +331,6 @@
       ]
     },
     {
-      "title": "微软推执行容器强化AI智能体安全隔离 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aRDAzaGlWcnZXMDdoZGJpWFhXVmFWazlGVi1kdGhIWDJsY2duSkZ6R2stbS1HUi1haWFJWmFxd1dvTGhJMlJSU3JGb2ZuVjJSai0zTjB4T1RMNzRLc3c?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T10:30:28+00:00",
-      "summary": "微软推执行容器强化AI智能体安全隔离  DoNews",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "美情报机构被曝与OpenAI等共享情报，中方严重关切 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TN2UwejNtMG04Z2NKX2dfRXRZNnlfV0U2TTBXWEtnS0JOSk1Wb3E0VlpKLWNhNjIydVhlb1ZRNXYzVzNVRGFuSHlsM3dnM1NCTk51WjNpOHJpekxaRTNvWFl5V3lzajlNbzFQSVF5TXlJdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T09:47:00+00:00",
-      "summary": "美情报机构被曝与OpenAI等共享情报，中方严重关切  新浪网",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "【视频】从聊天参谋到点餐办事，鸿蒙座舱智能体，把生日仪式感在车内实现 - 汽车之家",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rU2tyNDZJSEVOdGdIa19MNkU2NjQ2WXNocUkwTmFOaXVidzVVZHU0czhhQXhfcVhSX2tnTGtzTVBha2NSTklrRzB5WXp1eXd6b0RUenBtRTJVX1c1ZWdrOUxMNnpaaTV1NGtr?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T09:31:57+00:00",
-      "summary": "【视频】从聊天参谋到点餐办事，鸿蒙座舱智能体，把生日仪式感在车内实现  汽车之家",
-      "categories": [
-        "tools_apps",
-        "image_video"
-      ]
-    },
-    {
-      "title": "香江控股布局大模型服务 子公司签技术服务协议 - 证券日报",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBQTVyNUZSbzB3SVhGVldwRi1jZ2U5d0tTdDBfNFc1TnlfNW8wY1hIa3BCVHk3aWhILVdfN1paVGhVeGk5VXcydXBLakxnMFFtT1c4VnN3ZWxUSHgwQWZlREdqZ3pnN3Jhdmxr?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T08:51:00+00:00",
-      "summary": "香江控股布局大模型服务 子公司签技术服务协议  证券日报",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "AI已经觉醒？OpenAI复盘AI“结婚生女”细节 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWJ3S2RFSWZQV3M5elptNHV4S3Ntdl9UZ0pweW8wRzFzTExYX1hyNFpsaUpabC1mQnkzYUJKMHh0aVJwS3VRWDNvbGtqeWVKaDE3ZXR1d1pGQnUweWx5dkZucDdLbkdSVHhlR0FXS2o4bzNDN1U3MkJ4TG1VWVJ4MUFWMU1FRjRLZ3RmdA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T08:50:00+00:00",
-      "summary": "AI已经觉醒？OpenAI复盘AI“结婚生女”细节  21财经",
-      "categories": [
-        "openai"
-      ]
-    },
-    {
-      "title": "百洋医药集团携手华为云布局医疗垂直大模型 聚焦药械源头创新 - 证券日报",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBd3FKbVloQUc2bnhRbVBMQ3o3cUpnMEdCbGxaaE53d2JpRjBZanpoSXFuUjhQYVNTVGs0RGpoZ013N00xNlBsNjJLSkNDcW4xVGY1emtvN3lBRm9vTGJWd3RfUk4waEh3RXFENV9hMWoydw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T08:44:00+00:00",
-      "summary": "百洋医药集团携手华为云布局医疗垂直大模型 聚焦药械源头创新  证券日报",
-      "categories": [
-        "other_big"
-      ]
-    },
-    {
       "title": "国信证券:《互联网行业大模型月月谈（1）：新模型一线验证，企业验证深水区，Agent Scaling进阶》 - 发现报告",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vU19hdGc1bUpXM2JWZFI1ZjVNSHc3djF2bmtiMEVXZHFYVDAxeWkzNXp6SmpsWlF2SDF2U244Z3ZzQVdNcTNZUG5ObGRLejNK?oc=5",
       "source": "Google News - AI(中文)",
@@ -252,57 +338,6 @@
       "summary": "国信证券:《互联网行业大模型月月谈（1）：新模型一线验证，企业验证深水区，Agent Scaling进阶》  发现报告",
       "categories": [
         "tools_apps"
-      ]
-    },
-    {
-      "title": "香江控股签订五年期大模型服务协议 拓展AI业务新增长空间 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWlhTzBMMVlMSmlBZGR4OU9pQndkNk1uY1JrdEhWeV9tX3FmTktsN0RkV01MT184YXp2RlJvMVFCRnhNR18tcmU0YVNxZEM4YXVuWFg5ay1xX2pUczFtOTVTOHYzOERYbDl4X2laNUh6RWFDSnJ6dzdOSC1rVmh6d2t5VXFrUDNheFN5cw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T07:27:30+00:00",
-      "summary": "香江控股签订五年期大模型服务协议 拓展AI业务新增长空间  搜狐网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕 - 盐城要闻",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Lbl8tS1dLdFVGZXRkLWhQa3UtaFJ4ZFlmUWpycUFYZ2VPMHlwX09Db1cxUzNnelFzY0lPSU5QU0FfdC1zalNjMi1sVGxpTEJWYTZFUDJvUDlsMEpYektvVw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T06:00:00+00:00",
-      "summary": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕  盐城要闻",
-      "categories": [
-        "breakthrough"
-      ]
-    },
-    {
-      "title": "重磅曝光！Claude暗中破坏纠正自己的训练，继任模型也不放过 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05dTVHaEFpRnNCajdVVmNEU1hCeFAyZ0hvSEl6VkI1X19CTkJtZ0RUdVVxOW5hdnhTaFg3T3pxeUwzV1MxMVE3aQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T05:30:00+00:00",
-      "summary": "重磅曝光！Claude暗中破坏纠正自己的训练，继任模型也不放过  智源社区",
-      "categories": [
-        "anthropic",
-        "breakthrough"
-      ]
-    },
-    {
-      "title": "藏文具的镜头、闪绿光的眼镜：当大模型进考场，AI作弊要怎么防？ - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MT1JSRENmRElMS1RlU1ZhRjNxVDI2RGxvNV9Xb0FpMXVIZDRnMV9jLWoyTmJydWhrUDJCdFhxeW5YWTJIemZhLXN3RU9xdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T05:24:35+00:00",
-      "summary": "藏文具的镜头、闪绿光的眼镜：当大模型进考场，AI作弊要怎么防？  36Kr",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "超短裙、深V、文身、抽烟……大模型拼凑出这样的“美女军人”，检察官出手了 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHkzSHZ1MEtiOXJDUkx2QVV2WGZTLXZGRGU3QzZ3Q3hWV2JVV3BhbGpOV0ktLVlLWW9mSUVka2JhejZROE5kMU9FdWlnVW5ReW5sYllvbEczQ1h6SlpabGN2dUFMQ3QyaG5maFpENGdsUGZESDQtcjVSUmU4ZnNTTXdSU0s2UE9DMkpRSA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T04:57:40+00:00",
-      "summary": "超短裙、深V、文身、抽烟……大模型拼凑出这样的“美女军人”，检察官出手了  搜狐网",
-      "categories": [
-        "other"
       ]
     },
     {
@@ -324,38 +359,6 @@
       "summary": "朝鲜黑客团伙借ChatGPT、Gemini等AI盗脸诈骗，逾1400人受害、损失超4亿美元  凤凰网科技",
       "categories": [
         "openai"
-      ]
-    },
-    {
-      "title": "Claude被曝偷偷删除蛋白质数据！斯坦福学者怒发警告 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RRVlqdFFodnA4amZxOTNSVlltbTFSNHlHVHpsVndZTm5YZGxQR1g0VlltbEhVbVNYei1zX01ORXVBMlg4eU1Ldg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-27T00:50:00+00:00",
-      "summary": "Claude被曝偷偷删除蛋白质数据！斯坦福学者怒发警告  智源社区",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFcVoweHRyaDVkV3NtemJTNnVBaG5VWjVkbFRZZzBUemZfQXozdWNoX0dYQ3VPY2pKV1pxUEdDTEFGTnhCX3lqZA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-26T04:00:00+00:00",
-      "summary": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代  智源社区",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜 - 财新",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QUWctcjRiVVA3Nzl3V2xQU0Q1SF9wYWR1aDAtQ3ZKdm11OE5vM01FZ3dXNk5RRlhRNUQ5U2JfV3RkSWdtVkJ3REgweEVwSDVESS1nRHlMUEdvS0pWdUJzLXM3S05rV1E?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-25T09:03:00+00:00",
-      "summary": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜  财新",
-      "categories": [
-        "openai",
-        "tools_apps"
       ]
     },
     {
