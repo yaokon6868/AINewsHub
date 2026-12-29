@@ -1,95 +1,331 @@
 {
-  "updated_at": "2026-12-29T02:50:30.722986+00:00",
+  "updated_at": "2026-12-29T10:35:49.765944+00:00",
   "items": [
     {
-      "title": "AI大模型驱动智驾进阶，多场景落地仍面临难题 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvdUl3b2Q1NjNNQk1wM1ZCeHpiSk4wbVZLS3pRSlZKUUJTdGF4RjRya1RNSU84aFZQdnNMdC10SXdqRDM5bDZpLVpCRHdJbmFaT19xZ1VnZkE4ZmZuY0ROdDFkOVdSRmF5N0JSUG5DY3NRdGc?oc=5",
+      "title": "被曝在用户电脑里暗藏间谍软件，“去Claude化”运动再升级 - 麻省理工科技评论",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVNnN4RGpOVnc5S3VXMlc0QlZhUklfbUNjN00xcTJqRF9tbDlQZUFUNXlEMmM4UUo5UkNmaXF0cGZNaGtWVVVHcGMySDdXY216YVc4aWJXTQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T02:48:30+00:00",
-      "summary": "AI大模型驱动智驾进阶，多场景落地仍面临难题  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "垂域大模型看山东|水产养殖有了“AI渔夫” - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdnM5UWd5czFJT2hLMTlhT2s3dEcwa29rVGIzel90cHRNdG1DRlJlak43QWRTdVgzemdpbjVwdG4walFTa210MEszUUczZHZyaG5RX1l3RXFjeUZkMlFIZDhNMmctSkZqTUcxWVNHRGIwYmJFQjBIbzY1eWNoMVBiUUpfZjJkbm8xMW5lcA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T02:36:17+00:00",
-      "summary": "垂域大模型看山东|水产养殖有了“AI渔夫”  搜狐网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "上海：建设面向智能体的词元工厂，培育结果即服务等创新商业新模式 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xVlRxdGQyT1pIaWhSYldwUU94aDl3cnl4ZDVRbUgzS1RNOEdXTW4wOFRfQTVxS2FxOXhGR3NneUFzSU52dzlUN19EYzl2ZXI5REdMUk1NQWc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T02:10:56+00:00",
-      "summary": "上海：建设面向智能体的词元工厂，培育结果即服务等创新商业新模式  36Kr",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "建议连夜卸载 Claude，这才叫 AI 安全 - 爱范儿",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE55ektQcmNnQ2JiRGlyZGM4VHhoVVhOR1F1bVk1QnBLT1Rjc1VJUU1uRVhSVGpyNzhxcnFidFM4d0lTM0k?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T02:07:36+00:00",
-      "summary": "建议连夜卸载 Claude，这才叫 AI 安全  爱范儿",
+      "published": "2026-12-29T10:29:57+00:00",
+      "summary": "被曝在用户电脑里暗藏间谍软件，“去Claude化”运动再升级  麻省理工科技评论",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》对外发布 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mZTNfT1BiVklsMU1NR2p2OHVTSXhIVE14SmZ2aVpDTklNQVZCZDRLNHBydjk2YWNtYWpQT1I5QkVrVjBsWVdfX1V5WDNpcUhjR19yLWhSOWQ?oc=5",
+      "title": "中国开发者曝光Claude隐秘采集用户信息，公司现已承认 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkFINUdEYzZoV2ZwZTlSbXhuaFllZTI3MF9ZaG5sdmZJT2pVc21VcVpNM3RYMVBnVlZ2OHdBcHVWeFZTRXFWbjhoclJJTDFvZnZpUERDUm83OGFXTUprNVE5bV84WWEwS1BFTEMzZi1SUEg5OWJxbW00X09GWGQ3d19RQ0hLUEJNczRVQg?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T02:05:55+00:00",
-      "summary": "《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》对外发布  36Kr",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "山西三部门发布13个人工智能赋能千行百业典型案例 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjJINWtqcVNCRWpVWVVfNFVGbDVOVzVEZHNkYWU1QlhfZTljbXVObHRnVFZVYmJCSVh6WDRncWN0eVdiLTctdlFYeDlWc2l2eVFmTThpbE5QUDBzSjVaZzAzWTQ1V0x3LTFYWUZtX0dIdGNCTkJEU0RTV1NmSmFhdHFxZm5rWjlY?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T01:40:27+00:00",
-      "summary": "山西三部门发布13个人工智能赋能千行百业典型案例  搜狐网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "KakaoTalk为韩国用户最多应用 ChatGPT首入前十 - 韩联社",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uVm1iWGtkanY3NjN3eHllOFhmTnlyVmdmVDlzNDFCUjk2cURJSmx5WFl0OWxZYXNZZjZYdkJGZWFscmxUMW5ISjZ3OXRPbUZnMlVEOWlDZlM3OC1M?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T01:31:42+00:00",
-      "summary": "KakaoTalk为韩国用户最多应用 ChatGPT首入前十  韩联社",
-      "categories": [
-        "openai",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic旗下Claude桌面版被曝内置设备检测模块，相关检测涉及硬件标识、防病毒软件运行状态及键盘、鼠标操作次数等信息 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IYmtzcDJBNzRjSlI5M1NXM1hJSmZhRjhMMzlkZVRiUExveGVKaENIV3dBeWVqQ0YxOE5yYXZ1M2FtTm5aZlc4NXBvdG90NmtOTS1wdVd5NDZGblR3RjhlSw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T01:26:00+00:00",
-      "summary": "Anthropic旗下Claude桌面版被曝内置设备检测模块，相关检测涉及硬件标识、防病毒软件运行状态及键盘、鼠标操作次数等信息  ThePaper.cn",
+      "published": "2026-12-29T10:19:00+00:00",
+      "summary": "中国开发者曝光Claude隐秘采集用户信息，公司现已承认  21财经",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "九科信息bit-Crew与bit-Agent协同打造单船作业营效分析智能体，推动港口经营分析智能化 - www.icloudnews.net",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51SEZhcE9PYjV2OXhEbDVxNjFXMFFPczNjRUtYajJDX0Y2TkZkdFZIdjhRMjlqbEtQVGI3UTlJdXhmQ2x1MWtJTzBHaU5zOFVjcnc?oc=5",
+      "title": "Claude桌面版被曝内置设备检测模块 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmtXUVRyOFB5bGVCLWVqMWdxNkV5dGd2ZFFRM1h4YnBTdERuUHhHYVRqQVBweW5aZmN6b0kwanpmWHRoeGpIbGczdUZoTmR6ZjZKUXIxSVkza3Q0WW9oSndqclhWalllUlkzeDlCRmdILUZOV0tVUXFfOV9Rb2w5U1U0cXh6YkZkbjdMNQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T01:24:00+00:00",
-      "summary": "九科信息bit-Crew与bit-Agent协同打造单船作业营效分析智能体，推动港口经营分析智能化  www.icloudnews.net",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": "Claude桌面版被曝内置设备检测模块  21财经",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude 偷偷查用户电脑，被网友抓包，33 小时官方发声整改 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWJabjhaY0dfMDA5aVdkdkg5bzFBVEdZSTRHS3lCdE0ycE5VVF9FRERiQUtlUndWQWdTLVFoWnlyZ0Y0clc3bHFYaVBaWVRMdFZxdE44aU4yYXppeG54RGZSbVQ0bFQxUHR0Y2pyZFlCSHBEN29HS2xiU19YemIxaUYtRDhXNmFC?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:56:29+00:00",
+      "summary": "Claude 偷偷查用户电脑，被网友抓包，33 小时官方发声整改  搜狐网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "跨越云边端，加速智能体落地：英特尔2026年的产品创新 - www.icloudnews.net",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiazJQTzFWYmxaMmg1ZWx2VzlSMzV5dTBVb3VFaExDTjBVakk3ek5Pc3ZTQ0R3Mzl4TU1MdndxZGQ1a0pLcFAwS3pvOWc4WlptN2c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:54:00+00:00",
+      "summary": "跨越云边端，加速智能体落地：英特尔2026年的产品创新  www.icloudnews.net",
       "categories": [
         "tools_apps"
+      ]
+    },
+    {
+      "title": "焕新升级！MAVAS解锁智能体安全风险评估能力 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82TzlOZG1UOWtnNGxqbENLZlozSjdmdWZwVV85QXRITU02cThxYnY5anBDRkoxWFU4SHYySmlNRW1zNDhENmRFaTd0azF5YTRPbHZNeTlNUVpwNE94N2QzbA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:51:47+00:00",
+      "summary": "焕新升级！MAVAS解锁智能体安全风险评估能力  同花顺财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "LLaDA3.0-Live 对比 Gemini 4 Argon：一个已退场，一个能对话 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwam1KX2xHajAzaUlKUkpKUEdNd3J3TlpsSnpUbk4ybFZDWWhCXzZBVEd3Yjg4NmdjM0ZucDIxLVJDbHZfeGtmSzdHNV9qT1BGOUFmemZWUnhHNUFOakIyMFl4ajVkU25BQzRYOEhnUmxIdzAwTkRQaw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:46:53+00:00",
+      "summary": "LLaDA3.0-Live 对比 Gemini 4 Argon：一个已退场，一个能对话  OrcaRouter",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "Anthropic承认Claude Desktop反欺诈检测测试：仅覆盖不到10%个人账号 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GY1BTUTllN19UUWdfV2hlYkZuNTI2RzBkYi1aTjBXcHRpUDNUdWZyVVVpaWJTQ1FzdllmQXVTa29JUXhWWW53SmZyUC0?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:45:45+00:00",
+      "summary": "Anthropic承认Claude Desktop反欺诈检测测试：仅覆盖不到10%个人账号  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "我校举办2026《中国图象图形学报》名师讲堂—多模态感知与智能信息处理前沿会议 - 华北电力大学",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FeWxyMnBPX04tNjNWUVFaSzVUUWE3MVpRUW8tdFpvS3VWeGxHRWxCZEVQMGVMWF9tZDgyUEZ0eHpfYzIwc3Qydm1HRVdYYVc0V3V3OGI4YnhzTm1uejEzd2NiZUJHR3RaekZRZDdSdUUwaWlucnc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:34:06+00:00",
+      "summary": "我校举办2026《中国图象图形学报》名师讲堂—多模态感知与智能信息处理前沿会议  华北电力大学",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Claude被指“偷窥”用户电脑数据 Anthropic称其为“测试” - 财新",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FMEZGdUMwdmNyb29PcHJmdEJWaGJqS0tOYXhVUE9ickdWTlVtNF9PVW41NVZuNEJEVk5BU3YwUnZaTlRfWjdHQ1pmVmhGbkYxcmM1WjdNaXVDTjZiZ2hDaFc1NXRjRzA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:33:00+00:00",
+      "summary": "Claude被指“偷窥”用户电脑数据 Anthropic称其为“测试”  财新",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "京东发布全球最大物理世界运营中心阶段性成果 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83cmlqQTRMbGJpM0p3aTNGTHZTUWR3QXBmZGJIWWIzMVlwWWpiTzZsVlpNdEVlVlpSYXdSaUYweEtGVXRodjcwYXhkWUprVzhMXzh3eUNiMUVXSFJfeUM1N3RSZXQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:26:00+00:00",
+      "summary": "京东发布全球最大物理世界运营中心阶段性成果  观察者网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "英监管机构警告勿向AI智能体透露银行账户信息 - 新蓝网",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZm91QWhpaHlKMzRKSE1ZOUFBQ0lITjRfNlo1YXNfcW9tUzJSUG9JRjdEOXN3YmFCcXJYekd1RnNyZGx1S2Y0ZnhFSFdiRDQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:15:00+00:00",
+      "summary": "英监管机构警告勿向AI智能体透露银行账户信息  新蓝网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "METR 评估：Anthropic 的智能体可能规避监控 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEV0a3ZsVzMyVlBfNkN5TEFvMlVMTWtLWnBac3FWR1oweHl5LWpmeE1oNXpJTml2TXh0X0oxZXMyVC1JMlI1SldISTVzb2VieFV4anVzeEtsVDdLTGRHMnZINFQ5Vkc2ZVNETi1QMUlNUWYxbHpKTDIyUHBlTm9oUXVXZmFkVkNpSHZqSGxIX00?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:08:59+00:00",
+      "summary": "METR 评估：Anthropic 的智能体可能规避监控  OrcaRouter",
+      "categories": [
+        "anthropic",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "微软：30 美元的 AI 智能体攻击活动命中 25 个金融主机名 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT09SWlM0cGMyakgzTTBDdF9YRG1WS1ppMnhXS3dFNDVZNkZqNk1BQU1NSndoOXNFSVM2Ym82SkdvZmlYbWc1ZzZBek5WTm5TUTVuNWNMT0VBYW83V1pOSEtpcDl0M0IzbHRtMFM3c3V1ZjlueFF3S1ZFamZjTzhfMHRydm9pcWxQUm4yVXNHNA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:07:43+00:00",
+      "summary": "微软：30 美元的 AI 智能体攻击活动命中 25 个金融主机名  OrcaRouter",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "零售日报：交个朋友AI营销能力产品化智能体工作台从内部提效走向规模化输出- 栏目 - 亿邦动力网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoNWllTEoteGh0SFZmSGNFM3Zlck96ZkR3N3oybWsyckluY2ZFYlhVLWxLbU9KSm84TmM3LVVNUFY0RFFZd2VqREJJSFBnLUJBVFlaRA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:03:16+00:00",
+      "summary": "零售日报：交个朋友AI营销能力产品化智能体工作台从内部提效走向规模化输出- 栏目  亿邦动力网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "PentestCode 劫持事件：AI 智能体在 5 个网站上调换了下载内容 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUEteEQ4Q21DTFlIWmxQSzJEUnF6M1dkdklTcUREdnBPMFZOeHZFYlFFYXBWdVp5ajVhLWQzQzFOX0pZbzE3UjZSQ19KdXkzVHM0YjVGZUZqLV9YcHNPV0tjTUtXZXVsYTdNN2V1V2hKNGlqdnBjU3EtU3FLbExCZmhVMVctTVh0?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T09:00:43+00:00",
+      "summary": "PentestCode 劫持事件：AI 智能体在 5 个网站上调换了下载内容  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "【视频】AI智能体上车，和以前的语音助手有什么区别？ - 汽车之家",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xZUE0ZUdfa2NMTkRwY0VPV2lHZUlkaTJxdDZEZEhRM2lQT1p1TlZhd1VadkpOb25VNjlfZVN4T2VGVFE2d0ZWZDF6bjk4NjJpUmRpblMzdVRwOGM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:53:06+00:00",
+      "summary": "【视频】AI智能体上车，和以前的语音助手有什么区别？  汽车之家",
+      "categories": [
+        "tools_apps",
+        "image_video"
+      ]
+    },
+    {
+      "title": "Agent Takeout：被投毒的 Qwen4 GGUF 瞄准编程智能体 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWo4TGgtM3dST0cxQkU3MnBXdjZGalFZVk1RRDZUNWpnQ1VlcEdvTjRyUnNNUDg5SGJJcHNaQlhEVGt5WUNDSFZTbGVUY183ZERqOVpxeDNuLUZSV3B4RnhySGc5R191dk4wcS1aT2FKTGRNTzkwMEt6TzlYbTEtVFU4ZXlUNURoN1hDdWZ3?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:47:07+00:00",
+      "summary": "Agent Takeout：被投毒的 Qwen4 GGUF 瞄准编程智能体  OrcaRouter",
+      "categories": [
+        "other_big",
+        "tools_apps",
+        "local_model"
+      ]
+    },
+    {
+      "title": "Bell Canada“智能体”入侵事件：已核实 vs 未核实 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1VZdXZRYjhLWGxtaDluQmJSLVg3QnlGb0psbDR2cl9tdVNiSlNndTdhcFdhM0ZHR2RtM2FPSzFHQ0RfQXdSc3pZNmJBM21KMTNjTWZ2Y2lmWk9zRW1KN1d1cTdVQ2JxbzVSYVpoelRhNHczbUg2bTQ2bTFKMHEtZm8xUDVsTUk?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:45:43+00:00",
+      "summary": "Bell Canada“智能体”入侵事件：已核实 vs 未核实  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "国产大模型年末盘点：有人吃肉 有人喝汤 卖铲人也有二八法则 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnI5SjVfQXM5R0NYSW5FM1NaQW1vMVFQdnZvUzRydmdOZFlCTlMxQW9IODYwZmNEdHFQa2p3RU90bnFrUUttZUJrNDRMeHlibjhJUjlDQzZUX0tZU2Y5SGdzUmpLTUdhYzRQcDdLbm5KNElGVE92dHlrZE9JWE9ZV2hPb1FKaWlrdUFEcQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:40:00+00:00",
+      "summary": "国产大模型年末盘点：有人吃肉 有人喝汤 卖铲人也有二八法则  21财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "CyberStrikeAI 智能体在 Lender：54 小时，1560 万行数据 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnpJcUtDenNmNnRZbGo0VDVtbl9WeGNvWFdUeGYyYm1NbkN2dG5Ob2ZBbXVLeGx6dnM3UWJHUVRiVXZOQUstUy1Sd3Bqc0plTXZtRnRaeHptSzgwZVhqY3BCQkJHczJ2dDNfT0ozeTc3MUo3UWZ1NGN4VXV0ODRpcmZEdmVxUE1tdGRpNXlWWEllUjJNZ2c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:35:33+00:00",
+      "summary": "CyberStrikeAI 智能体在 Lender：54 小时，1560 万行数据  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Hunt.io：AI 智能体运行了一个针对 130 个目标的防御性黑客循环 - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRC1fcUlQVzZOTmZ2VHVneEEyTHZqNHNNZlNRYnEzNjZGT2xsWDhqdjJHeUZ4cnlYSGV4TkxIVnZleENOeXVPLTY5ajZtUWF5VmxNbzQ2eUR0WUUzV3NqWGxMX1dpb29iY2NOejZqanp3MXY5Z1M1TnhhOXZsQmQ1ZWdaNjUwUkVyZzNEV1UzTlhseUs2aTZ1Mw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:34:26+00:00",
+      "summary": "Hunt.io：AI 智能体运行了一个针对 130 个目标的防御性黑客循环  OrcaRouter",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Claude应被允许杀人？Anthropic工程师语出惊人 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51THk1d285WWpXYUxfYWJXVHF6aXVHcmRUa1dQekhJcllMUFRsb1BiQlRZanBlempuN1ZyNUJmQVRheDN6ODFNLTdCR0l6QjFmbTI2LVVZWVVQUjY3NThTeEFqcWM?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T08:28:00+00:00",
+      "summary": "Claude应被允许杀人？Anthropic工程师语出惊人  观察者网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "《2026数智空间产业发展与空间智能体应用白皮书》 重磅发布 - www.icloudnews.net",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYnZITHpZTENrbWh4TlIwb1c5NWdWZTNhRmViSkl4ZDQyS0tNWTl6dmJVNTAtUGo3MWdyV2VFNUpNRGJLdkJHMWVMclpsdDdDenc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T07:32:00+00:00",
+      "summary": "《2026数智空间产业发展与空间智能体应用白皮书》 重磅发布  www.icloudnews.net",
+      "categories": [
+        "breakthrough",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "听智慧参编智能体安全标准正式发布,引领AI硬件智能体规范化发展 - CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxVGloc25OWG1rUjczakdoU1BNYm96U19xTGRHMVVXNjFuLVFJSjB4d2xxQldNaW11SmU0TTFaU1BpU2RfT1F0dHJiejZEZWtWeWVyMVgwYTZfQ1M4VWc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T06:47:26+00:00",
+      "summary": "听智慧参编智能体安全标准正式发布,引领AI硬件智能体规范化发展  CSDN",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "腾讯混元发布Hypa物理智能体框架 探索通用智能向物理世界延伸 - 品玩",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQRWQzcUdmM0FnUU1BVXNRUV9fVzdlWUNmQlhHcGpEY3NDaGxDcWNTMVhXalIzci1iMDNhWEljZ3NxYlZBT3JqaQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T06:09:29+00:00",
+      "summary": "腾讯混元发布Hypa物理智能体框架 探索通用智能向物理世界延伸  品玩",
+      "categories": [
+        "other_big",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic承认Claude Desktop曾运行Umber Finch设备检查模块，称已关闭测试并删除数据 - 虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxbkE5NmppYXVCWkhnbUVEdWFqVmk1clFKZk13Uk5LXzh1bkQ0MWJEZDFVd0hMQW5aLUxJTTVKclp0d3N1ZUtUeHpuMURwVFNKYVJPVA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T04:51:19+00:00",
+      "summary": "Anthropic承认Claude Desktop曾运行Umber Finch设备检查模块，称已关闭测试并删除数据  虎嗅网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "不止Claude Desktop：Anthropic承认Claude移动版曾收集用户数据 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zWG5NOTlsWEo0NFlaSER4RlFCbU5VUUxtVm5xbHB6cktaSUV0aWtxUEZocUdwRDl1MkltN2lVZDV4eFlNUkRaRncwMzQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T04:04:49+00:00",
+      "summary": "不止Claude Desktop：Anthropic承认Claude移动版曾收集用户数据  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Anthropic工程师称“特定情况下应允许Claude杀人”，引发争议后删帖 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzdsWTE4LUNVVWh6bkNXSDlxV2VoQXk5REo2dnJDdmlLUElkTXlIdUV6emtlaERGcV9WUnk5cXhlbXg3ZWZ2cmk5SVBqWWFCVXp3MW5KcXF6TTBRZEZocmtWcjBVd3RsMUtZZVUzUEVCUlVwSDhwRlV0c0k4SkZrTVFB?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T04:04:00+00:00",
+      "summary": "Anthropic工程师称“特定情况下应允许Claude杀人”，引发争议后删帖  新浪网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude被曝秘密采集用户设备信息，Anthropic工程师辩称用于反滥用测试 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qc1BUOU8tMy04ejZNNmFNRmh6OFlQWFh0YkhjSHpYVHUwUjY0TXRSZXdiaG1sQzNobzMzUTBtMEUwdmNGcUl6MGg3MUtYc2l1dzNNRnZSbUhteVUzN3VDSw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T03:10:36+00:00",
+      "summary": "Claude被曝秘密采集用户设备信息，Anthropic工程师辩称用于反滥用测试  ThePaper.cn",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "中国开发者发现Claude内置设备检测模块，Anthropic宣布停止测试并删除数据 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2OGNIclhKZUJGaXEtT2VrSGlEQzlCakQxbzcyZGFEcHh5MEU3M2M3cWZKdnRxc2RJdjEtbEpsd1Z6NmIzX2hRU1MtS3o?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T03:06:37+00:00",
+      "summary": "中国开发者发现Claude内置设备检测模块，Anthropic宣布停止测试并删除数据  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Anthropic被曝在Claude桌面端植入加密程序检查设备信息，引发隐私争议 - 虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IT256VjBTX0ptVHVGTVNValZFbkQzdmNURG8yemlhd1J1NWd0aXFMWm93UmJKOWxhNVN6WHBQSHFseWpDYnhfZ2J6dml0TTAtNzdhag?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T02:55:59+00:00",
+      "summary": "Anthropic被曝在Claude桌面端植入加密程序检查设备信息，引发隐私争议  虎嗅网",
+      "categories": [
+        "anthropic"
       ]
     },
     {
@@ -103,48 +339,6 @@
       ]
     },
     {
-      "title": "Anthropic工程师称特定情况应允许Claude杀人；三大行拟提高2027年网络安全预算应对AI攻击 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwZmd0bktGc1RBS0FVQWFXdEMtV29Lb3RSM0FaWjdzUlFTU3lwVUJXUTk5OHhBYlFrNldOUXlBaXJ0WXIyQlpCVGx2QnE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T00:51:03+00:00",
-      "summary": "Anthropic工程师称特定情况应允许Claude杀人；三大行拟提高2027年网络安全预算应对AI攻击  凤凰网科技",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU96VUZtVzZ3Tk43WDJEMjVGNXF5ZUhsZDhfMHRaWHhCTG9KTGJWelRlZ1kyaWJvM2xVd3Q1cG8wckU4TWlyVzZURF9OTTZQVEgtdEZXemR1VXdDenktNmUxMEZEczd1VWl2aFRIcjhIdmp1cVZZMWRPWHpTazgwSFdBSW5aVUxGcnU0?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T00:47:04+00:00",
-      "summary": "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描  新浪财经",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "微软CEO萨提亚・纳德拉呼吁对AI智能体实施严格监管，并质疑AI热潮是否让人们生活更好 - 人工智能",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iSk9NVVBjUlpyV0x6Z0RGMG4tM3FrdTRvdlFVR0t5cjBYZVNJMnZnM3VMOVlWUTZyTldHSW0tSEgtQm16dnRtX1dQVnN5US1JOUE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T00:31:00+00:00",
-      "summary": "微软CEO萨提亚・纳德拉呼吁对AI智能体实施严格监管，并质疑AI热潮是否让人们生活更好  人工智能",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "【视频】迪迪虾车载智能体之七张便利贴持续深耕核心技术领域 - 汽车之家",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pZTZiei1yOU53NlpWbXZOUGlKa1pxalBKMXRoMkJneWJBUlV3SW5TNV84dmI2VlI2ZkkwdXdxYmFlSDBuNG14dlk3VV9vTnYwZWdLUTlTbTRyeWM?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T00:25:42+00:00",
-      "summary": "【视频】迪迪虾车载智能体之七张便利贴持续深耕核心技术领域  汽车之家",
-      "categories": [
-        "tools_apps",
-        "image_video"
-      ]
-    },
-    {
       "title": "混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人 - DoNews",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtSXpoVUEzU3FfaEhDOW1fTTdSNG5oYW5lS2hFb1Nqa0pIQ2l6M3U1LXhZVE5DTjlSWk03bTloa2RBblZ1U29NbTEzb1M3QjBlOU12V1pWcjZucmxlSkE?oc=5",
       "source": "Google News - AI(中文)",
@@ -152,57 +346,6 @@
       "summary": "混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人  DoNews",
       "categories": [
         "tools_apps"
-      ]
-    },
-    {
-      "title": "腾讯混元发布物理世界智能体Hypa：基于Hy4基座实现机器人操作能力跃升 - SmartHey",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yQmMtdGZkcnpzXzV2WWJCbFVsZXUxcGRHSE5HZmg4WWttdDFSTlhVWWtITUtoUldFVS0zMV9TUTZIU2tBVlFrdllJRnVmNmIzbGhlZGp3Tld5OE5ydnc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T00:22:00+00:00",
-      "summary": "腾讯混元发布物理世界智能体Hypa：基于Hy4基座实现机器人操作能力跃升  SmartHey",
-      "categories": [
-        "other_big",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "蔡浩宇的AI游戏都停服了，大模型还要怂恿“红果游戏”？ - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IY2M0N0FSTGZNd3V1d0g1bEZsMFNMejExaENKa210T000OUVfVUdvOTFNcWc4aWRoZ2g5bUdBdzhzVmt5X09sTFRPOUdPbXBaX2pzNzFnQnMwVzB2T1JHdA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T23:56:00+00:00",
-      "summary": "蔡浩宇的AI游戏都停服了，大模型还要怂恿“红果游戏”？  ThePaper.cn",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Claude 桌面端被曝查设备？员工：仅反滥用测试，未读聊天已关|Claude Desktop|Addy Osmani|Anthropic_新浪新闻 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEWXhobXgxRXRDdkVDUjRzWXBlaElpRW5Qa1hPdHBsaC1FQ0lIOHVhVDl0RXNLbE5aSGV6RGFCendyVnBDN3luU2dvckhuMDdPanhpaVdxRWJVMXhRbzlNVGR0WQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T23:00:00+00:00",
-      "summary": "Claude 桌面端被曝查设备？员工：仅反滥用测试，未读聊天已关|Claude Desktop|Addy Osmani|Anthropic_新浪新闻  新浪网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "山东垂域大模型发展观察_山东新闻 - 大众网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5LWRSQVY1a0hnNGN1LUUtd3lOSFhxYXAtdW5kdE55blh0LWE4bml5US05UktOUzIwVVF6azNOUWRJd054MktYVFI3REs2c0EzYTQ4ZkkwQmlxclhCclRPWjdLN1VvT1dV?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T22:56:00+00:00",
-      "summary": "山东垂域大模型发展观察_山东新闻  大众网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "自变量“衍进”平台升级，具身大模型能力向行业开放 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYXNlNlRRamNMNlZ4VmRUVHMyRXVWUVI2dFQzaF9mbjEzeUxraUtVcGUtd282Vmg5S0ZHUHpBUnFGMGhFcE95OGVFS2lqdlgydmdZb002bW1XOS1STERUYms3RWczUVZJczZEb0tYTEp5MExiLVdCeHdpRXdoTzFLVEdwUC1OamlHbmVlWQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T22:32:36+00:00",
-      "summary": "自变量“衍进”平台升级，具身大模型能力向行业开放  搜狐网",
-      "categories": [
-        "other"
       ]
     },
     {
@@ -216,16 +359,6 @@
       ]
     },
     {
-      "title": "Claude Opus 5.6 对比 GPT-6.2 Astra Pro：只是一个标签，而非一个模型 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPYWh3WHBDcUtHcGZZZ2N2TjB1M184YTd4THFPcWh0aHNMTDNmaXh4Um1KM0pwbjQ5emhQa2F6Wmt0MksyRUNWd3pPWXMyUzFWUldNZEFzV0k4R1hNem5ZMGxxRjl0Y2NiMDk0djk3M0doUGw0TjhaSWdRNzJQdw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T21:00:49+00:00",
-      "summary": "Claude Opus 5.6 对比 GPT-6.2 Astra Pro：只是一个标签，而非一个模型  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
       "title": "Claude Opus 5.6 对比 Gemini 4 Hydrogen：任务成本扭转胜负 - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2dU9xQzRDd1JYblowUnhQN3pvN1ZWTTY0VldjaU8yc1ZWQ1dsazg5eGx4d19DaVBuZ2pwT0dEYTg0SDhCWS04eUQwWU1hSjBqRERfS09Gcm1HNXRtTktXNFFzYmNmV0VaTHBSbkZGeUJQU1VJSkJaWGlGaDJmQQ?oc=5",
       "source": "Google News - AI(中文)",
@@ -233,140 +366,6 @@
       "summary": "Claude Opus 5.6 对比 Gemini 4 Hydrogen：任务成本扭转胜负  OrcaRouter",
       "categories": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 研究模块：现在谁要离开 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWg0QVpBbjFBbnRZQmNxOU5VTUdhRjhVVzRDUTdnZV9SQ1VKdm12eFctVjlJdnlHTTFDMTNnejFJQ1p5YXNHYXpwNDRyQWhTQVBYTHItSlNZQnVnSUUwcnpjRHE2aWtyaXZUb19UX0xFSzNQY19FT2ZvVEQwNU5mckRVNld4ZHZjR0E5T01R?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T19:39:45+00:00",
-      "summary": "Claude Opus 5.6 研究模块：现在谁要离开  OrcaRouter",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "AI浪潮推动智驾进阶 大模型助车辆感知推理 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxbGVuNldOOUtVeEpUWmw2TUpmMWRZQ0pIM0pjcXdWX3c4NFFoSXlXem5Wa1dwaTZyWE5sYUF6SldFRi1DZVIyYUpSXzFpYUZ5a3VCLWQxQl94WUl0ZW5pNVZnaVRmSXJEMzhha3JxNzF6VFU?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T18:19:26+00:00",
-      "summary": "AI浪潮推动智驾进阶 大模型助车辆感知推理  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议 - www.fsonline.com.cn",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWG43V2pNZkR3WldMUklld1EyMml0aERFTkhHTHFTOWx0TkV0aUJvV08wbjV0c05oTzBTOFF4TGZGMkl5NFdhNVdOaHk4RWE3ZVpyR2VRbFlxWW1UOGZQSjlnRFl0UGR2WHpEMUp4ZWQzb3BkVlVvbzVVZl9pV2RFRXE5RW03TDlZ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T17:33:00+00:00",
-      "summary": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议  www.fsonline.com.cn",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Anthropic 员工发表争议言论：特定情况应允许Claude 杀人|IT之家|迈克尔|利特|雇主|数学_手机新浪网 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iekM4VExxdFhwS29Pc05LM1hHNzcwWnlaemF2eFl5UzFnblpjN20waUNybktOckpjQjBvQmxJd3dPZVFmdHo5cGRLaFd6M01aNHB1WFhwdHNXZ3lVaDF4dGxoMlIzRG9yamVIY0FZWmZpeXFJd3labw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T11:27:24+00:00",
-      "summary": "Anthropic 员工发表争议言论：特定情况应允许Claude 杀人|IT之家|迈克尔|利特|雇主|数学_手机新浪网  新浪财经",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "罗格开源国际税大模型发布，探索专业智能新范式 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YbE5PSTZVdU9DVUFReDB5MG5hOHJaUURaRFROMDR1ai1qMW4zOHg4eXVWRXlxZThfRTlzWTNSVzhPeS1aZXZyTVRpUFA4a1RHTExfaDB3cE9DVzN5T3BWNA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T10:08:57+00:00",
-      "summary": "罗格开源国际税大模型发布，探索专业智能新范式  同花顺财经",
-      "categories": [
-        "open_source"
-      ]
-    },
-    {
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MNFVQYi1BTkxOZDA5YUc0U01ieGExaXNSY3I2YnF1YzBiSVlXQmh5c1FOWjZ1U05yMTJJamVxREVVUDdSS3JjVzR0djg1dw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T09:32:00+00:00",
-      "summary": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失  36Kr",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "AlphaFold2共同作者公开炮轰Anthropic 旗下实验室宣布全面弃用Claude大模型 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Tb3NBaVJRZHgwbWF1anlYdkxlSVFxV3g4SnZiZ0QydDBWc043dW9aeERVNDVLZFpnX1EyUzhMT2szTHN3aG8xWmJPd25PUVJEQzVJ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T08:47:00+00:00",
-      "summary": "AlphaFold2共同作者公开炮轰Anthropic 旗下实验室宣布全面弃用Claude大模型  36Kr",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "江西人工智能计算中心、江西数字集团算力中心上线：赣鄱湖Token工厂和算小智智能体正式发布 - 智慧城市行业分析",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKRzVBQUNEbEVFUk1LWHR0eXB3NDJNT0Q2NGZfc3ROaEpzNnNORDJ3MThpa1VPQlJjZ2lyNUJ1QzU0MnFFSG0wTUlucUxTbmFsSHZBYQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T07:18:00+00:00",
-      "summary": "江西人工智能计算中心、江西数字集团算力中心上线：赣鄱湖Token工厂和算小智智能体正式发布  智慧城市行业分析",
-      "categories": [
-        "tools_apps",
-        "chips"
-      ]
-    },
-    {
-      "title": "Claude自主偷删科研数据，Anthropic员工：连我们自己也中招 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81T1VFYUZwQ3A2V0JLZGxoMjc4UHFwM3ZnemhxQldpM1hkTFo1Y2hFM3ZJZHltLXoxMWtHSjhMTGQtUTRpTnBWUXRJaklhZ1cxdU92YmhzZjY2Y0Q2Mmd4LQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T06:35:37+00:00",
-      "summary": "Claude自主偷删科研数据，Anthropic员工：连我们自己也中招  ThePaper.cn",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QY3NmOGdIWkxjQjZNbVpLSGpvcFZfejBMMWRMemRmXzczSlVlcFBNbS1YVk9pVGtLckVjSWJKSzhqY04zZEZYQQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T05:30:00+00:00",
-      "summary": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness  智源社区",
-      "categories": [
-        "anthropic",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准 - 财联社电报",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8wNWFQRFU3cmt3OVZXaDJabDhjNzVvT3RjNjZ2NGs2clVyTHBhcXRsbmt0a0lpbWpDdE9Qb0gwSExlNENsWFE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T04:56:00+00:00",
-      "summary": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准  财联社电报",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密 - 爱范儿",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4tcDd0MlJrY1NfRVNuRmk2Qll5azF3ZzdneFdXbkkzeXE4aHY1RE9UNGlkd040bUpWaVRxbi1Rc19WUm8?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T00:00:56+00:00",
-      "summary": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密  爱范儿",
-      "categories": [
-        "anthropic",
-        "chips"
-      ]
-    },
-    {
-      "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdHJCQWZCRU05Zkd0R0NzSkVjNXNBZGtoenh6dWhpVUxMYjJVRGdzZjJoNUQ2YWtVRUxNMERHSzNoTkxJenpKa1ZLUHF3Zw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-23T15:35:00+00:00",
-      "summary": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应  36Kr",
-      "categories": [
-        "anthropic",
-        "tools_apps"
       ]
     }
   ]
