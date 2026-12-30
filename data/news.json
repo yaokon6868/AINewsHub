@@ -1,277 +1,352 @@
 {
-  "updated_at": "2026-12-30T00:14:59.195159+00:00",
+  "updated_at": "2026-12-30T07:01:26.332456+00:00",
   "items": [
     {
-      "title": "谷歌两款Gemini模型代码遭黑客窃取 专家称系首例公开披露事件 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81STYxaWxrX3M4Zk85M0pERHp2RlJQT1plR2hEZm1UOGRfbi1jWUtTQXFOdEZlVGN2MnhWSHBzMHIxRGNYbFR2UlU1T1M?oc=5",
+      "title": "美国AI公司Anthropic遭全球开发者社区抵制 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1aWs1Xy1QSERhUG9MRmE3cDIwUklId244dXVPa2RoOXFFUGJBWEdNMmstVDh0ZmRub1c5bVBuTDgydjFoZjJZR19RTkNENExUTDl0bi02Qnpha3pOeEoyTVJ2STJYTU5wQ25LbTlEc0FZbFFrY081QVdFS2dxUQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:59:19+00:00",
-      "summary": "谷歌两款Gemini模型代码遭黑客窃取 专家称系首例公开披露事件  凤凰网科技",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "谷歌两款Gemini 4模型代码失窃 尚未披露是否涉及模型权重 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2lLNUFqVlg4bmx5R3N3aXpjdHlmYndJTUs1ZE1iNkVCR0JvTktXOTVKNmUtRndIUjl1bkxWMS1zVFJib0U5MlNsUE9qWDZUQnNFY0s3MFhjQ1Vwc0lIaW16VUlSR2pkWFl0OEtBU0xyajVGd3RFT3lWbzAzYzNnYndhODVIY0gtdXlTOA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:53:00+00:00",
-      "summary": "谷歌两款Gemini 4模型代码失窃 尚未披露是否涉及模型权重  21财经",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "Google遭遇“网络入侵”，圣诞期间Gemini Carbon与Hydrogen代码被窃取 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGhLaldSdUdrZk5pOXJpU29Ob1d5OVl0dHNOMHlGRFhGNjdzODZMMGJzMEpuMUNmdnpONVdGMXMyaGtMcWlkZ3pzU1BuV0dEUE1VNTlEMHg0bGJsODhEWjV0cFZKeG5RZXVtNFNySlNoRlV4R3EydGxaT2pvUldTekszMGg0eFd1?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:40:52+00:00",
-      "summary": "Google遭遇“网络入侵”，圣诞期间Gemini Carbon与Hydrogen代码被窃取  搜狐网",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "谷歌AI遭骇客入侵！ 两款Gemini模型代码被窃 - KLSE Screener",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdUZidmcxd3dCTDNLRU4tQW55c0ZxZXZyaG5sZWlWVDNtRmZrRUhfdW9ONlR6ME9wc0tqbk5WQV94SFhxQzlQQlBJdGxybDBGNkhmNmJsRUxFYnFkVkhSOEVMZ3RMd2h4Q2NPUjhaVk1DTURleF9rd1VLNHNrNTFyV0I3Rk9lUVVCYXVXU0otZ2hnV0IwYXZyZ1RxQXZDMGZDd3ByYzdjOVBiN2VjaEtUZnRYOFhhdXRLY1F1c3FqWU5QWkd0cUZsaGNvakhycFVzSWhqVUNLZjJfYTBjY2NwZ0VUU3JlN3RUOWhHejZ4WnR6ZzZSWTlYRWxzR2xldFZSTjR3LWJ3MXlpOXdsOUlrTno2bFVQYkV0RGVPLVYtbw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:37:46+00:00",
-      "summary": "谷歌AI遭骇客入侵！ 两款Gemini模型代码被窃  KLSE Screener",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "谷歌称黑客窃取了两款Gemini模型的代码 - 华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHBaOXo0a0tjZVBEc3d6VGc2UUZLNmNEaW1xQmh4eVNJRzBrdjZXWW5iNDJBb2gtY3lPYU9OaDRyemRvVVk1dTZIcEp4RzloMzdUdF9LVWZiZ0FjQ2QtVUtPeW93SF9ESVhleGJyXzgyUENJX1dUV203Z1BDTXg1dXpoTWZCNVpnd3VnTnJSRGZlQzF5?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:33:00+00:00",
-      "summary": "谷歌称黑客窃取了两款Gemini模型的代码  华尔街日报中文网",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "AI浪潮推动智驾进阶，大模型加码感知推理 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JRThtVzZxUEZYeFhlRUZrY2R4Z1B5WUxvQW1CN3REcWxKUF9ZU0RXZGFXVEtmWjZTWTlwS3QxdHUxQWU1R0F6X245b1VjSEp6aWY5LXJFUFpNWk1ZU05SdGE0QnlTRlBzWllPWE10bXV0R3M?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:29:53+00:00",
-      "summary": "AI浪潮推动智驾进阶，大模型加码感知推理  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "AI视频价格战开打，视频大模型竞争升级谁是赢家 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXpFZDVCb0hYM21lYTQyQXNFdkxROFU0M09vMU15V28yV1o4WGZjNlBRczhxdnFDLTBDTUs5dWZLbW82bl9RdVAta04yeDZNZllBeG4tYXF4MFY3Q0cyYzVhbjBzRHd4WHMtaC04RWh0cU1xbnZ2bHRMWnNKcFFINEFxNmZ3Z3lp?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:24:00+00:00",
-      "summary": "AI视频价格战开打，视频大模型竞争升级谁是赢家  搜狐网",
-      "categories": [
-        "image_video"
-      ]
-    },
-    {
-      "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响 - QQ News",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aY0xoQnUzTDZxYWlUTGdULTZabXRwT1pPQjI0cm9KTTFvUC1OSmRpakhpeWRrei1aQVoyTTVLeU5DNFJWd3hJTnRaZF9VcWh5bjdyQ0tR?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T23:14:18+00:00",
-      "summary": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响  QQ News",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0NIRmMxamhveERNdUpSY040XzdkSC1fT3VNUU9oV2RGM0plY0JHckxkc3VtVjl4N1ItcW1BaXJhQlJxY3BnY3RlN3h1aXNOanR3ckYyX0dld3h5V2w4SUhCZ1dhTGtFVWhPNG9tWkc0Rjdmak1CUTI4dU5wdFNrQ3AwSnpJQ01hQ0lHSg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T22:50:46+00:00",
-      "summary": "突发！Gemini 4代码圣诞被盗，谷歌拉响最高警报  搜狐网",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "视频丨美国AI公司Anthropic遭全球开发者社区抵制 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zOXJaX3U2VVpmT1RRaFlacVFlZVcwN3dvVEttZ3cydGxNSVhxZmZ0RG9LS2F1Z09JY1pLYjFWWndWZndoYlFPdHpqTDBVSzhJSUVCNG5XRG1qeUlJeHc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T22:34:32+00:00",
-      "summary": "视频丨美国AI公司Anthropic遭全球开发者社区抵制  京报网",
-      "categories": [
-        "anthropic",
-        "image_video"
-      ]
-    },
-    {
-      "title": "谷歌平安夜被黑 兩最新Gemini模型代碼遭竊 - 大紀元",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWRjJFX243MjBzTjhmd0VZbHJXQTNFX0VqQWg1aFhveGJXWWV6eXZ1bXJQSmVLMjZ1Umd3eHhXdy1WYkR0ekVNQUtOV2FBMlplVU1fY1BBTUtGemx0Y0J5S21R0gFnQVVfeXFMUEhYdVBIbHE1VTZIVVlNQTNrU1JYc3BmOWRzVzVWVDlDTzZVRXhvSzBXSHA3TG1FcS1sRmwzUE9PUG9BNUgxMF9NVkRvckJ3TWk2Uzh2TE5QQzV3bkdpR1hrWUJkWGpxVQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T20:06:00+00:00",
-      "summary": "谷歌平安夜被黑 兩最新Gemini模型代碼遭竊  大紀元",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra 对比 Gemini 4 Hydrogen：真正的任务账单 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sUEkxTjlqWmxWbnF5b0Q0X29ySlFpTG9FNTFLdGU3aEtrNHNuRm4yRThyZnZPQ0JZaGJQVmpoWFpIRktaS1psaWgtWGFfTlhYSmVOZllObjFjOThraFdoekQzdC12ci00VlhKeTQ4Zkp5Y09ZWDdRa001SQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T19:58:26+00:00",
-      "summary": "GPT-6.3 Astra 对比 Gemini 4 Hydrogen：真正的任务账单  OrcaRouter",
-      "categories": [
-        "google"
-      ]
-    },
-    {
-      "title": "AI大模型驱动智驾进阶，高速城区泊车逐步落地 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mNmM5bm5NbWFVRVRfY25LcC1xLWllM0ZHZTdLNTVmN2lHS1gtU3l4bFBNZzhhT09uVHFGYzZHeG1yYlFVU1JZNGhrQnpIUE8zV0w0MWlmMmNpZTMxc2lMeTZNLW9PQmZ4YUQzQmwzVTg5aWc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T18:53:15+00:00",
-      "summary": "AI大模型驱动智驾进阶，高速城区泊车逐步落地  新浪网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "用Claude code制作理想MEGA小片儿 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWVyRGV5ZHBzakxyVGc0dzlFdWNtX19MT3lpZktDSjdsQzRlRGlINDJfc24tVl80WkJ1RlUzTUt4OFJ5a0FheWJXV2pZN3pISHZYY0hEUUpWeVozMEY4eUtKRUdRYTN6cXhxcnpoZm45dkx3cEozWG5aRUdubi1RRw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T18:13:08+00:00",
-      "summary": "用Claude code制作理想MEGA小片儿  新浪网",
+      "published": "2026-12-30T06:58:00+00:00",
+      "summary": "美国AI公司Anthropic遭全球开发者社区抵制  新浪网",
       "categories": [
         "anthropic"
       ]
     },
     {
-      "title": "AI大模型聚合站哪家强？实测5家专业公司后我选了它 - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laE5fRFplMnNwb0RKRURlXzNoYVU3NTY0Q2RRYmR6bW5vZFdXOXVxR3I3eG42NTFyMURpeVZNd3Y3YzVYR1hjcGhGU0xieWZqdjcxZ2ZSOHZFeHpyTXc?oc=5",
+      "title": "谷歌报告重大网络安全事件！Gemini前沿模型代码遭窃，FBI介入追查-市场参考 - 金十数据",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wbnhiaEZFUmYxN3RLMndXN2g1bnI5a0t2QThiZUVmY3d3VjRFRFoxOS1hR1VGM0N3c0ttSmg1SHc2TlAwb1o1VEJFUFVCLVE?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T17:16:33+00:00",
-      "summary": "AI大模型聚合站哪家强？实测5家专业公司后我选了它  CSDN",
+      "published": "2026-12-30T06:54:37+00:00",
+      "summary": "谷歌报告重大网络安全事件！Gemini前沿模型代码遭窃，FBI介入追查-市场参考  金十数据",
+      "categories": [
+        "google",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "人民邮电报发布2026中国信息通信业十大新闻 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96RnlkWldNRHo0LXdXS21QOC0tWU4wWGhHUjdUck1CcXEyMURfWnM5d05kejh0N1hRQU5YdTJxMy1lWUVOSEI2dV91S0o4eW1Nd0ZqU3Njc29vSUZQMWVEdWhfQ1UtZE9IeERUb1A0bWVOQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T06:38:00+00:00",
+      "summary": "人民邮电报发布2026中国信息通信业十大新闻  新浪网",
       "categories": [
         "other"
       ]
     },
     {
-      "title": "谷歌AI模型遭窃！黑客闯入Gemini测试环境 带走两款模型代码 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1hiZWpKRS1rWXhkMnVMYVZIZkFBd2drX3U1REpEU0pCcWhjNjlZRktnRHZ6cXN2b092Tzg4NDhqSmdDeEhUMDViWG9oUjdBVkZRdVhYVTE2Q2U0UkxqWkNURzhzV28ydjBHNXU1ckQtdGdfWVRYYTROdUp1WmFIVnhUTFlHaEdCdlkwSg?oc=5",
+      "title": "大模型双雄，暴跌 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFB5Q1ZLejNZbVl5U0FSdmtnR19vcGhEbk1hWGh2RzdQaGs4cXhDOXVndUVfcmY1UHcxdmlFdl8tRC1qb19WVmNPb0N0ZmVFNEhSY0U2Q0VBMDIwRU43d0JKNW1NbUdpOGxNb3dOWjE2R0JRYlFxdWFSY2NJSmNBZEt3SFJQb3VBcHdubQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T17:05:19+00:00",
-      "summary": "谷歌AI模型遭窃！黑客闯入Gemini测试环境 带走两款模型代码  搜狐网",
+      "published": "2026-12-30T06:22:15+00:00",
+      "summary": "大模型双雄，暴跌  21财经",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "谷歌也遭黑…最尖端 AI“Gemini”代码被盗 - 朝鮮日報中文版",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0gza0VlRmU0dXBUcHp5R3k1ZVdYaEN6Vk5BczktdDJqYnRYM1FfbXRNUlpySXNnMGJmRDlXRVh6RmNhRG1wd2NhcG1BVVd2TUdQWWRQalpUOHdqclFtSXdSbUFOYVhva25RMUs4WXowc2o4QXlSNjF0ZU9HdnlDOUR6SVp4Vy0zN3E2UWlsdUltUQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T06:18:28+00:00",
+      "summary": "谷歌也遭黑…最尖端 AI“Gemini”代码被盗  朝鮮日報中文版",
       "categories": [
         "google"
       ]
     },
     {
-      "title": "MiniCPM-o 5.5 开放权重：35B-A3B 智能体，Apache 2.0 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QQVRQNUY3TlBFejgwcVNxdTZveXNVaDdKVzhkTWFvMzc4Rm41QUFLRUd1dkVjelY3NHhveXhsV3BiS0RkMER2aUdRd3FldldDQkZEZUhZUlhtdUc2c1VqeHByLWNEbEtrYmNOYXRrc0w?oc=5",
+      "title": "国产大模型底座全开放！openPangu昇腾训推全链路代码正式开源 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tYzJWb0pPS2tfN2E4bnFyZ3FHYVlLMTQ3Y2ZubkJDbE9sVDlBMmFKbUdseWlSbzZpOVhhVkVXRTY5RHhDczM2bkFNcmQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T15:33:46+00:00",
-      "summary": "MiniCPM-o 5.5 开放权重：35B-A3B 智能体，Apache 2.0  OrcaRouter",
+      "published": "2026-12-30T06:17:19+00:00",
+      "summary": "国产大模型底座全开放！openPangu昇腾训推全链路代码正式开源  凤凰网科技",
       "categories": [
-        "tools_apps",
-        "open_source"
+        "open_source",
+        "chips"
       ]
     },
     {
-      "title": "谷歌证实Gemini 4 Hydrogen与Carbon模型代码遭黑客窃取 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NVTJjSlhReHpaTURPTmZHMEU5Z0RWVlVQcEMtd2ZIaFhhSno2aTVtYXpDVWg3Rzlkd0NuYnNQWVV0NVluYV81ckpYS1M?oc=5",
+      "title": "#媒体原创 科技巨头的大模型也成了黑客的目标。谷歌两款Gemini 4模型代码失窃了 | 一财主播说 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObzd1NU1HbXZvQTJUOFVDR3k5UHRRb2VtUmFLVWZYb0VfUEE3YU9wYUNyTWVvUE1LcGtMZXktYjlXM2FWRndnTVJCYmJPY0x3eWRsOHFJRloyTWdrWkhzS0w1Vm1zN2R4Q2FRVmhwV3FFWm5lRDNuWE80eW8xblVVdUo2Z3FtM1NH?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T14:44:55+00:00",
-      "summary": "谷歌证实Gemini 4 Hydrogen与Carbon模型代码遭黑客窃取  凤凰网科技",
+      "published": "2026-12-30T06:08:52+00:00",
+      "summary": "#媒体原创 科技巨头的大模型也成了黑客的目标。谷歌两款Gemini 4模型代码失窃了 | 一财主播说  搜狐网",
       "categories": [
         "google"
       ]
     },
     {
-      "title": "为智能体编写“菜谱”，科学数据技能银行落户怀柔科学城 - 北京日报",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtQby1kN2ZuTDJsaTJfVnY5OXB6MXdwQUNTeWJ2eU5JVjlEc0VHRUo1ajJtcVdjM2R5UWdTcmtZZ2lHUWRrdWU2QTJrb2RhNmhfa3NuQll3NDB4M1BUcDJYYk03LVNMZUNpMFBNc25SOVZmR2JEd0ttS0N5bGxBd1lBa1I3MFRlel9idWZkbU1sVFBJMElBM0llWWNIdU5iSEtVby1aYjNoeXFwU3c?oc=5",
+      "title": "谷歌披露Gemini代码遭复制，模型权重是否外流成焦点 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2VCbEVMaGhIMzRYdlZsWTFmVVh5bmI1TW1WM0M0bmZOVGJvOE04M2t3R0M0eXRoTnJvWXJXNjdVTE84NmlnWXRma3ctejI1REhDejFUVTVLaU8tUTFpbzRwc3lWM0NTZmRJd185eFk5T2h2WjFTdlpZQnVZbW5wOHpfek9WSmxJ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T13:43:07+00:00",
-      "summary": "为智能体编写“菜谱”，科学数据技能银行落户怀柔科学城  北京日报",
+      "published": "2026-12-30T05:55:13+00:00",
+      "summary": "谷歌披露Gemini代码遭复制，模型权重是否外流成焦点  搜狐网",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "谷歌两款Gemini 4模型代码被窃取 大模型哪些数据被偷最危险？ - 财新",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQTMtLXVPSDlaYUU0RENHVUFDODB5NFl0dXhPZjdKNUU0M21neWZKa1NkRVkzT284NnhqT05ZMEoyTy1NMEtSN3Vrd3NfTnJaTmdweWZ6eFBrWTYyVFBFM1NTdEpaQ3c?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T05:44:00+00:00",
+      "summary": "谷歌两款Gemini 4模型代码被窃取 大模型哪些数据被偷最危险？  财新",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "韩国出台公共机构AI智能体来电接听指南：AI辱骂或反复来电时，客服有权挂断 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGR1ckMtcFZsamdtYUtJdnlIZWlHbU40WHNYV0VHSWtRNXRDUURfWFBqd3lrRGRQb1gzNUl5LW9jQmNQazFkeWR5Zy1ndmh2QVE1NFRqQlFyZTV5NXJtdnAwaWNvbDlISGlydHctVlhIWGRJNmlwUmJWU3ljdlJOV3FRcVZTeDRs?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T05:38:00+00:00",
+      "summary": "韩国出台公共机构AI智能体来电接听指南：AI辱骂或反复来电时，客服有权挂断  搜狐网",
       "categories": [
         "tools_apps"
       ]
     },
     {
-      "title": "成功率达英伟达模型36倍，智平方发布新一代开源类脑具身大模型AlphaBrain 2.0 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQldqcG0zNmxVemkwLUU1eWNSVUp5TDd3ZHdsaF9lQzZ3Q3AwOEx1NlVyMlA1a2lDZU0ybG52OUtTdGJZUW0yYnpMN1NaejBZMG9LVEV1ZUNxOFA0bmhXUlZOWWlGbXd2QmJ0MHR0dDZhRXdHTThEbFlGbDgteXpyY282ZXBFVGpMUmJRUQ?oc=5",
+      "title": "一财主播说 | 圣诞假期被黑客盯上 谷歌两款Gemini 4模型代码失窃 未披露是否涉及模型权重 - 第一财经",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11QjVHYUVBM1I1ZUJxS01CQW5faGRWeW5nZzlpV3YtVmRWN0xRbjU4MnFRMTB1QWhSQ3VRdnhnMk9BSk9fVXE1MlY3ZlRyY3JrQ1E?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T13:43:00+00:00",
-      "summary": "成功率达英伟达模型36倍，智平方发布新一代开源类脑具身大模型AlphaBrain 2.0  21财经",
+      "published": "2026-12-30T05:36:11+00:00",
+      "summary": "一财主播说 | 圣诞假期被黑客盯上 谷歌两款Gemini 4模型代码失窃 未披露是否涉及模型权重  第一财经",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "谷歌急了，Gemini 4被黑客端走了 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2xtVXozYUx0MDB3MGZrNlFtSHh4NzdaR0NYVEp0VlNZc1N3VVZBbTBaZ2s0bm4yVjBrLUswY3lSYzY5cGs3MGtoV25UYUNGLU42TjE2cXlZd1U4NV8wZjNFeWc1RUdEMlpjTUNjZ25hWmFPdnVJa2hxNHZiZnVQRzl4cUxiMjk4?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T05:29:38+00:00",
+      "summary": "谷歌急了，Gemini 4被黑客端走了  搜狐网",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "16GB内存就能跑：Unsloth量化阿里Qwen4大模型 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jUTVmR29kVExlYURQQzZGc25FT29oNmZFc2w3Y1JjRGF0U2NzV1NMUndGQU04RWdlanVHcWtDT2VoaHFPamIwM3ROc1I?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T05:07:36+00:00",
+      "summary": "16GB内存就能跑：Unsloth量化阿里Qwen4大模型  凤凰网科技",
       "categories": [
         "other_big",
-        "open_source"
+        "local_model"
       ]
     },
     {
-      "title": "Claude查电脑153次，工程师承认：抓倒卖账号的测试已关 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53ak1MWWpCQnFPenZGSl9wclVfR2wxbkZ2dXIwUWtWWDBHZ05ESUh4czZ5RjZNYnNTTG5RSmh6VnViZFVtNE83Vg?oc=5",
+      "title": "中科闻歌发布基于昇腾算力的磐石智研一体机 面向科研机构提供服务 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xN1BqaTdibzdndl9UR1BNc2hnSzhraUdGWkxUb0cwNXZkNlJXQnd5SjREb083RXRWbTBZR1lpRmdvQUpOVVU2eEZYaXVGVDFwTEl3RWdDQVg2ODdSZVR0QkdB?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T13:40:00+00:00",
-      "summary": "Claude查电脑153次，工程师承认：抓倒卖账号的测试已关  智源社区",
+      "published": "2026-12-30T04:47:41+00:00",
+      "summary": "中科闻歌发布基于昇腾算力的磐石智研一体机 面向科研机构提供服务  观点网",
       "categories": [
-        "anthropic"
+        "chips"
       ]
     },
     {
-      "title": "山东垂域大模型发展观察 - 新浪新闻_手机新浪网",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kOTdlMW5wTWMwMnNsZlF5bmM1TkpRdURMWEdNdHUxSHVsZm9qUDlYaUE4dnM2SXNRdkRSdnBQdGc0c0g1M3JudTB0M1ZBanZ4WEh0a2NldXVLeG14cTVSRG9RLVgyU1ZEUml1TkJKNmhwNXd5NXc?oc=5",
+      "title": "谷歌突发重大安全事件！ Gemini 4模型代码遭窃， 核心权重是否泄露成谜 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcG0yNGtETDMydlliV3hvcW1MNXFJWElya2tqN1lfbTFjSnJFRk50QmtZT3RudUV5QkhlY1daMnJKVzhwaGo5RkRLSFJZMmxyd1dUWm01TWExd1EyUk5XZlBEWE1fbDhCM0F4alpnQUlZcDdUdVlUNzltUGFpbEYzS0todUZvd3Nh?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T13:28:00+00:00",
-      "summary": "山东垂域大模型发展观察  新浪新闻_手机新浪网",
+      "published": "2026-12-30T04:23:41+00:00",
+      "summary": "谷歌突发重大安全事件！ Gemini 4模型代码遭窃， 核心权重是否泄露成谜  搜狐网",
       "categories": [
-        "other"
+        "google",
+        "breakthrough"
       ]
     },
     {
-      "title": "发布“燕系列” 中国东航人工智能创新成果集中亮相 - 中国民航网",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Z0dmRUIxRVVscFVkbXNpdEY4aVFuVVRIQlVScDZVNzhHVDhXZ1h1UVQ0Z1JTNzRRdEV0R3puUlRjYk1rM2MzTjl5MlFhVVAtTFdHZVY4cE1NazZCNUJfX1RrZ1Jic3dvWEFzRg?oc=5",
+      "title": "从材料科学AI智能体到智能体材料科学：以决策权、证据闭环与世界模型评估自主性 - 生物通",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QWWNZY3Baa1dmRWI0Zm5DTzZ6b3NqSnJDRzdXV08xbEluMVowb1dMcjRtMUJBVFU4eFlSRDdWOGg0cGRsT1UwYVNzNVFIT3ZCZU50d1VBd3lVNWdIZzBZMlR2MGlRVWl6NUROQm5B?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T13:25:00+00:00",
-      "summary": "发布“燕系列” 中国东航人工智能创新成果集中亮相  中国民航网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "Anthropic工程师主张Claude特定情况下可杀人，公司紧急切割 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJUDA4ZV9DVkhCZHhJR3M5QjBReUFucEp4Wl9ZY1VyaUpWWEQwUFRJaDJUeGk4aVJZVnczV2V0bHRNSWc1Y1AyV0NCa3BsVFkw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T13:02:36+00:00",
-      "summary": "Anthropic工程师主张Claude特定情况下可杀人，公司紧急切割  凤凰网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "英监管机构警告勿向AI智能体透露银行账户信息 - 央视网",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fWVNDX3pKdF9VVWZBTjVzVHYydlV6R0FUdEJXMFlZbVVzMmdqX2JtbWlpMk9UbHBwVG1XdzhKVXgyY1RQZkV3OXNMVDBrSlZXWTRGN0Z4aGNrdTRIQXNud2hJSmoxTmlqM01DV3ROVk5PcVM1MS1NdQ?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T12:46:51+00:00",
-      "summary": "英监管机构警告勿向AI智能体透露银行账户信息  央视网",
+      "published": "2026-12-30T04:07:01+00:00",
+      "summary": "从材料科学AI智能体到智能体材料科学：以决策权、证据闭环与世界模型评估自主性  生物通",
       "categories": [
         "tools_apps"
       ]
     },
     {
-      "title": "2026年人工智能“标准周”在京开幕，首个企业智能化成熟度评估国标发布 - 上观",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNlViUUktQWs5VTg2eldGamF0ZUUwejBWRzV2aE1COTB4OWdWWTZodXNWVVpPUTZ6SWRMOXdMV2YzNUtQNmtpQy1rYUZpcGJnSzFaY3hrdE9iZw?oc=5",
+      "title": "嵩明1个入选！关于发布昆明市人工智能OPC社区清单（第一批）的公告 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VRHpRU0FiNVVOam16NVl4ZGhZanRkWHIyQ2V5bnNNSThTMFFPbGVSWlUyakh5ZDFnbkF6dDRBdmRoTVhVRjM2aTJnZGc1d0NYbjRBME5rM3NMbmdXZUZFX29EUDRxRnhRTUtWZFVvcDVDdw?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T12:08:00+00:00",
-      "summary": "2026年人工智能“标准周”在京开幕，首个企业智能化成熟度评估国标发布  上观",
+      "published": "2026-12-30T03:32:00+00:00",
+      "summary": "嵩明1个入选！关于发布昆明市人工智能OPC社区清单（第一批）的公告  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "Sand.ai正式开源MAGI-2：填补视频生成领域的「顶尖开源模型空白」，并惠及整个AI生态 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZnVvREUxMmVEZTJkcDQ4eGU3Z2dGemRhTW44NUdjczhjRnJjOVAwbHJUYmk4QWhfa3hrNjkwVXNhTXlyeHMwalJ0NUsyamxFVHB0azR0V3o4SkhJT1NMbVdqR1Z3dXRDX0VtNU94d0cycV85eENOYWVjQlNubG9BRzBKRQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T03:20:00+00:00",
+      "summary": "Sand.ai正式开源MAGI-2：填补视频生成领域的「顶尖开源模型空白」，并惠及整个AI生态  新浪网",
+      "categories": [
+        "image_video",
+        "open_source"
+      ]
+    },
+    {
+      "title": "Gemini代码被盗和AI监管加码致美股科技股承压 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1USEd2Ql9HSkVzQ3E3bmJqT2xJdzlOc1d0dG5nN1o0SFlKNWdWdnFqSmNLWWNSYkZSNWhKTXNIMHVPeHZ3bjVlcjFjTlc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T03:15:30+00:00",
+      "summary": "Gemini代码被盗和AI监管加码致美股科技股承压  凤凰网科技",
+      "categories": [
+        "google"
+      ]
+    },
+    {
+      "title": "盘点2024—2026年AI大模型有哪些重要突破？ - 千家网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VM09tcEFEdTBHVVZlMHk4RkNEeF9VSTJvVDY5OGc4UkN5aVYwQmJVS0x5RFVBc19wcDBPYUlodWdzMUR4N1NJYVVyNkxLY0p6WGhTT3RNWFhPcWFPT3dOcQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T03:13:05+00:00",
+      "summary": "盘点2024—2026年AI大模型有哪些重要突破？  千家网",
       "categories": [
         "breakthrough"
       ]
     },
     {
-      "title": "Qwen4 对比 Gemini 4 Pro：三款模型，不存在 Pro 层级 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XaXduWmU4UnNURXhacVhXR2tFODRBV1lLMndyNUlwSkFZNHZtS1VrQWtjeEEwTjRLNVlsSlFHb1F2SWNfYjB6SnV4TVJyU3hwVkgtRW5GUXVzS1p6Ykw2R3VScnNvOWd3ZU5r?oc=5",
+      "title": "蔚来全新NWM3.0大模型智驾实地开测！ - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uX0p0UHVCXzhGSTZJdHBicUZPSllFNGJmYllwVzZNcnEwckpxMHZvZk1Cb2dPRy0zdlNQSWk0QnlhS29OeDZ2TXdkMlZjSDZLcE0xVUxvUGE0Y1ZKN2Vra0h4c01YaVJmbU9iY0VQUzFXNGs?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T11:52:46+00:00",
-      "summary": "Qwen4 对比 Gemini 4 Pro：三款模型，不存在 Pro 层级  OrcaRouter",
+      "published": "2026-12-30T03:12:28+00:00",
+      "summary": "蔚来全新NWM3.0大模型智驾实地开测！  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "易观：11月20款办公智能体访问量合计7.73亿次 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01OVVJWGczTjJLa2d5aWZyLUVHcnhKaVM1OUh5bkd4TGRoc29FNHFINVQzM0hVMFoyb2pQWFZnN09lMS1lS1FmRy05Unl6dG9hbVNIbUQ1VkZPbmpuVUIwNVlR?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T03:10:23+00:00",
+      "summary": "易观：11月20款办公智能体访问量合计7.73亿次  观点网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic 偷塞“间谍软件”：OpenAI 也动过这念头 - InfoQ.cn",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU09fQ2JSWmRFd0ZVOVhxN1hYc1lwbExlN3pEMVNDejdvOVJSNktlZlprNjJXTlR4UmVtRVpodmV6U3F2REVkNUw3Zms5cDdibjBITGF4Yy1kQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T03:07:03+00:00",
+      "summary": "还不卸载 Claude？为抓账号倒卖，Anthropic 偷塞“间谍软件”：OpenAI 也动过这念头  InfoQ.cn",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "谷歌：2款先进Gemini人工智能模型，代码遭窃！FBI已开展调查 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTZtM0NXRjlrT0ZJUDRhUV9KR18yc0ctRHJuNy1XQkZxSWpnSV9sdFpLcjdMZDd1TjFsMnJLWFhfOG5fa1pBczRNcnM2SnBpLV9oUm1oNmRwMVpoem9fYTZLbXRFNmFrY2daQ1JUU05NcC1QakpTUm1DTTNLVURQQnhFRi1raHVtZUNwdw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T03:06:00+00:00",
+      "summary": "谷歌：2款先进Gemini人工智能模型，代码遭窃！FBI已开展调查  21财经",
       "categories": [
         "google"
+      ]
+    },
+    {
+      "title": "Gemini 4被偷了，谷歌披露重大安全事件：独立测试环境失守，两款前沿模型代码外流 - 麻省理工科技评论",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yUXVNMm9ZRUNNdEUyeDR1b2IzTVJxVEU3bXUxSXdEaVVUckhIODZmUF9pTm1Dbk5saDhkNFp1UFc0ay1oSFRDOVQ0cXhYdjdFbnIwb1RCVQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T02:54:48+00:00",
+      "summary": "Gemini 4被偷了，谷歌披露重大安全事件：独立测试环境失守，两款前沿模型代码外流  麻省理工科技评论",
+      "categories": [
+        "google",
+        "breakthrough"
+      ]
+    },
+    {
+      "title": "美的集团端到端智能体数量达202个 荆州工厂上线14个智能体 - 观点网",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aS19WUzlOd2xta0ttZ3picmdjWWJfX2lLQ3pCU3hmaXRrY1VtU1pNd080M01CRUsyNFM1RS02V2hERnlFTEU3SDNKLU1lV0c5QnR2THhMVmM1aWJXNmZYS1J3?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T02:47:38+00:00",
+      "summary": "美的集团端到端智能体数量达202个 荆州工厂上线14个智能体  观点网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "第十一届“创客中国”智能体与具身智能专题赛在长安举行 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHNzcGJQZlkxTGNad2E2R2x3RmYtVjVyU05lOFJxSlJpUmlpdjE5S01iNG1vRzZrMTJYbEtHeXRsMVdTVE5zNTd3Rm5uaGl6a1dyVi1lZXBjc1ZTNHlpSkhwWWROSjBlX1VrS2ZjSkR6THo0blJSbTVJRE1ldDVCWF9DdGF2UkRxT3AzaQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T02:42:00+00:00",
+      "summary": "第十一届“创客中国”智能体与具身智能专题赛在长安举行  21财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "英监管机构警告勿向AI智能体透露银行账户信息 - 温州新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42RERTdXFEb3JxVW1tS2FnakxremZ2OG0ySWxmX0ZIc2FYdFZ6WnpsVVZxT0NMWk5KNXVPSS1JNDAtM09aNUJPdEtMZzFhdFZ4VXJ2N3lDTUFMMXJHYXg0dk02TXFFZw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T02:15:36+00:00",
+      "summary": "英监管机构警告勿向AI智能体透露银行账户信息  温州新闻网",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Claude陷“间谍软件”风波，OpenAI顺势补刀并连送两天AI额度重置 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4ZlRSbVdOaHhac21udWlTZ0lMWkw2MkRxdXQwMHdRRk5xTzNfYlFTUDNyNEFGZEZqSHlsVk9yam5lcjNyUzFRd2ZBZDU?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T02:06:19+00:00",
+      "summary": "Claude陷“间谍软件”风波，OpenAI顺势补刀并连送两天AI额度重置  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "中信建投：多款模型密集发布，智能体落地提升推理增量 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnNMdVVaeDdrMmRSTFh1M0RuRi1aRnRXWGNNTnNIaXh4STg0VkdvdG9VYkJnWVBORnQxcFlyTW1MYXBOVXdhWlQyY1R1NUE0SjJMS2N1VUFyQlkyLTBhRU9tbDNYVzF3a2U3Y3BXVk5xVmFJZG95bHFaOU5vSGZENDVodmZYdk5iZ2ZYMA?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-30T00:15:55+00:00",
+      "summary": "中信建投：多款模型密集发布，智能体落地提升推理增量  21财经",
+      "categories": [
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zMVNIM1FnMW9jSlg4bk02SzgxYlhaM1hXUVJEYXcxSkFDZjExOTZXWEI5OXBEYTFFeFNwYk1PcmlSZ3ZtRjBvUllJRTY?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T23:33:38+00:00",
+      "summary": "Anthropic 的道歉，难平Claude“偷窥”的争议  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Anthropic工程师就Claude桌面版“越界”防欺诈测试致歉：大家完全有理由生气 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QdDIzYWVIa0sxR0RrV1hYazFablJYUW1sZHpVRktQdXdQNVdSSnptMG9oTjhOREk0NkEwbThJN3dwZzAwT3ZwSnJQOU4?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T23:13:23+00:00",
+      "summary": "Anthropic工程师就Claude桌面版“越界”防欺诈测试致歉：大家完全有理由生气  凤凰网科技",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Google Research 发布 Gemini 4 Argon 智能体NMR 结构解析系统，自报20 题基准top-1 精确匹配95% - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LV21qczdWaGE1LUdkSEYzdzRNT2RVOGJ1dFFlUElOcUZYNnMxbkNxQkk1R1NtUG9oQldFNVY1VDJDVTFmLWJiSg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T18:59:00+00:00",
+      "summary": "Google Research 发布 Gemini 4 Argon 智能体NMR 结构解析系统，自报20 题基准top-1 精确匹配95%  智源社区",
+      "categories": [
+        "google",
+        "tools_apps"
+      ]
+    },
+    {
+      "title": "Anthropic 承认 Claude 手机应用同样内置过设备检查测试代码：已关闭、数据删除中 - 智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfdXFhcnFsQjVmNlhXZElqaG1PeUpkM1ZJOXUxU3VSUFRRUy1rRW05Yng1dHl1cE1ZeTN5WXFET0lFRWJLRnVHRg?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2026-12-29T18:22:00+00:00",
+      "summary": "Anthropic 承认 Claude 手机应用同样内置过设备检查测试代码：已关闭、数据删除中  智源社区",
+      "categories": [
+        "anthropic",
+        "tools_apps"
       ]
     },
     {
@@ -285,86 +360,13 @@
       ]
     },
     {
-      "title": "Agent Takeout：被投毒的 Qwen4 GGUF 瞄准编程智能体 - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWo4TGgtM3dST0cxQkU3MnBXdjZGalFZVk1RRDZUNWpnQ1VlcEdvTjRyUnNNUDg5SGJJcHNaQlhEVGt5WUNDSFZTbGVUY183ZERqOVpxeDNuLUZSV3B4RnhySGc5R191dk4wcS1aT2FKTGRNTzkwMEt6TzlYbTEtVFU4ZXlUNURoN1hDdWZ3?oc=5",
+      "title": "Claude应被允许杀人？Anthropic工程师语出惊人 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51THk1d285WWpXYUxfYWJXVHF6aXVHcmRUa1dQekhJcllMUFRsb1BiQlRZanBlempuN1ZyNUJmQVRheDN6ODFNLTdCR0l6QjFmbTI2LVVZWVVQUjY3NThTeEFqcWM?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2026-12-29T08:47:07+00:00",
-      "summary": "Agent Takeout：被投毒的 Qwen4 GGUF 瞄准编程智能体  OrcaRouter",
-      "categories": [
-        "other_big",
-        "tools_apps",
-        "local_model"
-      ]
-    },
-    {
-      "title": "Claude应被允许杀人？Anthropic工程师语出惊人 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoRkgyLVNZNXpNaVh2UW83Z3lIYnZ2bnMzMlRrMXF1UTE3RzBqMnZoeGFhYVMxd3FwcExvbHhkdVZpczd2QjJKOW1jYjFvSE11eDd5Q0YxcGFiVjVINmRpak9va1V3S241Mktua25DV3lfZWc0Z1hDT3hCVTlFZw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T08:32:57+00:00",
-      "summary": "Claude应被允许杀人？Anthropic工程师语出惊人  新浪网",
+      "published": "2026-12-29T08:28:00+00:00",
+      "summary": "Claude应被允许杀人？Anthropic工程师语出惊人  观察者网",
       "categories": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "摩尔线程发布旗舰GPU，冲刺十万亿参数大模型训练 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWF1Tnp5dGZWWmlJeWc1OG5vS2ZiazBIRjRCS2t2eGRfWW9NalJobHB2UTMtbTJrZ240c1R4Y245cjJaVGxqcGxSMUFGaWtpRFdIYjRSRVVjeDk1NV8zM29VYncweExSQ2F0V3NCeXdlRWpnSXVEU2JqYlktR240VmRjNURsdjdwekVhdg?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T08:07:00+00:00",
-      "summary": "摩尔线程发布旗舰GPU，冲刺十万亿参数大模型训练  21财经",
-      "categories": [
-        "chips"
-      ]
-    },
-    {
-      "title": "《2026数智空间产业发展与空间智能体应用白皮书》 重磅发布 - 人工智能",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYnZITHpZTENrbWh4TlIwb1c5NWdWZTNhRmViSkl4ZDQyS0tNWTl6dmJVNTAtUGo3MWdyV2VFNUpNRGJLdkJHMWVMclpsdDdDenc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T07:32:00+00:00",
-      "summary": "《2026数智空间产业发展与空间智能体应用白皮书》 重磅发布  人工智能",
-      "categories": [
-        "breakthrough",
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "Anthropic承认Claude Desktop曾运行Umber Finch设备检查模块，称已关闭测试并删除数据 - 虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxbkE5NmppYXVCWkhnbUVEdWFqVmk1clFKZk13Uk5LXzh1bkQ0MWJEZDFVd0hMQW5aLUxJTTVKclp0d3N1ZUtUeHpuMURwVFNKYVJPVA?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T04:51:19+00:00",
-      "summary": "Anthropic承认Claude Desktop曾运行Umber Finch设备检查模块，称已关闭测试并删除数据  虎嗅网",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Claude被曝秘密采集用户设备信息，Anthropic工程师辩称用于反滥用测试 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qc1BUOU8tMy04ejZNNmFNRmh6OFlQWFh0YkhjSHpYVHUwUjY0TXRSZXdiaG1sQzNobzMzUTBtMEUwdmNGcUl6MGg3MUtYc2l1dzNNRnZSbUhteVUzN3VDSw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T03:10:36+00:00",
-      "summary": "Claude被曝秘密采集用户设备信息，Anthropic工程师辩称用于反滥用测试  ThePaper.cn",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtSXpoVUEzU3FfaEhDOW1fTTdSNG5oYW5lS2hFb1Nqa0pIQ2l6M3U1LXhZVE5DTjlSWk03bTloa2RBblZ1U29NbTEzb1M3QjBlOU12V1pWcjZucmxlSkE?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-29T00:22:06+00:00",
-      "summary": "混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人  DoNews",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
-      "title": "中国航天科工发布航天防务行业大模型 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TYlJpNlBPUHZCdTJBOGczTjRsNDBNTW5ROFVlVTJ1NzlJM3hGYkVZNDg2X29QVzFUTFBBb1NoQjJ3YXJwZjBsUlZabWRkNUt6YXd4eV82aVU?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-28T20:40:00+00:00",
-      "summary": "中国航天科工发布航天防务行业大模型  36Kr",
-      "categories": [
-        "other"
       ]
     }
   ]
