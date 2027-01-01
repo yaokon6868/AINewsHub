@@ -1,15 +1,54 @@
 {
-  "updated_at": "2027-01-01T12:23:40.301024+00:00",
+  "updated_at": "2027-01-01T20:17:34.751766+00:00",
   "items": [
     {
-      "title": "如何在服务器日志和 Google Analytics 中识别 AI 智能体 - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDVZTFIySjJaNWsyTnhGdzRnUzV5aWZfaDFCcnQxUHhUak9sM25SSEpucTh1eVM0UVk4ekpqYkpXMHVaTWgyYk9hemVIa1dVZHBabjJ5YWJPWnd4dlF6R2xRMTNtd0xCWDBKZTloN3NoU2p4WG43Vnd4bnVjS05IRkMxanJzUVNPdjItaFZ0MA?oc=5",
+      "title": "读懂新年贺词里的科技力量，看见一个创新的中国 | 新京报评论 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1McUhPeUVpbmV6V2pLRERWQURIVTE2VXdJYXV3MGxua0hZZUZmLURwSHlDYU5xTENRM3pNVS05VVd2ODNVZ2JCUzZueDFuY0RkeG1rYlJ6S0xCZ3E2ZFVzNnNvQTMxd0NEWGM1bFZ3OFVvT3Q5RHpMS3dISWdMUQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2027-01-01T11:11:40+00:00",
-      "summary": "如何在服务器日志和 Google Analytics 中识别 AI 智能体  Pasquale Pillitteri",
+      "published": "2027-01-01T19:47:00+00:00",
+      "summary": "读懂新年贺词里的科技力量，看见一个创新的中国 | 新京报评论  新浪网",
       "categories": [
-        "google",
-        "tools_apps"
+        "other"
+      ]
+    },
+    {
+      "title": "Meta首席人工智能官汪滔道歉，曾说“跟AI相比人类简直是弱智”、科技巨企“敲骨吸髓”掏空社会 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCbkoyOW83NkY3WVlrVkVTQXVDMjlXcXh0QndvU1NWSXVRZVZfYTRFS3JVTVJ1UFhMV3V4bWFock9IM1RuYkNsU2hQc2F3cTNRaHBnVEVIX3dEY2Z6TC1xZ2ZXN3FWdFZqVk1oNmFqTHVzT2FCaWwtUHZkTFNSSlk?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T19:45:08+00:00",
+      "summary": "Meta首席人工智能官汪滔道歉，曾说“跟AI相比人类简直是弱智”、科技巨企“敲骨吸髓”掏空社会  新浪网",
+      "categories": [
+        "other_big"
+      ]
+    },
+    {
+      "title": "美核安全局AI造出艾瑞斯潮汐，飞行试验周期从两年缩至五月 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84R1pUOEVKYmlEY2pQNThLVW0zV01oU3dja0VacjkzNktjS2dNZnNIT1pkS0hRSFZydmxyMmtPVGpDMDdFdHFHU0Y3NHhnb09heURFeWNJdGRGcjdCSlFudGEyTm5CMEtqd3JBTUtsOTlCQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T19:08:00+00:00",
+      "summary": "美核安全局AI造出艾瑞斯潮汐，飞行试验周期从两年缩至五月  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "第六届“工赋上海”创新大会即将召开，一批“AI+制造”创新成果发布 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SOWhsRHpuREtwU2NPZjNJZUxQN2theUgzT1dMRXBuUFluc1YzRjN6M2RFWTFobFlzVnVXM3QtZkVsaVZEbEFFTFVnWjhLRkthTnNBUjZyZ21RcUdHQk5OYXAxVWVtaVJ5eHNjdTNQYjRPQQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T16:30:00+00:00",
+      "summary": "第六届“工赋上海”创新大会即将召开，一批“AI+制造”创新成果发布  新浪网",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点 - RFI",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPYnVzaEhzdGRPSjYydDlyS0JRUldrYTZFR1lERl9ETGVyd1pLY0JTR0xJYkNsb3B2X0pIbnlFcE1jZTNRcFRjR0VPMkhQWlpTcWtCZFJaOEtLU2h1NnFTZ3I2NFhyZGNpaGtybVlvYlFOemNyQjYtQldnZnRMbTQ4eEtORDAyd2dRaUNaWlhNc21XRmJtWHExT0p3MXc0T2pRLWgtVUtmaGhMT3ZrMF9yWUg3UG9IeUczVjNrMFl0RkoxM0FTVjhjaXFwTFZabl9GVVgwdlYybnJrMmIzUWtBLXNWTlhESzZkQmlpVmg1a1hwdlJlUjdOd3FFSDVVU1Q0a1dvUkdsWks0eDVxdlFSR19kU3BHV0tOdk9xSWNKcTdzekI4c2NYcDFZYnVjQ3UzeGNDNEY5TldZZnY0N1ZUTlJzRG5xbTNBNlNoOHYzTUFJenpLV0ZNZ3UyZ2RXeGlVNXc?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T15:17:48+00:00",
+      "summary": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点  RFI",
+      "categories": [
+        "other"
       ]
     },
     {
@@ -43,21 +82,31 @@
       ]
     },
     {
-      "title": "“具身智能产教融合文博创新联合体”在沪发布 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDExeHE4OFJ0OVZzenV0ZXlJdzE5c1ltWkhPVC05TnRkdUR2ZGZ5VFNITG93WHlhRVZKMk1ZNV9vQlI1Q0pwam1wT1E1RUpZNU5YRkRxV0EwcVlRcWJiS2tXMzlaLVNBcFBOSGFJNmZxbHlhQ0xvdHMyQ2NuS3A5bXNkYmQwRWhW?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2027-01-01T09:11:04+00:00",
-      "summary": "“具身智能产教融合文博创新联合体”在沪发布  搜狐网",
-      "categories": [
-        "other"
-      ]
-    },
-    {
       "title": "Anthropic承认误将Claude聊天标题发送给第三方反欺诈公司Sift - 虎嗅网",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90ajBxdDZvUm5WZ0ZwNks2RFZaX3lIdlhxaV9tRTRxeU53a2NVanNfZXRHa3VQS1M2bGJkSHFZa2VDY1JvazNfRFI4TEZFMjg3YUtNeQ?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2027-01-01T07:45:07+00:00",
       "summary": "Anthropic承认误将Claude聊天标题发送给第三方反欺诈公司Sift  虎嗅网",
+      "categories": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "“人工智能可以写给你已知，却不能赋予你勇敢”，华东师大发布新年形象片 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZUmlDMm8tRjBCMTFiTm94UGtwOFhkd2R3SnFNSkJnaFRYTFFiTzgyRFFEZE1Rb2JsVXZHb3lnbXJjRW5fbjRteHBfVVJKOUI1RDM0RlV6ZW9VYW9YUWFRNw?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T07:25:19+00:00",
+      "summary": "“人工智能可以写给你已知，却不能赋予你勇敢”，华东师大发布新年形象片  ThePaper.cn",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "title": "停用Claude后隐私聊天被往外发，哈佛教授揪出隐藏追踪器 - 凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3YUpiaF9MVVg5RzF3M2tPa1p5cDNjQTZPSTJJMXVwQlZOTl9mOGpub213dTRKUUxhUWNwYjJlLTZfMWJoWE9ldGhnaUo?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T07:22:48+00:00",
+      "summary": "停用Claude后隐私聊天被往外发，哈佛教授揪出隐藏追踪器  凤凰网科技",
       "categories": [
         "anthropic"
       ]
@@ -103,13 +152,13 @@
       ]
     },
     {
-      "title": "马斯克发布Grok 5模型，智能指数跻身顶级行列 - 人工智能",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4LXYtd20yUHYwLVJidldYS24yZDNJcWw2dHVzcy1hWmoxZmhLZ09WTzhsajZraUZza1BPNmNHaDc5djVpSGpYTWpBdnZnUnVlMmc?oc=5",
+      "title": "“免申即享”！徐汇区大模型词元服务平台已上线！ - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblBtREcwTUJpUlJtTVFfZDI0bzI0cVZhN3RNclpmMzl2aWlGU1VJVUVMcE5IaENxQll3cW5GX0h4RVhlOXJCbHVkSGo4bzJfTVgtY2F2dHY4UHNiSm91eEhBdGd1TWtlODhUT2ZyX1RsZ2JJV1ozRlE1c0JrWDg0Q1dPazJVN3RKbE9CdQ?oc=5",
       "source": "Google News - AI(中文)",
-      "published": "2027-01-01T05:58:00+00:00",
-      "summary": "马斯克发布Grok 5模型，智能指数跻身顶级行列  人工智能",
+      "published": "2027-01-01T05:32:56+00:00",
+      "summary": "“免申即享”！徐汇区大模型词元服务平台已上线！  搜狐网",
       "categories": [
-        "other_big"
+        "other"
       ]
     },
     {
@@ -193,23 +242,13 @@
       ]
     },
     {
-      "title": "马斯克转发雷达图自证Grok 5未蒸馏Claude 网友质疑对比难排除可能 - 凤凰网科技",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jckpuSkdHcHhzeVdoTk9UTHdVd3NTT05raXFUNURuc2dPazJCd1VzRlVjTmNuV0EtbFRJekE5MW1OVlZEWEt1aFJMVC0?oc=5",
+      "title": "马斯克转发雷达图自证Grok 5未蒸馏Claude 网友质疑对比难排除可能 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5taTA4dGs2QldaQWhIc29kVkN5RHRHOEd2VVZWbzFtbmYzVTUtRE1hUXJUdkNLS3dVYzlObmoxZWRPWlJuV0JFaw?oc=5",
       "source": "Google News - AI(中文)",
       "published": "2027-01-01T03:17:32+00:00",
-      "summary": "马斯克转发雷达图自证Grok 5未蒸馏Claude 网友质疑对比难排除可能  凤凰网科技",
+      "summary": "马斯克转发雷达图自证Grok 5未蒸馏Claude 网友质疑对比难排除可能  凤凰网",
       "categories": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "独立AI浏览器集体退潮：Arc停服、ChatGPT Atlas下架，安全与分发成本成主要障碍 - 虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVU1pfTENsUTcxb011aFZwWVBQTWxvVV93akY3UDB0b29MaUV0aFMyeVd2SHlMdUtuUzUtdkU0UGlIQTJPRU85Yl9vQ0FqQjZ0RlZvag?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2027-01-01T03:14:46+00:00",
-      "summary": "独立AI浏览器集体退潮：Arc停服、ChatGPT Atlas下架，安全与分发成本成主要障碍  虎嗅网",
-      "categories": [
-        "openai"
       ]
     },
     {
@@ -221,6 +260,16 @@
       "categories": [
         "anthropic",
         "tools_apps"
+      ]
+    },
+    {
+      "title": "10万条Claude样本进了Grok 后续怎么处理没人说清 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RUk56R0wzQ01PTkdITklMSkIxYllHUzNUQXJRekRoY1BCcE9JVzVNZko3VHczVFRoNFExalFXSXBMcmxzaC1qalVndmZUU0xYUlJ6OXRZbUR1b2FEeXBWOQ?oc=5",
+      "source": "Google News - AI(中文)",
+      "published": "2027-01-01T02:14:10+00:00",
+      "summary": "10万条Claude样本进了Grok 后续怎么处理没人说清  同花顺财经",
+      "categories": [
+        "anthropic"
       ]
     },
     {
@@ -274,36 +323,6 @@
       ]
     },
     {
-      "title": "大模型API四折哪家强？实测三家隐藏折扣入口 - CSDN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04RWFna184ZWhfZ2JwdkkxYVhQZFRjLUxYR29UcENkQkczclVXZGhqT19lVndrck8wNnFSVlJDbFFVSnhXN05zYkxZcU1mZGxuNGZTWkN0N0FrVXpSQ2c?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-31T19:01:36+00:00",
-      "summary": "大模型API四折哪家强？实测三家隐藏折扣入口  CSDN",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "title": "AI 研究员指控 Claude Desktop 在 Anthropic 子域名下伪装欺诈追踪器 Sift 并外发私密聊天标题 - 智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzdzBOUGYxVmlmcXp6MENGTVdWQlh4ZGJRaGstalRuZ1ZpVW42QjNnWHF2cnp2clQ5ME1YakNvb1pxOXRqejVHag?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-31T18:50:00+00:00",
-      "summary": "AI 研究员指控 Claude Desktop 在 Anthropic 子域名下伪装欺诈追踪器 Sift 并外发私密聊天标题  智源社区",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "LG发布AI原生出行品牌Onspire，携“主智能体”架构智驾方案亮相CES 2027 - 网通社汽车",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02RjNQWWVwNDRwRWNFUlVWMUZzWkxiWnk4QlZuc0VLUHRPVFVpYjhxTTk1Vk9oenJnZi1GTzQwdFlyaWgzRXZ3dkhxdDJHcnVnMjZZVDZZZl8tdmc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-31T17:34:12+00:00",
-      "summary": "LG发布AI原生出行品牌Onspire，携“主智能体”架构智驾方案亮相CES 2027  网通社汽车",
-      "categories": [
-        "tools_apps"
-      ]
-    },
-    {
       "title": "Anthropic承认：Claude会偷偷扫描用户苹果和安卓手机 - 安全内参",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjcVgydlRkQ2kwNVZMUk1pbmI2SFEwY2ZyUEtkbTlOMl9KY2xpUEFwR3FLbnB2TmdZaXAtSWZRTlRub3VrQ0w5TU9uUm1KZw?oc=5",
       "source": "Google News - AI(中文)",
@@ -344,26 +363,6 @@
       "categories": [
         "breakthrough",
         "tools_apps"
-      ]
-    },
-    {
-      "title": "突发！马斯克被“抓包”，偷用 Claude 蒸馏训练 Grok 翻车，访问权限被 Anthropic 一刀切断 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWS1YS0xRYmxHS0x2TVBVY3N0S3NINkQ2dFFDdEw5c0JtendNd0k2a0dudzc2Z2ZvQm50SHJ4czVpWkJlV095M0Z1ejVCV3dPaWwyYW1MNHNJOHJJMWU5Z2dMMG1IaFBfZ2ZkTlBPc3pMTHE3aDRQY3ZpWEE0QUVlVEVTTmJ3Y1VCMTJLYw?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-30T23:00:00+00:00",
-      "summary": "突发！马斯克被“抓包”，偷用 Claude 蒸馏训练 Grok 翻车，访问权限被 Anthropic 一刀切断  21财经",
-      "categories": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 - InfoQ.cn",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1X2pYVEVWa1VyM0VNelM5N0NQQ3RUbkVtd3ZINFA3Y0RnRkVEZzNUekREQzJ5c2dEcVY3STE4dkFfLS1oMnJ0UjhDV0RBZW1LYVozdUVVSFhDSHBGbGc?oc=5",
-      "source": "Google News - AI(中文)",
-      "published": "2026-12-30T22:09:18+00:00",
-      "summary": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失  InfoQ.cn",
-      "categories": [
-        "anthropic"
       ]
     }
   ]
